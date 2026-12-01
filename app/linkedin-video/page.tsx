@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'LinkedIn Video Downloader | Professional HD Videos',
   description: 'Download public LinkedIn videos, keynote presentations, and business media in 1080p Full HD MP4.',
+  alternates: { canonical: '/linkedin-video' },
+  openGraph: {
+    title: 'LinkedIn Video Downloader | Professional HD Videos | SocialVideoDownloader',
+    description: 'Download public LinkedIn videos, keynote presentations, and business media in 1080p Full HD MP4.',
+    url: '/linkedin-video',
+  },
 }
 
 const config: ToolPageConfig = {

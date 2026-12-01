@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'YouTube Thumbnail Downloader | MaxRes 4K & HD JPG',
   description: 'Download original full-resolution YouTube video and Shorts cover thumbnails in Maximum Resolution (1080p / 4K).',
+  alternates: { canonical: '/youtube-thumbnail' },
+  openGraph: {
+    title: 'YouTube Thumbnail Downloader | MaxRes 4K & HD JPG | SocialVideoDownloader',
+    description: 'Download original full-resolution YouTube video and Shorts cover thumbnails in Maximum Resolution (1080p / 4K).',
+    url: '/youtube-thumbnail',
+  },
 }
 
 const config: ToolPageConfig = {

@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download YouTube Shorts',
   description:
-    'Step-by-step guide to downloading YouTube Shorts as MP4 or MP3 on phone and desktop: copy the Short link, paste it into a downloader, pick a format — plus YouTube Premium, offline rules and troubleshooting.',
+    'Step-by-step guide to downloading YouTube Shorts as MP4 or MP3 on phone and desktop: copy the Short link, paste it into a downloader, pick a format.',
   alternates: { canonical: '/guides/how-to-download-youtube-shorts' },
+  openGraph: { url: '/guides/how-to-download-youtube-shorts' },
 }
 
 export default function GuidePage() {

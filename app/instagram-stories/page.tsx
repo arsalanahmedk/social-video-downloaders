@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'Instagram Stories Downloader | Public Story Highlights',
   description: 'Save public Instagram stories and profile story highlights easily in high resolution MP4 or JPG.',
+  alternates: { canonical: '/instagram-stories' },
+  openGraph: {
+    title: 'Instagram Stories Downloader | Public Story Highlights | SocialVideoDownloader',
+    description: 'Save public Instagram stories and profile story highlights easily in high resolution MP4 or JPG.',
+    url: '/instagram-stories',
+  },
 }
 
 const config: ToolPageConfig = {

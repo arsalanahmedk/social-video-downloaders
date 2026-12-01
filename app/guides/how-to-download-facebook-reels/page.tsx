@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download Facebook Reels',
   description:
-    'Save a public Facebook Reel as an MP4 on iPhone, Android and desktop: copy the Reel link, paste it into the downloader, and pick the quality — plus fb.watch links, private groups, and what to do when a Reel will not download.',
+    'Save a public Facebook Reel as an MP4 on iPhone, Android and desktop: copy the Reel link, paste it into the downloader, and pick the quality.',
   alternates: { canonical: '/guides/how-to-download-facebook-reels' },
+  openGraph: { url: '/guides/how-to-download-facebook-reels' },
 }
 
 export default function GuidePage() {

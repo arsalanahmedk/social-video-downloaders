@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'Facebook Video Downloader | Watch Videos & Clips HD',
   description: 'Download public Facebook Watch videos, live replays, and video posts in crisp HD 1080p MP4.',
+  alternates: { canonical: '/facebook-video' },
+  openGraph: {
+    title: 'Facebook Video Downloader | Watch Videos & Clips HD | SocialVideoDownloader',
+    description: 'Download public Facebook Watch videos, live replays, and video posts in crisp HD 1080p MP4.',
+    url: '/facebook-video',
+  },
 }
 
 const config: ToolPageConfig = {

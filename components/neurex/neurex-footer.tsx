@@ -195,9 +195,9 @@ export function NeurexFooter() {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-              <h4 className="text-sm font-bold uppercase tracking-wider text-white">
+              <h3 className="text-sm font-bold uppercase tracking-wider text-white">
                 Navigation
-              </h4>
+              </h3>
             </div>
             
             <ul className="space-y-1.5">
@@ -238,9 +238,9 @@ export function NeurexFooter() {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-pink-500 animate-pulse" />
-              <h4 className="text-sm font-bold uppercase tracking-wider text-white">
+              <h3 className="text-sm font-bold uppercase tracking-wider text-white">
                 Extractors
-              </h4>
+              </h3>
             </div>
 
             <ul className="space-y-1.5">
@@ -282,9 +282,9 @@ export function NeurexFooter() {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-cyan-400 animate-pulse" />
-              <h4 className="text-sm font-bold uppercase tracking-wider text-white">
+              <h3 className="text-sm font-bold uppercase tracking-wider text-white">
                 More Formats
-              </h4>
+              </h3>
             </div>
 
             <ul className="space-y-1.5">

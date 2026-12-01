@@ -6,6 +6,12 @@ import { ShieldCheck, Scale, FileText } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Terms of Service & Fair Use',
   description: 'Understand the terms of service, public access policy, and copyright guidelines for SocialVideoDownloader.',
+  alternates: { canonical: '/terms' },
+  openGraph: {
+    title: 'Terms of Service & Fair Use | SocialVideoDownloader',
+    description: 'Understand the terms of service, public access policy, and copyright guidelines for SocialVideoDownloader.',
+    url: '/terms',
+  },
 }
 
 export default function TermsPage() {

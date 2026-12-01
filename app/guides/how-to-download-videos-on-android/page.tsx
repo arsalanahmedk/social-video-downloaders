@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download Videos on Android',
   description:
-    'Step-by-step guide to downloading public videos on Android with Chrome: copy the link, paste it into a browser-based downloader, save to Downloads — no app install, no account, plus storage tips.',
+    'Step-by-step guide to downloading public videos on Android with Chrome: copy the link, paste it into a browser-based downloader, save to Downloads.',
   alternates: { canonical: '/guides/how-to-download-videos-on-android' },
+  openGraph: { url: '/guides/how-to-download-videos-on-android' },
 }
 
 export default function GuidePage() {

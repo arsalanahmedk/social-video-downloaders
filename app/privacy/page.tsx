@@ -6,6 +6,12 @@ import { ShieldCheck, Lock, EyeOff, FileText } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description: 'Learn about our data minimization, zero-logging, and privacy safeguards.',
+  alternates: { canonical: '/privacy' },
+  openGraph: {
+    title: 'Privacy Policy | SocialVideoDownloader',
+    description: 'Learn about our data minimization, zero-logging, and privacy safeguards.',
+    url: '/privacy',
+  },
 }
 
 export default function PrivacyPage() {

@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download Videos Safely',
   description:
-    'A practical safety guide for downloading public videos: how to spot fake download buttons and pop-ups, why never to install random downloader apps, and how to check a file before opening it.',
+    'A practical safety guide for downloading public videos: how to spot fake download buttons and pop-ups, why never to install random downloader apps.',
   alternates: { canonical: '/guides/how-to-download-videos-safely' },
+  openGraph: { url: '/guides/how-to-download-videos-safely' },
 }
 
 export default function GuidePage() {

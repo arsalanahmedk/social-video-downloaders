@@ -26,7 +26,7 @@ const HOMEPAGE_GUIDE_SLUGS = [
 export const metadata: Metadata = {
   title: 'Free Social Media Video Downloader | MP4, MP3 & HD',
   description:
-    'Download public Instagram Reels, TikTok videos, YouTube Shorts, Facebook videos, X clips, Reddit videos, photos, and audio in HD. Free, fast, and no registration.',
+    'Download public Instagram Reels, TikTok videos, YouTube Shorts, Facebook videos, X clips, Reddit videos, photos, and audio in HD. Free, fast, no registration.',
   alternates: { canonical: '/' },
 }
 

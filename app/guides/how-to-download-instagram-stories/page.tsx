@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download Instagram Stories',
   description:
-    'Save a public Instagram story or story highlight before it expires: copy the story link, paste it into the downloader, and save the video or photo on iPhone, Android and desktop. Includes highlights, expiry, and why private stories cannot be downloaded.',
+    'Save a public Instagram story or story highlight before it expires: copy the story link, paste it into the downloader.',
   alternates: { canonical: '/guides/how-to-download-instagram-stories' },
+  openGraph: { url: '/guides/how-to-download-instagram-stories' },
 }
 
 export default function GuidePage() {

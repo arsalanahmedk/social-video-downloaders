@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download X (Twitter) GIFs',
   description:
-    'Save an animated GIF from a public X (Twitter) post on iPhone, Android and desktop: copy the post link, paste it into the downloader, and save the looping MP4 — plus how to turn it back into a real GIF file.',
+    'Save an animated GIF from a public X (Twitter) post on iPhone, Android and desktop: copy the post link, paste it into the downloader.',
   alternates: { canonical: '/guides/how-to-download-twitter-gifs' },
+  openGraph: { url: '/guides/how-to-download-twitter-gifs' },
 }
 
 export default function GuidePage() {

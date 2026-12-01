@@ -1,0 +1,40 @@
+# SocialVideoDownloader
+
+SocialVideoDownloader is a free web tool for downloading publicly accessible
+videos, photos, and audio from social media platforms. No account, no app,
+no payment. Only content marked public by its poster can be downloaded;
+private content is never accessed.
+
+## Tools
+
+- Homepage: https://www.socialvideodownloader.online/
+- Instagram Downloader: https://www.socialvideodownloader.online/instagram
+- TikTok Downloader: https://www.socialvideodownloader.online/tiktok
+- YouTube Downloader: https://www.socialvideodownloader.online/youtube
+- Facebook Downloader: https://www.socialvideodownloader.online/facebook
+- X / Twitter Downloader: https://www.socialvideodownloader.online/twitter
+- Pinterest Downloader: https://www.socialvideodownloader.online/pinterest
+- Reddit Downloader: https://www.socialvideodownloader.online/reddit
+- LinkedIn Downloader: https://www.socialvideodownloader.online/linkedin
+- Snapchat Downloader: https://www.socialvideodownloader.online/snapchat
+- Threads Downloader: https://www.socialvideodownloader.online/threads
+- Audio Extractor (video to MP3): https://www.socialvideodownloader.online/audio-extractor
+- Thumbnail Grabber: https://www.socialvideodownloader.online/thumbnail-grabber
+
+## Guides
+
+- All guides: https://www.socialvideodownloader.online/guides
+- How to Download Instagram Reels: https://www.socialvideodownloader.online/guides/how-to-download-instagram-reels
+- How to Download TikTok Videos Without Watermark: https://www.socialvideodownloader.online/guides/how-to-download-tiktok-videos-without-watermark
+- How to Download YouTube Shorts: https://www.socialvideodownloader.online/guides/how-to-download-youtube-shorts
+- How to Download Facebook Videos: https://www.socialvideodownloader.online/guides/how-to-download-facebook-videos
+- How to Extract Audio from Videos: https://www.socialvideodownloader.online/guides/how-to-extract-audio-from-videos
+
+## Policies
+
+- Privacy: https://www.socialvideodownloader.online/privacy
+- Terms: https://www.socialvideodownloader.online/terms
+- DMCA: https://www.socialvideodownloader.online/dmca
+- How it works: https://www.socialvideodownloader.online/how-it-works
+- Supported sites: https://www.socialvideodownloader.online/supported-sites
+- Contact: https://www.socialvideodownloader.online/contact

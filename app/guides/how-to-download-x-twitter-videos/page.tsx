@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download X (Twitter) Videos',
   description:
-    'Step-by-step guide to downloading public X (Twitter) videos as MP4 on phone and desktop: copy the post link, paste it into a downloader, pick a quality — plus GIFs, protected accounts and troubleshooting.',
+    'Step-by-step guide to downloading public X (Twitter) videos as MP4 on phone and desktop: copy the post link, paste it into a downloader, pick a quality.',
   alternates: { canonical: '/guides/how-to-download-x-twitter-videos' },
+  openGraph: { url: '/guides/how-to-download-x-twitter-videos' },
 }
 
 export default function GuidePage() {

@@ -6,6 +6,12 @@ import { ShieldCheck, Lock, AlertTriangle, CheckCircle2 } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'Security Architecture & SSRF Guardrails',
   description: 'Understand the security principles, SSRF protections, and defensive safeguards built into SocialVideoDownloader.',
+  alternates: { canonical: '/security' },
+  openGraph: {
+    title: 'Security Architecture & SSRF Guardrails | SocialVideoDownloader',
+    description: 'Understand the security principles, SSRF protections, and defensive safeguards built into SocialVideoDownloader.',
+    url: '/security',
+  },
 }
 
 export default function SecurityPage() {

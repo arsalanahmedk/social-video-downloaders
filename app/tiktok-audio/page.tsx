@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'TikTok Sound & Audio Downloader | MP3 320kbps',
   description: 'Extract and download original TikTok sounds, songs, and voice tracks directly into high-quality MP3 format.',
+  alternates: { canonical: '/tiktok-audio' },
+  openGraph: {
+    title: 'TikTok Sound & Audio Downloader | MP3 320kbps | SocialVideoDownloader',
+    description: 'Extract and download original TikTok sounds, songs, and voice tracks directly into high-quality MP3 format.',
+    url: '/tiktok-audio',
+  },
 }
 
 const config: ToolPageConfig = {

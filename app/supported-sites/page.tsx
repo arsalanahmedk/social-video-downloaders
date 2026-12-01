@@ -8,6 +8,12 @@ import { platforms } from '@/lib/platforms/registry'
 export const metadata: Metadata = {
   title: 'Supported Sites & Platforms Directory',
   description: 'Complete directory of supported social media platforms, supported URL formats, and available media types on SocialVideoDownloader.',
+  alternates: { canonical: '/supported-sites' },
+  openGraph: {
+    title: 'Supported Sites & Platforms Directory | SocialVideoDownloader',
+    description: 'Complete directory of supported social media platforms, supported URL formats, and available media types on SocialVideoDownloader.',
+    url: '/supported-sites',
+  },
 }
 
 export default function SupportedSitesPage() {

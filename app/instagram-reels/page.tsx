@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'Instagram Reels Downloader | HD MP4 Without Watermark',
   description: 'Download public Instagram Reels in original 1080p Full HD video or audio track. Fast, free, and no login required.',
+  alternates: { canonical: '/instagram-reels' },
+  openGraph: {
+    title: 'Instagram Reels Downloader | HD MP4 Without Watermark | SocialVideoDownloader',
+    description: 'Download public Instagram Reels in original 1080p Full HD video or audio track. Fast, free, and no login required.',
+    url: '/instagram-reels',
+  },
 }
 
 const config: ToolPageConfig = {

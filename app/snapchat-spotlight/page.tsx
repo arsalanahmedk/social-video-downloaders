@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'Snapchat Spotlight Downloader | Vertical HD Video',
   description: 'Download public Snapchat Spotlight clips and public stories in full vertical HD 1080p MP4.',
+  alternates: { canonical: '/snapchat-spotlight' },
+  openGraph: {
+    title: 'Snapchat Spotlight Downloader | Vertical HD Video | SocialVideoDownloader',
+    description: 'Download public Snapchat Spotlight clips and public stories in full vertical HD 1080p MP4.',
+    url: '/snapchat-spotlight',
+  },
 }
 
 const config: ToolPageConfig = {

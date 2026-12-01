@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'YouTube to MP3 Converter | High Quality 320kbps Audio',
   description: 'Convert and download public YouTube videos and Shorts to 320kbps MP3 audio tracks. Fast, secure, and free.',
+  alternates: { canonical: '/youtube-to-mp3' },
+  openGraph: {
+    title: 'YouTube to MP3 Converter | High Quality 320kbps Audio | SocialVideoDownloader',
+    description: 'Convert and download public YouTube videos and Shorts to 320kbps MP3 audio tracks. Fast, secure, and free.',
+    url: '/youtube-to-mp3',
+  },
 }
 
 const config: ToolPageConfig = {

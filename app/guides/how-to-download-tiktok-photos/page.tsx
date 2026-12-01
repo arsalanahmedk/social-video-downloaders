@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download TikTok Photo Posts',
   description:
-    'Save the images from a public TikTok photo post or carousel as JPG files on iPhone, Android and desktop: copy the photo link, paste it into the downloader, and download every slide. Includes what to do when a carousel only partly loads.',
+    'Save the images from a public TikTok photo post or carousel as JPG files on iPhone, Android and desktop: copy the photo link, paste it into the downloader.',
   alternates: { canonical: '/guides/how-to-download-tiktok-photos' },
+  openGraph: { url: '/guides/how-to-download-tiktok-photos' },
 }
 
 export default function GuidePage() {

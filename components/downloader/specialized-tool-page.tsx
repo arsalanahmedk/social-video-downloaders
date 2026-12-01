@@ -695,10 +695,10 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                       <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-blue-50 text-blue-600 mb-3 inline-block">
                         {tool.badge}
                       </span>
-                      <h4 className="font-bold text-lg text-slate-900 group-hover:text-blue-600 transition-colors flex items-center justify-between">
+                      <h3 className="font-bold text-lg text-slate-900 group-hover:text-blue-600 transition-colors flex items-center justify-between">
                         <span>{tool.title}</span>
                         <ArrowUpRight size={16} className="text-slate-400 group-hover:text-blue-600 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                      </h4>
+                      </h3>
                     </div>
                   </Link>
                 ))}

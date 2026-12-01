@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'Universal Thumbnail Grabber | High-Res Video Covers',
   description: 'Download full-resolution video cover posters and thumbnails from YouTube, TikTok, Facebook, and Instagram.',
+  alternates: { canonical: '/thumbnail-grabber' },
+  openGraph: {
+    title: 'Universal Thumbnail Grabber | High-Res Video Covers | SocialVideoDownloader',
+    description: 'Download full-resolution video cover posters and thumbnails from YouTube, TikTok, Facebook, and Instagram.',
+    url: '/thumbnail-grabber',
+  },
 }
 
 const config: ToolPageConfig = {

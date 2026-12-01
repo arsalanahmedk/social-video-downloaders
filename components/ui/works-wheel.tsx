@@ -341,6 +341,8 @@ export function WorksWheel({
                       src={item.image}
                       alt={item.title}
                       draggable={false}
+                      width={600}
+                      height={414}
                       className="size-full object-cover"
                     />
                     {action && item.href ? (

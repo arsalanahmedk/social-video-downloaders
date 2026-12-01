@@ -2,8 +2,14 @@ import type { Metadata } from 'next'
 import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/specialized-tool-page'
 
 export const metadata: Metadata = {
-  title: 'Instagram Photo & Carousel Downloader | High Resolution JPG',
+  title: 'Instagram Photo Downloader | High-Res JPG',
   description: 'Download full-resolution public Instagram photos, multi-image carousel albums, and high-res cover pictures.',
+  alternates: { canonical: '/instagram-photo' },
+  openGraph: {
+    title: 'Instagram Photo Downloader | High-Res JPG | SocialVideoDownloader',
+    description: 'Download full-resolution public Instagram photos, multi-image carousel albums, and high-res cover pictures.',
+    url: '/instagram-photo',
+  },
 }
 
 const config: ToolPageConfig = {

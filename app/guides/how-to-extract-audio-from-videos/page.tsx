@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Extract Audio from Videos (MP3)',
   description:
-    'Step-by-step guide to extracting audio from a public video as an MP3: paste the link, choose MP3, and save the sound on phone or desktop — plus bitrate, uses, and what cannot be extracted.',
+    'Step-by-step guide to extracting audio from a public video as an MP3: paste the link, choose MP3, and save the sound on phone or desktop.',
   alternates: { canonical: '/guides/how-to-extract-audio-from-videos' },
+  openGraph: { url: '/guides/how-to-extract-audio-from-videos' },
 }
 
 export default function GuidePage() {

@@ -8,6 +8,12 @@ import Script from 'next/script'
 export const metadata: Metadata = {
   title: 'Frequently Asked Questions (FAQ)',
   description: 'Find clear answers to common questions about downloading social media videos, quality formats, privacy, and mobile usage.',
+  alternates: { canonical: '/faq' },
+  openGraph: {
+    title: 'Frequently Asked Questions (FAQ) | SocialVideoDownloader',
+    description: 'Find clear answers to common questions about downloading social media videos, quality formats, privacy, and mobile usage.',
+    url: '/faq',
+  },
 }
 
 const faqs = [

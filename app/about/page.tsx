@@ -7,6 +7,12 @@ import { ShieldCheck, Heart, Users, Target, ArrowRight, Sparkles } from 'lucide-
 export const metadata: Metadata = {
   title: 'About Us',
   description: 'Learn about the mission, values, and permission-first philosophy behind SocialVideoDownloader.',
+  alternates: { canonical: '/about' },
+  openGraph: {
+    title: 'About Us | SocialVideoDownloader',
+    description: 'Learn about the mission, values, and permission-first philosophy behind SocialVideoDownloader.',
+    url: '/about',
+  },
 }
 
 export default function AboutPage() {

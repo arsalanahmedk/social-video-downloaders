@@ -539,7 +539,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
       <section className="bg-white py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-100">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center md:text-left">
-            <h3 className="text-lg font-bold text-slate-900">Supported {platform.name} Media Formats:</h3>
+            <h2 className="text-lg font-bold text-slate-900">Supported {platform.name} Media Formats:</h2>
             <p className="text-xs text-slate-500">Every format is extracted in original bitrate without transcoding loss.</p>
           </div>
           <div className="flex flex-wrap justify-center gap-2">

@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'Reddit Video Downloader | Merged Audio & HD MP4',
   description: 'Download Reddit videos with synchronized sound in 1080p Full HD MP4. Fixes silent Reddit video issues cleanly.',
+  alternates: { canonical: '/reddit-video' },
+  openGraph: {
+    title: 'Reddit Video Downloader | Merged Audio & HD MP4 | SocialVideoDownloader',
+    description: 'Download Reddit videos with synchronized sound in 1080p Full HD MP4. Fixes silent Reddit video issues cleanly.',
+    url: '/reddit-video',
+  },
 }
 
 const config: ToolPageConfig = {

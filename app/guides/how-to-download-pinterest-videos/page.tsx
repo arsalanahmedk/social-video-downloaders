@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download Pinterest Videos',
   description:
-    'Step-by-step guide to downloading public Pinterest video Pins as MP4 on phone and desktop: copy the Pin link, paste it into a downloader, pick a quality — plus idea Pins, private boards and troubleshooting.',
+    'Step-by-step guide to downloading public Pinterest video Pins as MP4 on phone and desktop: copy the Pin link, paste it into a downloader, pick a quality.',
   alternates: { canonical: '/guides/how-to-download-pinterest-videos' },
+  openGraph: { url: '/guides/how-to-download-pinterest-videos' },
 }
 
 export default function GuidePage() {

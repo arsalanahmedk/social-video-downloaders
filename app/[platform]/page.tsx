@@ -27,7 +27,8 @@ export async function generateMetadata({ params }: { params: Promise<{ platform:
       description: platform.description,
       url: `https://www.socialvideodownloader.online/${platform.id}`,
       siteName: 'SocialVideoDownloader',
-      type: 'website'
+      type: 'website',
+      images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }]
     }
   }
 }

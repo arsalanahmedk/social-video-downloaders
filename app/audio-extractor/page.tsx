@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'Universal Social Audio & MP3 Extractor | 320kbps Audio',
   description: 'Extract and download MP3 audio from any public video on YouTube, TikTok, Instagram, Twitter, and Reddit.',
+  alternates: { canonical: '/audio-extractor' },
+  openGraph: {
+    title: 'Universal Social Audio & MP3 Extractor | 320kbps Audio | SocialVideoDownloader',
+    description: 'Extract and download MP3 audio from any public video on YouTube, TikTok, Instagram, Twitter, and Reddit.',
+    url: '/audio-extractor',
+  },
 }
 
 const config: ToolPageConfig = {

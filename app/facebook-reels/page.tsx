@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'Facebook Reels Downloader | HD MP4 Video',
   description: 'Download public Facebook Reels in Full HD 1080p MP4 directly to your device without quality loss.',
+  alternates: { canonical: '/facebook-reels' },
+  openGraph: {
+    title: 'Facebook Reels Downloader | HD MP4 Video | SocialVideoDownloader',
+    description: 'Download public Facebook Reels in Full HD 1080p MP4 directly to your device without quality loss.',
+    url: '/facebook-reels',
+  },
 }
 
 const config: ToolPageConfig = {

@@ -21,6 +21,8 @@ export function HeroShowcase() {
               <img
                 src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=800&q=80"
                 alt="Creator with media"
+                width={420}
+                height={480}
                 className="w-[340px] sm:w-[420px] h-[400px] sm:h-[480px] object-cover rounded-3xl shadow-2xl filter brightness-95 contrast-105"
               />
               <div className="absolute inset-0 rounded-3xl bg-gradient-to-t from-[#040a1c]/80 via-transparent to-transparent pointer-events-none" />

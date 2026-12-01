@@ -2,8 +2,14 @@ import type { Metadata } from 'next'
 import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/specialized-tool-page'
 
 export const metadata: Metadata = {
-  title: 'Pinterest Image & Photo Downloader | Original Full-Res JPG',
+  title: 'Pinterest Photo Downloader | Full-Res JPG',
   description: 'Download original full-resolution Pinterest image pins, wallpapers, and aesthetic photos in maximum quality.',
+  alternates: { canonical: '/pinterest-photo' },
+  openGraph: {
+    title: 'Pinterest Photo Downloader | Full-Res JPG | SocialVideoDownloader',
+    description: 'Download original full-resolution Pinterest image pins, wallpapers, and aesthetic photos in maximum quality.',
+    url: '/pinterest-photo',
+  },
 }
 
 const config: ToolPageConfig = {

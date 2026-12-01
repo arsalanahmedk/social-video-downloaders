@@ -2,8 +2,14 @@ import type { Metadata } from 'next'
 import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/specialized-tool-page'
 
 export const metadata: Metadata = {
-  title: 'Pinterest Video Downloader | Idea Pins & Clips in HD MP4',
+  title: 'Pinterest Video Downloader | HD MP4',
   description: 'Download public Pinterest videos, Idea Pins, and animated clips in 1080p Full HD MP4 directly to your device.',
+  alternates: { canonical: '/pinterest-video' },
+  openGraph: {
+    title: 'Pinterest Video Downloader | HD MP4 | SocialVideoDownloader',
+    description: 'Download public Pinterest videos, Idea Pins, and animated clips in 1080p Full HD MP4 directly to your device.',
+    url: '/pinterest-video',
+  },
 }
 
 const config: ToolPageConfig = {

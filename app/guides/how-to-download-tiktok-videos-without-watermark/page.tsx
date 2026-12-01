@@ -4,8 +4,9 @@ import { GuideLayout } from '../guide-layout'
 export const metadata: Metadata = {
   title: 'How to Download TikTok Videos Without Watermark',
   description:
-    'How to save a public TikTok video without the bouncing watermark on iPhone, Android and desktop — copy the link, paste it into a downloader, and pick the clean MP4. Includes troubleshooting and the rules on reposting.',
+    'How to save a public TikTok video without the bouncing watermark on iPhone, Android and desktop — copy the link, paste it into a downloader.',
   alternates: { canonical: '/guides/how-to-download-tiktok-videos-without-watermark' },
+  openGraph: { url: '/guides/how-to-download-tiktok-videos-without-watermark' },
 }
 
 export default function GuidePage() {

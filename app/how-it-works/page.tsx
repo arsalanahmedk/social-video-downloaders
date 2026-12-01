@@ -8,6 +8,12 @@ import { Sparkles, ShieldCheck, Zap, Download, Layers, CheckCircle2, ArrowRight 
 export const metadata: Metadata = {
   title: 'How It Works',
   description: 'Understand how SocialVideoDownloader resolves and extracts publicly accessible social media content with permission-first compliance.',
+  alternates: { canonical: '/how-it-works' },
+  openGraph: {
+    title: 'How It Works | SocialVideoDownloader',
+    description: 'Understand how SocialVideoDownloader resolves and extracts publicly accessible social media content with permission-first compliance.',
+    url: '/how-it-works',
+  },
 }
 
 export default function HowItWorksPage() {

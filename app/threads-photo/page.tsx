@@ -4,6 +4,12 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 export const metadata: Metadata = {
   title: 'Threads Photo Downloader | Original Resolution JPG',
   description: 'Download high-resolution photos and image galleries from Meta Threads posts in original quality.',
+  alternates: { canonical: '/threads-photo' },
+  openGraph: {
+    title: 'Threads Photo Downloader | Original Resolution JPG | SocialVideoDownloader',
+    description: 'Download high-resolution photos and image galleries from Meta Threads posts in original quality.',
+    url: '/threads-photo',
+  },
 }
 
 const config: ToolPageConfig = {
