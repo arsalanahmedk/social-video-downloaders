@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'Step-by-step guide to downloading Instagram Reels on iPhone, Android and desktop: copy the Reel link, paste it into a downloader, and save the MP4.',
   alternates: { canonical: '/guides/how-to-download-instagram-reels' },
-  openGraph: { url: '/guides/how-to-download-instagram-reels' },
+  openGraph: {
+    url: '/guides/how-to-download-instagram-reels',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

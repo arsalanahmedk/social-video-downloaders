@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Facebook Video Downloader | Watch Videos & Clips HD | SocialVideoDownloader',
     description: 'Download public Facebook Watch videos, live replays, and video posts in crisp HD 1080p MP4.',
     url: '/facebook-video',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

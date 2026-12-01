@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: 'Supported Sites & Platforms Directory | SocialVideoDownloader',
     description: 'Complete directory of supported social media platforms, supported URL formats, and available media types on SocialVideoDownloader.',
     url: '/supported-sites',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -74,7 +75,7 @@ export default function SupportedSitesPage() {
                           {p.name.slice(0, 2).toUpperCase()}
                         </div>
                         <div>
-                          <h3 className="text-xl font-bold text-slate-900">{p.name}</h3>
+                          <h2 className="text-xl font-bold text-slate-900">{p.name}</h2>
                           <span className="text-xs font-semibold text-blue-600">
                             {p.tagline}
                           </span>

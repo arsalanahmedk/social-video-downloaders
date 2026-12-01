@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'What you can and cannot legally download: your own videos, public posts with permission, fair use, creator credit, and the content you must never download.',
   alternates: { canonical: '/guides/how-to-save-videos-for-offline-viewing-legally' },
-  openGraph: { url: '/guides/how-to-save-videos-for-offline-viewing-legally' },
+  openGraph: {
+    url: '/guides/how-to-save-videos-for-offline-viewing-legally',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

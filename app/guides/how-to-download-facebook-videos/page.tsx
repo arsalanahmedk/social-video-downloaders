@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'Step-by-step guide to downloading public Facebook videos and Reels on phone and desktop: copy the video link, paste it into a downloader, and save the MP4.',
   alternates: { canonical: '/guides/how-to-download-facebook-videos' },
-  openGraph: { url: '/guides/how-to-download-facebook-videos' },
+  openGraph: {
+    url: '/guides/how-to-download-facebook-videos',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

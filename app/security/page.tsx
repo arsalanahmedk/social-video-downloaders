@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: 'Security Architecture & SSRF Guardrails | SocialVideoDownloader',
     description: 'Understand the security principles, SSRF protections, and defensive safeguards built into SocialVideoDownloader.',
     url: '/security',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

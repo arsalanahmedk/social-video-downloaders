@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'Step-by-step guide to downloading public videos on Android with Chrome: copy the link, paste it into a browser-based downloader, save to Downloads.',
   alternates: { canonical: '/guides/how-to-download-videos-on-android' },
-  openGraph: { url: '/guides/how-to-download-videos-on-android' },
+  openGraph: {
+    url: '/guides/how-to-download-videos-on-android',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'TikTok Downloader Without Watermark | HD MP4 | SocialVideoDownloader',
     description: 'Download public TikTok videos in full 1080p HD without the floating watermark. Clean, fast, and free.',
     url: '/tiktok-no-watermark',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

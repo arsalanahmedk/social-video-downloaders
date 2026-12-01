@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'YouTube Shorts Downloader | 1080p Vertical Video | SocialVideoDownloader',
     description: 'Download public YouTube Shorts in Full HD MP4 or extract audio track as MP3. Fast, free, and no software required.',
     url: '/youtube-shorts',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

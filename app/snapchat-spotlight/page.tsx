@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Snapchat Spotlight Downloader | Vertical HD Video | SocialVideoDownloader',
     description: 'Download public Snapchat Spotlight clips and public stories in full vertical HD 1080p MP4.',
     url: '/snapchat-spotlight',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

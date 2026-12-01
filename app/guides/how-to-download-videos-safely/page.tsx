@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'A practical safety guide for downloading public videos: how to spot fake download buttons and pop-ups, why never to install random downloader apps.',
   alternates: { canonical: '/guides/how-to-download-videos-safely' },
-  openGraph: { url: '/guides/how-to-download-videos-safely' },
+  openGraph: {
+    url: '/guides/how-to-download-videos-safely',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

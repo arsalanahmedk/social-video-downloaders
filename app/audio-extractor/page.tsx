@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Universal Social Audio & MP3 Extractor | 320kbps Audio | SocialVideoDownloader',
     description: 'Extract and download MP3 audio from any public video on YouTube, TikTok, Instagram, Twitter, and Reddit.',
     url: '/audio-extractor',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

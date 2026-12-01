@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'How to save a public TikTok video without the bouncing watermark on iPhone, Android and desktop — copy the link, paste it into a downloader.',
   alternates: { canonical: '/guides/how-to-download-tiktok-videos-without-watermark' },
-  openGraph: { url: '/guides/how-to-download-tiktok-videos-without-watermark' },
+  openGraph: {
+    url: '/guides/how-to-download-tiktok-videos-without-watermark',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

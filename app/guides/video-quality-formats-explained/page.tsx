@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'What 1080p, 720p and 360p really mean, how MP4, MP3, JPG and M4A differ, and how to pick the right quality and format for every download.',
   alternates: { canonical: '/guides/video-quality-formats-explained' },
-  openGraph: { url: '/guides/video-quality-formats-explained' },
+  openGraph: {
+    url: '/guides/video-quality-formats-explained',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

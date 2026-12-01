@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Threads Video Downloader | Meta Threads Clips & Media | SocialVideoDownloader',
     description: 'Download public videos and clips from Meta Threads posts in 1080p Full HD MP4. Free and fast.',
     url: '/threads-video',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: 'Frequently Asked Questions (FAQ) | SocialVideoDownloader',
     description: 'Find clear answers to common questions about downloading social media videos, quality formats, privacy, and mobile usage.',
     url: '/faq',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

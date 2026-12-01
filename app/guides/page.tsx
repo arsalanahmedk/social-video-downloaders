@@ -10,7 +10,10 @@ export const metadata: Metadata = {
   description:
     'Step-by-step guides to downloading public Instagram Reels, TikTok videos, YouTube Shorts and Facebook videos.',
   alternates: { canonical: '/guides' },
-  openGraph: { url: '/guides' },
+  openGraph: {
+    url: '/guides',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 const GUIDE_DESCRIPTIONS: Record<string, string> = {

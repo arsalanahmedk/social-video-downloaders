@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'LinkedIn Video Downloader | Professional HD Videos | SocialVideoDownloader',
     description: 'Download public LinkedIn videos, keynote presentations, and business media in 1080p Full HD MP4.',
     url: '/linkedin-video',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

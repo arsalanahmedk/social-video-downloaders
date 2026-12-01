@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     title: 'About Us | SocialVideoDownloader',
     description: 'Learn about the mission, values, and permission-first philosophy behind SocialVideoDownloader.',
     url: '/about',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -63,9 +64,9 @@ export default function AboutPage() {
                 <div className="w-14 h-14 rounded-2xl bg-blue-600/10 text-blue-600 flex items-center justify-center">
                   <Target size={28} />
                 </div>
-                <h3 className="text-2xl font-bold text-slate-900 tracking-tight">
+                <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
                   The Mission
-                </h3>
+                </h2>
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                   Every day, creators, researchers, journalists, and students need to reference and archive public social media. Most downloader tools are plagued with pop-up ads, malware risks, and sketchy redirects. SocialVideoDownloader provides a modern, fast, secure alternative that puts user safety first.
                 </p>
@@ -76,9 +77,9 @@ export default function AboutPage() {
                 <div className="w-14 h-14 rounded-2xl bg-emerald-600/10 text-emerald-600 flex items-center justify-center">
                   <ShieldCheck size={28} />
                 </div>
-                <h3 className="text-2xl font-bold text-slate-900 tracking-tight">
+                <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
                   Permission-First Ethos
-                </h3>
+                </h2>
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                   We believe in the open web and personal responsibility. SocialVideoDownloader strictly operates on content made publicly visible by creators. We do not bypass logins, DRM, or private accounts, ensuring our platform remains compliant and respectful of digital rights.
                 </p>
@@ -89,9 +90,9 @@ export default function AboutPage() {
                 <div className="w-14 h-14 rounded-2xl bg-indigo-600/10 text-indigo-600 flex items-center justify-center">
                   <Users size={28} />
                 </div>
-                <h3 className="text-2xl font-bold text-slate-900 tracking-tight">
+                <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
                   Who We Serve
-                </h3>
+                </h2>
                 <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                   From content creators collecting inspiration to educators preparing classroom materials and analysts tracking cultural trends, SocialVideoDownloader empowers users worldwide with professional-grade media handling tools.
                 </p>

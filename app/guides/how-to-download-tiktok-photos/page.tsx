@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'Save the images from a public TikTok photo post or carousel as JPG files on iPhone, Android and desktop: copy the photo link, paste it into the downloader.',
   alternates: { canonical: '/guides/how-to-download-tiktok-photos' },
-  openGraph: { url: '/guides/how-to-download-tiktok-photos' },
+  openGraph: {
+    url: '/guides/how-to-download-tiktok-photos',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: 'Privacy Policy | SocialVideoDownloader',
     description: 'Learn about our data minimization, zero-logging, and privacy safeguards.',
     url: '/privacy',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

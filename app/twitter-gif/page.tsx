@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'X / Twitter GIF Downloader | GIF to MP4 | SocialVideoDownloader',
     description: 'Download animated GIFs from X (Twitter) posts as looping high-definition MP4 videos or GIF files.',
     url: '/twitter-gif',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'Save a public Instagram story or story highlight before it expires: copy the story link, paste it into the downloader.',
   alternates: { canonical: '/guides/how-to-download-instagram-stories' },
-  openGraph: { url: '/guides/how-to-download-instagram-stories' },
+  openGraph: {
+    url: '/guides/how-to-download-instagram-stories',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

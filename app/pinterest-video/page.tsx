@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Pinterest Video Downloader | HD MP4 | SocialVideoDownloader',
     description: 'Download public Pinterest videos, Idea Pins, and animated clips in 1080p Full HD MP4 directly to your device.',
     url: '/pinterest-video',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

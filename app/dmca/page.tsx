@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: 'DMCA & Copyright Policy | SocialVideoDownloader',
     description: 'Learn about our DMCA compliance, copyright holder protections, and takedown notice procedures.',
     url: '/dmca',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Facebook Reels Downloader | HD MP4 Video | SocialVideoDownloader',
     description: 'Download public Facebook Reels in Full HD 1080p MP4 directly to your device without quality loss.',
     url: '/facebook-reels',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

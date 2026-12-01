@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'Step-by-step guide to extracting audio from a public video as an MP3: paste the link, choose MP3, and save the sound on phone or desktop.',
   alternates: { canonical: '/guides/how-to-extract-audio-from-videos' },
-  openGraph: { url: '/guides/how-to-extract-audio-from-videos' },
+  openGraph: {
+    url: '/guides/how-to-extract-audio-from-videos',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

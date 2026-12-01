@@ -12,6 +12,7 @@ export const metadata: Metadata = {
     title: 'Help Center & Support | SocialVideoDownloader',
     description: 'Troubleshoot common issues, find answers to frequently asked questions, or contact the SocialVideoDownloader team.',
     url: '/help',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -89,7 +90,7 @@ export default function HelpPage() {
                   key={idx}
                   className="bg-[#f8fafc] border border-slate-200/80 rounded-3xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 space-y-3"
                 >
-                  <h3 className="text-lg font-bold text-slate-900 leading-snug">{item.q}</h3>
+                  <h2 className="text-lg font-bold text-slate-900 leading-snug">{item.q}</h2>
                   <p className="text-sm text-slate-600 leading-relaxed">{item.a}</p>
                 </div>
               ))}

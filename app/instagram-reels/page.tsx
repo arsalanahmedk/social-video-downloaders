@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Instagram Reels Downloader | HD MP4 Without Watermark | SocialVideoDownloader',
     description: 'Download public Instagram Reels in original 1080p Full HD video or audio track. Fast, free, and no login required.',
     url: '/instagram-reels',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

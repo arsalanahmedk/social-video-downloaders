@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Instagram Photo Downloader | High-Res JPG | SocialVideoDownloader',
     description: 'Download full-resolution public Instagram photos, multi-image carousel albums, and high-res cover pictures.',
     url: '/instagram-photo',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

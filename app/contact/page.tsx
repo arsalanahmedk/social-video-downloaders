@@ -69,7 +69,7 @@ export default function ContactPage() {
                   <div className="w-10 h-10 rounded-xl bg-blue-600/10 text-blue-600 flex items-center justify-center">
                     <Mail size={20} />
                   </div>
-                  <h3 className="text-lg font-bold text-slate-900">Email Support</h3>
+                  <h2 className="text-lg font-bold text-slate-900">Email Support</h2>
                   <p className="text-xs text-slate-500 leading-relaxed">
                     Direct inquiries for technical questions, platform updates, or DMCA requests.
                   </p>
@@ -82,7 +82,7 @@ export default function ContactPage() {
                   <div className="w-10 h-10 rounded-xl bg-emerald-600/10 text-emerald-600 flex items-center justify-center">
                     <ShieldCheck size={20} />
                   </div>
-                  <h3 className="text-lg font-bold text-slate-900">Security &amp; Legal</h3>
+                  <h2 className="text-lg font-bold text-slate-900">Security &amp; Legal</h2>
                   <p className="text-xs text-slate-500 leading-relaxed">
                     Report security advisories or copyright takedowns with expedited handling.
                   </p>

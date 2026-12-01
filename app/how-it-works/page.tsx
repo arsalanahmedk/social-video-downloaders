@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     title: 'How It Works | SocialVideoDownloader',
     description: 'Understand how SocialVideoDownloader resolves and extracts publicly accessible social media content with permission-first compliance.',
     url: '/how-it-works',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -84,9 +85,9 @@ export default function HowItWorksPage() {
                 01
               </div>
               <div className="space-y-4 flex-1">
-                <h3 className="text-2xl font-bold text-slate-900 tracking-tight">
+                <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
                   1. Client-Side Input &amp; Telemetry Sanitization
-                </h3>
+                </h2>
                 <p className="text-slate-600 leading-relaxed text-base">
                   When you paste a social media link, SocialVideoDownloader cleans tracking telemetry (such as UTM codes, click identifiers, and platform referral tags). The clean URL is parsed to extract the canonical host and post identifier.
                 </p>
@@ -109,9 +110,9 @@ export default function HowItWorksPage() {
                 02
               </div>
               <div className="space-y-4 flex-1">
-                <h3 className="text-2xl font-bold text-slate-900 tracking-tight">
+                <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
                   2. Server-Side SSRF &amp; Hostname Validation
-                </h3>
+                </h2>
                 <p className="text-slate-600 leading-relaxed text-base">
                   Security is paramount. Before any outbound connection is initiated, the URL is checked against our strict platform domain allowlist. Private IPv4/IPv6 ranges, loopbacks (127.0.0.1, localhost), and internal network hosts are completely blocked to eliminate SSRF attack vectors.
                 </p>
@@ -134,9 +135,9 @@ export default function HowItWorksPage() {
                 03
               </div>
               <div className="space-y-4 flex-1">
-                <h3 className="text-2xl font-bold text-slate-900 tracking-tight">
+                <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
                   3. Public Stream Inspection &amp; Format Discovery
-                </h3>
+                </h2>
                 <p className="text-slate-600 leading-relaxed text-base">
                   Our platform adapters query public CDN endpoints and Open Graph metadata to verify that the media is unrestricted and publicly visible. We discover available qualities (1080p Full HD, 720p, 480p, MP3 Audio, High-Res Thumbnails) and prepare them for download.
                 </p>
@@ -159,9 +160,9 @@ export default function HowItWorksPage() {
                 04
               </div>
               <div className="space-y-4 flex-1">
-                <h3 className="text-2xl font-bold text-slate-900 tracking-tight">
+                <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
                   4. High-Speed Direct Stream Delivery
-                </h3>
+                </h2>
                 <p className="text-slate-600 leading-relaxed text-base">
                   When you select your format and hit download, SocialVideoDownloader streams the media directly to your browser with appropriate attachment headers. The media is saved to your device in the format you selected.
                 </p>

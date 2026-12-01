@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'Step-by-step guide to downloading public Pinterest video Pins as MP4 on phone and desktop: copy the Pin link, paste it into a downloader, pick a quality.',
   alternates: { canonical: '/guides/how-to-download-pinterest-videos' },
-  openGraph: { url: '/guides/how-to-download-pinterest-videos' },
+  openGraph: {
+    url: '/guides/how-to-download-pinterest-videos',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'Step-by-step guide to downloading YouTube Shorts as MP4 or MP3 on phone and desktop: copy the Short link, paste it into a downloader, pick a format.',
   alternates: { canonical: '/guides/how-to-download-youtube-shorts' },
-  openGraph: { url: '/guides/how-to-download-youtube-shorts' },
+  openGraph: {
+    url: '/guides/how-to-download-youtube-shorts',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

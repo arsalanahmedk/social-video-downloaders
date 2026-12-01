@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     title: 'Terms of Service & Fair Use | SocialVideoDownloader',
     description: 'Understand the terms of service, public access policy, and copyright guidelines for SocialVideoDownloader.',
     url: '/terms',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

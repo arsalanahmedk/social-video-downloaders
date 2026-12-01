@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Pinterest Photo Downloader | Full-Res JPG | SocialVideoDownloader',
     description: 'Download original full-resolution Pinterest image pins, wallpapers, and aesthetic photos in maximum quality.',
     url: '/pinterest-photo',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'X / Twitter Video Downloader | HD MP4 | SocialVideoDownloader',
     description: 'Download video clips from X (Twitter) posts in 1080p, 720p, or extract MP3 audio. Fast, free, and secure.',
     url: '/twitter-video',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 

@@ -6,7 +6,10 @@ export const metadata: Metadata = {
   description:
     'Save an animated GIF from a public X (Twitter) post on iPhone, Android and desktop: copy the post link, paste it into the downloader.',
   alternates: { canonical: '/guides/how-to-download-twitter-gifs' },
-  openGraph: { url: '/guides/how-to-download-twitter-gifs' },
+  openGraph: {
+    url: '/guides/how-to-download-twitter-gifs',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function GuidePage() {

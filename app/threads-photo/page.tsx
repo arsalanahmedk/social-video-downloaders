@@ -9,6 +9,7 @@ export const metadata: Metadata = {
     title: 'Threads Photo Downloader | Original Resolution JPG | SocialVideoDownloader',
     description: 'Download high-resolution photos and image galleries from Meta Threads posts in original quality.',
     url: '/threads-photo',
+    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 
