@@ -11,6 +11,7 @@ import { PlatformDirectory } from '@/components/neurex/platform-directory'
 import { HowItWorksSection } from '@/components/neurex/how-it-works-section'
 import { ComplianceAndFAQ } from '@/components/neurex/compliance-and-faq'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
+import { AdsterraBanner } from '@/components/ads/adsterra-banner'
 import { GUIDE_LINKS } from './guides/guide-layout'
 
 // Guides featured on the homepage, in display order.
@@ -42,6 +43,9 @@ export default function HomePage() {
 
         {/* 3. Hero Visual Showcase Banner (Screenshot 4: Royal Blue Container, Creator Portrait, Floating Balance/Metrics Cards with Animations) */}
         <HeroShowcase />
+
+        {/* Adsterra banner ad (160x600, Placement ID 32592950), approved 1 Dec 2026 */}
+        <AdsterraBanner />
 
         {/* 4. What the tool does — honest feature cards, no usage statistics */}
         <ImpactStats />
