@@ -3,6 +3,7 @@ import { GeistSans } from 'geist/font/sans'
 import { GeistMono } from 'geist/font/mono'
 import { ThemeProvider } from '@/components/theme-provider'
 import { AppToaster, DynamicViewportScript } from '@/components/ui/toaster'
+import { AdsterraSocialBar } from '@/components/ads/adsterra-socialbar'
 import './globals.css'
 
 export const viewport: Viewport = {
@@ -164,6 +165,7 @@ gtag('config', 'G-5LVLDHHPKC');`
           {children}
           <DynamicViewportScript />
           <AppToaster />
+          <AdsterraSocialBar />
         </ThemeProvider>
       </body>
     </html>
