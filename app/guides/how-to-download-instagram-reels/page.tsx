@@ -2,9 +2,9 @@ import type { Metadata } from 'next'
 import { GuideLayout } from '../guide-layout'
 
 export const metadata: Metadata = {
-  title: 'How to Download Instagram Reels',
+  title: 'How to Download Instagram Reels Without an App',
   description:
-    'Step-by-step guide to downloading Instagram Reels on iPhone, Android and desktop: copy the Reel link, paste it into a downloader, and save the MP4.',
+    'Download Instagram Reels without installing any app, on iPhone, Android and desktop: copy the Reel link, paste it into a browser downloader, and save the MP4 file.',
   alternates: { canonical: '/guides/how-to-download-instagram-reels' },
   openGraph: {
     url: '/guides/how-to-download-instagram-reels',
@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 export default function GuidePage() {
   return (
     <GuideLayout
-      title="How to Download Instagram Reels"
-      description="Instagram lets you save Reels inside the app, but only for watching later in Instagram itself — you cannot find the file in your gallery or send it to an editor. This guide shows how to save a public Reel as an MP4 file on your phone or computer, in the quality Instagram provides, and what to do when a Reel refuses to download."
+      title="How to Download Instagram Reels Without an App"
+      description="Instagram lets you save Reels inside the app, but only for watching later in Instagram itself — you cannot find the file in your gallery or send it to an editor. This guide shows how to save a public Reel as an MP4 file in your browser, with no app to install and no login, on your phone or computer — and what to do when a Reel refuses to download."
       currentSlug="how-to-download-instagram-reels"
     >
       <p>
@@ -34,6 +34,21 @@ export default function GuidePage() {
         a clever trick. Likewise, downloading a Reel does not make it yours. The creator still owns it,
         so keep it for personal use unless they have given you permission to do more. If you are unsure
         whether you have permission, ask — most creators are happy to say yes when you credit them.
+      </p>
+
+      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">No app needed: Save is not the same as downloading</h2>
+      <p>
+        Instagram offers two things that sound alike and are not. Tapping Save (the
+        bookmark icon) stores the Reel inside Instagram, for watching later in the app
+        only — there is no file on your phone, nothing in your gallery, and nothing you
+        can send to an editor. Instagram&apos;s own download button, where the creator
+        allows it, does produce a file, but it stamps the creator&apos;s username across
+        the video. The browser method in this guide needs neither: no app to install, no
+        account to connect, and no stamp added. You open this site in Safari, Chrome, or
+        any desktop browser, paste the Reel link, and receive the original file
+        Instagram streams — the same MP4, without the watermark Instagram&apos;s button
+        adds. That is the whole difference, and it is why searching for
+        &ldquo;without app&rdquo; leads here: the app was never the missing piece.
       </p>
 
       <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the Reel link</h2>

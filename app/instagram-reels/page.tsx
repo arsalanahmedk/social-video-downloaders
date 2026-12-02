@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 const config: ToolPageConfig = {
   slug: 'instagram-reels',
   guideSlug: 'how-to-download-instagram-reels',
-  guideTitle: 'How to Download Instagram Reels',
+  guideTitle: 'How to Download Instagram Reels Without an App',
   title: 'Instagram Reels Downloader',
   headline: 'Instagram Reels Downloader',
   subtitle: 'Save public Instagram Reels as Full HD MP4 files with synchronised audio, or extract just the soundtrack as MP3. You get the original file Instagram streams to viewers — no extra watermark, no app install, no login — on iPhone, Android, or desktop.',

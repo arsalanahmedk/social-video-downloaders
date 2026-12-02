@@ -5,7 +5,7 @@ import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { ArrowRight, BookOpen, ShieldCheck } from 'lucide-react'
 
 export const GUIDE_LINKS = [
-  { slug: 'how-to-download-instagram-reels', title: 'How to Download Instagram Reels' },
+  { slug: 'how-to-download-instagram-reels', title: 'How to Download Instagram Reels Without an App' },
   { slug: 'how-to-download-tiktok-videos-without-watermark', title: 'How to Download TikTok Videos Without Watermark' },
   { slug: 'how-to-download-youtube-shorts', title: 'How to Download YouTube Shorts' },
   { slug: 'how-to-download-facebook-videos', title: 'How to Download Facebook Videos' },
@@ -20,6 +20,8 @@ export const GUIDE_LINKS = [
   { slug: 'how-to-download-twitter-gifs', title: 'How to Download X (Twitter) GIFs' },
   { slug: 'how-to-download-facebook-reels', title: 'How to Download Facebook Reels' },
   { slug: 'video-quality-formats-explained', title: 'Video Quality and Formats Explained' },
+  { slug: 'how-to-download-video-from-a-link', title: 'How to Download a Video From a Link' },
+  { slug: 'how-to-download-videos-without-watermark', title: 'How to Download Videos Without Watermark' },
 ]
 
 // Publish / last-edit dates per guide, matching the sitemap's honest lastmod.
@@ -43,6 +45,9 @@ export const GUIDE_DATES: Record<string, { published: string; modified: string }
   'how-to-download-twitter-gifs': { published: '2026-11-23', modified: '2026-11-23' },
   'how-to-download-facebook-reels': { published: '2026-11-23', modified: '2026-11-23' },
   'video-quality-formats-explained': { published: '2026-11-23', modified: '2026-11-23' },
+  // Fourth batch, published 2 Dec 2026.
+  'how-to-download-video-from-a-link': { published: '2026-12-02', modified: '2026-12-02' },
+  'how-to-download-videos-without-watermark': { published: '2026-12-02', modified: '2026-12-02' },
 }
 
 // Dedicated tool page for each guide, so guide readers can jump straight to
@@ -59,6 +64,8 @@ const GUIDE_TOOLS: Record<string, { href: string; label: string }> = {
   'how-to-download-instagram-stories': { href: '/instagram-stories', label: 'Instagram Stories Downloader' },
   'how-to-download-twitter-gifs': { href: '/twitter-gif', label: 'X (Twitter) GIF Downloader' },
   'how-to-download-facebook-reels': { href: '/facebook-reels', label: 'Facebook Reels Downloader' },
+  'how-to-download-video-from-a-link': { href: '/media-downloader', label: 'Media Downloader' },
+  'how-to-download-videos-without-watermark': { href: '/media-downloader', label: 'Media Downloader' },
 }
 
 export function GuideLayout({
