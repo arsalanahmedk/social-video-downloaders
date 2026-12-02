@@ -36,6 +36,10 @@ export const metadata: Metadata = {
   creator: 'SocialVideoDownloader',
   publisher: 'SocialVideoDownloader',
   category: 'technology',
+  // HilltopAds website ownership verification (added 2 Dec 2026).
+  other: {
+    '96d87bcf9dffbe58ca730f0825fd65a3fabf6ae2': '96d87bcf9dffbe58ca730f0825fd65a3fabf6ae2',
+  },
   alternates: {
     canonical: '/'
   },
