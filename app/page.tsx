@@ -12,6 +12,7 @@ import { HowItWorksSection } from '@/components/neurex/how-it-works-section'
 import { ComplianceAndFAQ } from '@/components/neurex/compliance-and-faq'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { AdsterraBanner } from '@/components/ads/adsterra-banner'
+import { HilltopAdsBanner } from '@/components/ads/hilltopads-banner'
 import { GUIDE_LINKS } from './guides/guide-layout'
 
 // Guides featured on the homepage, in display order.
@@ -46,6 +47,9 @@ export default function HomePage() {
 
         {/* Adsterra banner ad (160x600, Placement ID 32592950), approved 1 Dec 2026 */}
         <AdsterraBanner />
+
+        {/* HilltopAds MultiTag banner ad (300x250), zone created 2 Dec 2026 */}
+        <HilltopAdsBanner />
 
         {/* 4. What the tool does — honest feature cards, no usage statistics */}
         <ImpactStats />
