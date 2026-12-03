@@ -2,39 +2,95 @@
 
 SocialVideoDownloader is a free web tool for downloading publicly accessible
 videos, photos, and audio from social media platforms. No account, no app,
-no payment. Only content marked public by its poster can be downloaded;
-private content is never accessed.
+no payment. Only content that is public, or the user's own content they have
+permission to save, can be downloaded. Private content, login-walled content,
+and content the poster has restricted are never accessed.
+
+Full published text of every page, for AI search and answer engines:
+https://www.socialvideodownloader.online/llms-full.txt
+
+## Honest limitations
+
+- TikTok video downloads frequently fail because TikTok blocks datacenter
+  IP addresses; TikTok photos work through a proxy route.
+- LinkedIn is login-walled: most LinkedIn videos cannot be downloaded.
+- Reddit blocks cloud IP addresses, so Reddit downloads often fail.
+- Snapchat downloads frequently time out.
+- Threads has no supported extractor, so Threads downloads are unavailable.
+- Watermarks that creators burn into a video cannot be removed; only
+  platform-added overlays are absent when the platform serves a clean file.
+- Downloading is only for content the user owns or has permission to save,
+  and must respect each platform's terms and the rights of creators.
 
 ## Tools
 
-- Homepage: https://www.socialvideodownloader.online/
+- Homepage (all platforms): https://www.socialvideodownloader.online/
 - Instagram Downloader: https://www.socialvideodownloader.online/instagram
+- Instagram Reels Downloader: https://www.socialvideodownloader.online/instagram-reels
+- Instagram Photo Downloader: https://www.socialvideodownloader.online/instagram-photo
+- Instagram Stories Downloader: https://www.socialvideodownloader.online/instagram-stories
+- Instagram Video Downloader: https://www.socialvideodownloader.online/instagram-video
 - TikTok Downloader: https://www.socialvideodownloader.online/tiktok
+- TikTok No Watermark: https://www.socialvideodownloader.online/tiktok-no-watermark
+- TikTok Photo Downloader: https://www.socialvideodownloader.online/tiktok-photo
+- TikTok Audio Downloader: https://www.socialvideodownloader.online/tiktok-audio
 - YouTube Downloader: https://www.socialvideodownloader.online/youtube
+- YouTube Shorts Downloader: https://www.socialvideodownloader.online/youtube-shorts
+- YouTube to MP3: https://www.socialvideodownloader.online/youtube-to-mp3
+- YouTube Thumbnail Grabber: https://www.socialvideodownloader.online/youtube-thumbnail
 - Facebook Downloader: https://www.socialvideodownloader.online/facebook
+- Facebook Reels Downloader: https://www.socialvideodownloader.online/facebook-reels
+- Facebook Video Downloader: https://www.socialvideodownloader.online/facebook-video
 - X / Twitter Downloader: https://www.socialvideodownloader.online/twitter
+- X / Twitter Video Downloader: https://www.socialvideodownloader.online/twitter-video
+- X / Twitter GIF Downloader: https://www.socialvideodownloader.online/twitter-gif
 - Pinterest Downloader: https://www.socialvideodownloader.online/pinterest
+- Pinterest Photo Downloader: https://www.socialvideodownloader.online/pinterest-photo
+- Pinterest Video Downloader: https://www.socialvideodownloader.online/pinterest-video
 - Reddit Downloader: https://www.socialvideodownloader.online/reddit
+- Reddit Video Downloader: https://www.socialvideodownloader.online/reddit-video
 - LinkedIn Downloader: https://www.socialvideodownloader.online/linkedin
+- LinkedIn Video Downloader: https://www.socialvideodownloader.online/linkedin-video
 - Snapchat Downloader: https://www.socialvideodownloader.online/snapchat
+- Snapchat Spotlight Downloader: https://www.socialvideodownloader.online/snapchat-spotlight
 - Threads Downloader: https://www.socialvideodownloader.online/threads
+- Threads Photo Downloader: https://www.socialvideodownloader.online/threads-photo
+- Threads Video Downloader: https://www.socialvideodownloader.online/threads-video
+- Media Downloader (all platforms, video/photo/audio): https://www.socialvideodownloader.online/media-downloader
+- Photo Downloader (all platforms): https://www.socialvideodownloader.online/photo-downloader
 - Audio Extractor (video to MP3): https://www.socialvideodownloader.online/audio-extractor
 - Thumbnail Grabber: https://www.socialvideodownloader.online/thumbnail-grabber
 
 ## Guides
 
 - All guides: https://www.socialvideodownloader.online/guides
-- How to Download Instagram Reels: https://www.socialvideodownloader.online/guides/how-to-download-instagram-reels
+- How to Download Instagram Reels Without an App: https://www.socialvideodownloader.online/guides/how-to-download-instagram-reels
 - How to Download TikTok Videos Without Watermark: https://www.socialvideodownloader.online/guides/how-to-download-tiktok-videos-without-watermark
+- How to Download TikTok Photos: https://www.socialvideodownloader.online/guides/how-to-download-tiktok-photos
 - How to Download YouTube Shorts: https://www.socialvideodownloader.online/guides/how-to-download-youtube-shorts
 - How to Download Facebook Videos: https://www.socialvideodownloader.online/guides/how-to-download-facebook-videos
+- How to Download Facebook Reels: https://www.socialvideodownloader.online/guides/how-to-download-facebook-reels
+- How to Download X / Twitter Videos: https://www.socialvideodownloader.online/guides/how-to-download-x-twitter-videos
+- How to Download Twitter GIFs: https://www.socialvideodownloader.online/guides/how-to-download-twitter-gifs
+- How to Download Pinterest Videos: https://www.socialvideodownloader.online/guides/how-to-download-pinterest-videos
+- How to Download Instagram Stories: https://www.socialvideodownloader.online/guides/how-to-download-instagram-stories
+- How to Download a Video from a Link: https://www.socialvideodownloader.online/guides/how-to-download-video-from-a-link
+- How to Download Videos Without Watermark: https://www.socialvideodownloader.online/guides/how-to-download-videos-without-watermark
+- How to Download Videos on Android: https://www.socialvideodownloader.online/guides/how-to-download-videos-on-android
+- How to Download Videos Safely: https://www.socialvideodownloader.online/guides/how-to-download-videos-safely
 - How to Extract Audio from Videos: https://www.socialvideodownloader.online/guides/how-to-extract-audio-from-videos
+- How to Save Videos for Offline Viewing Legally: https://www.socialvideodownloader.online/guides/how-to-save-videos-for-offline-viewing-legally
+- Video Quality and Formats Explained: https://www.socialvideodownloader.online/guides/video-quality-formats-explained
 
-## Policies
+## About and policies
 
+- About: https://www.socialvideodownloader.online/about
+- How it works: https://www.socialvideodownloader.online/how-it-works
+- Supported sites: https://www.socialvideodownloader.online/supported-sites
+- FAQ: https://www.socialvideodownloader.online/faq
+- Help: https://www.socialvideodownloader.online/help
+- Contact: https://www.socialvideodownloader.online/contact
 - Privacy: https://www.socialvideodownloader.online/privacy
 - Terms: https://www.socialvideodownloader.online/terms
 - DMCA: https://www.socialvideodownloader.online/dmca
-- How it works: https://www.socialvideodownloader.online/how-it-works
-- Supported sites: https://www.socialvideodownloader.online/supported-sites
-- Contact: https://www.socialvideodownloader.online/contact
+- Security: https://www.socialvideodownloader.online/security
