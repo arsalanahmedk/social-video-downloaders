@@ -22,6 +22,10 @@ export const GUIDE_LINKS = [
   { slug: 'video-quality-formats-explained', title: 'Video Quality and Formats Explained' },
   { slug: 'how-to-download-video-from-a-link', title: 'How to Download a Video From a Link' },
   { slug: 'how-to-download-videos-without-watermark', title: 'How to Download Videos Without Watermark' },
+  { slug: 'how-to-download-instagram-photos-on-iphone', title: 'How to Download Instagram Photos on iPhone' },
+  { slug: 'how-to-save-facebook-videos-to-phone-gallery', title: 'How to Save Facebook Videos to Your Phone Gallery' },
+  { slug: 'how-to-download-pinterest-videos-on-iphone', title: 'How to Download Pinterest Videos on iPhone' },
+  { slug: 'how-to-save-instagram-reels-to-camera-roll', title: 'How to Save Instagram Reels to Your Camera Roll' },
 ]
 
 // Publish / last-edit dates per guide, matching the sitemap's honest lastmod.
@@ -48,6 +52,11 @@ export const GUIDE_DATES: Record<string, { published: string; modified: string }
   // Fourth batch, published 2 Dec 2026.
   'how-to-download-video-from-a-link': { published: '2026-12-02', modified: '2026-12-02' },
   'how-to-download-videos-without-watermark': { published: '2026-12-02', modified: '2026-12-02' },
+  // Fifth batch, published 3 Dec 2026.
+  'how-to-download-instagram-photos-on-iphone': { published: '2026-12-03', modified: '2026-12-03' },
+  'how-to-save-facebook-videos-to-phone-gallery': { published: '2026-12-03', modified: '2026-12-03' },
+  'how-to-download-pinterest-videos-on-iphone': { published: '2026-12-03', modified: '2026-12-03' },
+  'how-to-save-instagram-reels-to-camera-roll': { published: '2026-12-03', modified: '2026-12-03' },
 }
 
 // Dedicated tool page for each guide, so guide readers can jump straight to
@@ -66,6 +75,10 @@ const GUIDE_TOOLS: Record<string, { href: string; label: string }> = {
   'how-to-download-facebook-reels': { href: '/facebook-reels', label: 'Facebook Reels Downloader' },
   'how-to-download-video-from-a-link': { href: '/media-downloader', label: 'Media Downloader' },
   'how-to-download-videos-without-watermark': { href: '/media-downloader', label: 'Media Downloader' },
+  'how-to-download-instagram-photos-on-iphone': { href: '/instagram-photo', label: 'Instagram Photo Downloader' },
+  'how-to-save-facebook-videos-to-phone-gallery': { href: '/facebook-video', label: 'Facebook Video Downloader' },
+  'how-to-download-pinterest-videos-on-iphone': { href: '/pinterest-video', label: 'Pinterest Video Downloader' },
+  'how-to-save-instagram-reels-to-camera-roll': { href: '/instagram-reels', label: 'Instagram Reels Downloader' },
 }
 
 export function GuideLayout({

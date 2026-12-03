@@ -25,6 +25,10 @@ const SEO_ROUTES = [
   'guides/how-to-download-facebook-reels',
   'guides/how-to-download-video-from-a-link',
   'guides/how-to-download-videos-without-watermark',
+  'guides/how-to-download-instagram-photos-on-iphone',
+  'guides/how-to-save-facebook-videos-to-phone-gallery',
+  'guides/how-to-download-pinterest-videos-on-iphone',
+  'guides/how-to-save-instagram-reels-to-camera-roll',
   'guides/video-quality-formats-explained',
   'help',
   'how-it-works',
@@ -66,8 +70,8 @@ const SEO_ROUTES = [
 const LASTMOD: Record<string, string> = {
   // Homepage: explainer section added 23 Nov 2026.
   '': '2026-11-23',
-  // Guides hub: now lists all 17 guides since 2 Dec 2026.
-  'guides': '2026-12-02',
+  // Guides hub: now lists all 21 guides since 3 Dec 2026.
+  'guides': '2026-12-03',
   // All 15 guides: first batch published 13 Nov, second batch 18 Nov, third
   // batch 23 Nov — every guide's prose was expanded 23 Nov 2026, so the
   // honest last-modified date for all of them is 23 Nov.
@@ -87,6 +91,10 @@ const LASTMOD: Record<string, string> = {
   'guides/how-to-download-facebook-reels': '2026-11-23',
   'guides/how-to-download-video-from-a-link': '2026-12-02',
   'guides/how-to-download-videos-without-watermark': '2026-12-02',
+  'guides/how-to-download-instagram-photos-on-iphone': '2026-12-03',
+  'guides/how-to-save-facebook-videos-to-phone-gallery': '2026-12-03',
+  'guides/how-to-download-pinterest-videos-on-iphone': '2026-12-03',
+  'guides/how-to-save-instagram-reels-to-camera-roll': '2026-12-03',
   'guides/video-quality-formats-explained': '2026-11-23',
   // Info pages expanded 23 Nov 2026.
   'about': '2026-11-23',
