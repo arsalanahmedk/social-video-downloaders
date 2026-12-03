@@ -137,7 +137,11 @@ gtag('config', 'G-5LVLDHHPKC');`
                   name: 'SocialVideoDownloader',
                   url: 'https://www.socialvideodownloader.online',
                   logo: 'https://www.socialvideodownloader.online/icon.svg',
-                  description: 'A permission-first tool for downloading publicly accessible social media media.'
+                  description: 'A permission-first tool for downloading publicly accessible social media media.',
+                  sameAs: [
+                    'https://github.com/arsalanahmedk/social-video-downloaders',
+                    'https://www.linkedin.com/in/arsalan-ahmed-khan-b4a9a2310'
+                  ]
                 },
                 {
                   '@type': 'WebSite',
