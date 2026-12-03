@@ -21,8 +21,8 @@ const PHOTO_PAGES = [
   { title: 'Instagram Photo Downloader', href: '/instagram-photo', badge: 'Posts & carousels', desc: 'Single photos and every slide of a carousel, at the full resolution Instagram serves — including share links carrying ?igsh= codes.' },
   { title: 'TikTok Photo Downloader', href: '/tiktok-photo', badge: 'Slideshows', desc: 'Photo posts and slideshows as JPGs in the creator’s order, through the proxy route that makes TikTok photos far more reliable than TikTok videos.' },
   { title: 'Pinterest Photo Downloader', href: '/pinterest-photo', badge: 'Full-size pins', desc: 'One pin image at full size, not the thumbnail. Whole-board download is not offered — one pin at a time, honestly.' },
-  { title: 'Facebook Photo Downloader', href: '/facebook-video', badge: 'Public photo posts', desc: 'Photos from public Facebook posts via the Facebook tool page. Private groups and login-gated posts are out of reach.' },
-  { title: 'X (Twitter) Photo Downloader', href: '/twitter-video', badge: 'Post photos', desc: 'Photos attached to public X posts, including multi-photo posts, through the X tool page alongside its video and GIF options.' },
+  { title: 'Facebook Photo Downloader', href: '/facebook-photo', badge: 'Public photo posts', desc: 'Photos from public Facebook posts as JPGs, at the quality Facebook serves. Private groups and login-gated posts are out of reach.' },
+  { title: 'X (Twitter) Photo Downloader', href: '/twitter-photo', badge: 'Post photos', desc: 'Every photo attached to a public X post, each as its own full-size JPG — including multi-photo posts.' },
 ]
 
 const FAQS = [
