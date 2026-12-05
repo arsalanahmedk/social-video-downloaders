@@ -41,6 +41,8 @@ const config: ToolPageConfig = {
     { step: '05', title: 'Keep the Source Link', desc: 'Save the Pin link alongside the file — a note with the creator and board name — so you know where the image came from and whether you may reuse it.' }
   ],
   faqs: [
+    { q: 'What is a Pinterest image downloader?', a: 'A Pinterest image downloader saves the original full-resolution image behind a public Pin as a JPG file. Paste the Pin link into the tool above, and it returns the largest version Pinterest holds for that Pin — 736 pixels wide at minimum, often 1000 pixels or more.' },
+    { q: 'How does a Pinterest photo download work?', a: 'A Pinterest photo download takes a public Pin link and returns the photo as a JPG at the largest resolution the creator uploaded. Copy the Pin link in the Pinterest app, paste it above, and download the file — no account, no app, and no payment.' },
     { q: 'Why is this better than right-clicking "Save Image As"?', a: 'Right-clicking in Pinterest often saves the compressed preview thumbnail. SocialVideoDownloader locates the original full-size upload, which can be several times larger and visibly sharper.' },
     { q: 'Can I download GIFs from Pinterest?', a: 'Yes! Animated GIF pins are also extracted in original quality. They arrive in the animated format Pinterest serves, so the motion is preserved rather than frozen into a still frame.' },
     { q: 'What resolution will I get?', a: 'The largest version the creator uploaded — 736 pixels wide at minimum, often 1000 pixels or more, sometimes the full camera resolution. Pinterest compresses uploads, so even the original is a compressed JPG, good for screens and small prints but not for large-format printing.' },

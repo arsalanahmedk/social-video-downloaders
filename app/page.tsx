@@ -103,7 +103,7 @@ export default function HomePage() {
                 href="/guides"
                 className="inline-flex items-center gap-1.5 text-base font-semibold text-blue-600 hover:text-blue-700"
               >
-                View all 15 guides <ArrowRight size={16} />
+                View all 21 guides <ArrowRight size={16} />
               </Link>
             </div>
           </div>
@@ -122,6 +122,21 @@ export default function HomePage() {
             </div>
 
             <div className="bg-[#f8fafc] border border-slate-200/80 rounded-[32px] p-8 sm:p-12 shadow-sm space-y-5">
+              <h3 className="text-xl sm:text-2xl font-bold text-slate-900">
+                Free social media video downloader
+              </h3>
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                A free social media video downloader saves public videos, photos, and audio from
+                Instagram, TikTok, YouTube, Facebook, X, Pinterest, and more, as files on your own
+                device. Paste the link of a public post, pick the format offered, and download —
+                free, with no account, no app install, and no payment.
+              </p>
+              <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                Only public posts can be downloaded, and the file you get is the quality the
+                platform serves — nothing is upscaled or enhanced. Private posts, login-walled
+                content, and deleted posts are out of reach for any legitimate tool, including
+                this one.
+              </p>
               <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
                 When you paste a link, our server asks the platform&apos;s public
                 page for the media attached to that post — the same public page

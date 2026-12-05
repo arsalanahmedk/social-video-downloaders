@@ -37,6 +37,21 @@ export default function GuidePage() {
         you plan to reuse the audio anywhere, ask the creator first.
       </p>
 
+      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Extract Audio from Facebook Video</h2>
+      <p>
+        To extract audio from a Facebook video, copy the link of the public Facebook video and
+        paste it into the audio extractor, then choose the MP3 option. The tool returns the
+        video&apos;s soundtrack as an MP3 file, at the quality Facebook serves, with no install
+        and no account.
+      </p>
+      <p>
+        Public Watch videos, public video posts, and public Reels all work the same way, and the
+        steps below apply to each of them. Friends-only videos and private-group videos cannot be
+        used, because their audio is not public, and a live broadcast has no finished file until
+        the replay is published. For anything else on Facebook, the link you copy for the video
+        is the link the extractor needs.
+      </p>
+
       <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the video link</h2>
       <p>
         Copy the link exactly as you would for a video download. Open the video, tap the share

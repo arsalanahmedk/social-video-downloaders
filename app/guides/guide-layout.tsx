@@ -40,11 +40,11 @@ export const GUIDE_DATES: Record<string, { published: string; modified: string }
   'how-to-save-videos-for-offline-viewing-legally': { published: '2026-11-13', modified: '2026-11-23' },
   'how-to-download-x-twitter-videos': { published: '2026-11-18', modified: '2026-11-23' },
   'how-to-download-pinterest-videos': { published: '2026-11-18', modified: '2026-11-23' },
-  'how-to-extract-audio-from-videos': { published: '2026-11-18', modified: '2026-11-23' },
+  'how-to-extract-audio-from-videos': { published: '2026-11-18', modified: '2026-12-04' },
   'how-to-download-videos-on-android': { published: '2026-11-18', modified: '2026-11-23' },
   'how-to-download-videos-safely': { published: '2026-11-18', modified: '2026-11-23' },
   // Third batch, published 23 Nov 2026.
-  'how-to-download-tiktok-photos': { published: '2026-11-23', modified: '2026-11-23' },
+  'how-to-download-tiktok-photos': { published: '2026-11-23', modified: '2026-12-04' },
   'how-to-download-instagram-stories': { published: '2026-11-23', modified: '2026-11-23' },
   'how-to-download-twitter-gifs': { published: '2026-11-23', modified: '2026-11-23' },
   'how-to-download-facebook-reels': { published: '2026-11-23', modified: '2026-11-23' },

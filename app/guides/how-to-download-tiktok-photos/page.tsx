@@ -40,6 +40,21 @@ export default function GuidePage() {
         are glad to be asked.
       </p>
 
+      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">TikTok Photo Downloader</h2>
+      <p>
+        A TikTok photo downloader saves the images from a public TikTok photo post as JPG files.
+        Copy the link of the photo post — the /photo/ link, not a video link — paste it into the
+        downloader, and each image in the carousel is offered as a separate JPG at the resolution
+        TikTok serves.
+      </p>
+      <p>
+        Photo posts resolve far more reliably than TikTok videos, because they are fetched through
+        a different route that TikTok does not block in the same way. The slideshow soundtrack is
+        not part of the image files, so the music stays inside the app — what you download is the
+        photographs themselves, at full quality, ready to keep for reference or use with the
+        creator&apos;s permission.
+      </p>
+
       <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the photo post link</h2>
       <p>
         Open TikTok and find the photo post. You can tell it is a photo post rather than a video

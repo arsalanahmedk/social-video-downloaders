@@ -69,7 +69,7 @@ const SEO_ROUTES = [
 // discount the sitemap, so these are pinned to real publish/edit dates.
 const LASTMOD: Record<string, string> = {
   // Homepage: explainer section added 23 Nov 2026.
-  '': '2026-11-23',
+  '': '2026-12-04',
   // Guides hub: now lists all 21 guides since 3 Dec 2026.
   'guides': '2026-12-03',
   // All 15 guides: first batch published 13 Nov, second batch 18 Nov, third
@@ -82,10 +82,10 @@ const LASTMOD: Record<string, string> = {
   'guides/how-to-save-videos-for-offline-viewing-legally': '2026-11-23',
   'guides/how-to-download-x-twitter-videos': '2026-11-23',
   'guides/how-to-download-pinterest-videos': '2026-11-23',
-  'guides/how-to-extract-audio-from-videos': '2026-11-23',
+  'guides/how-to-extract-audio-from-videos': '2026-12-04',
   'guides/how-to-download-videos-on-android': '2026-11-23',
   'guides/how-to-download-videos-safely': '2026-11-23',
-  'guides/how-to-download-tiktok-photos': '2026-11-23',
+  'guides/how-to-download-tiktok-photos': '2026-12-04',
   'guides/how-to-download-instagram-stories': '2026-11-23',
   'guides/how-to-download-twitter-gifs': '2026-11-23',
   'guides/how-to-download-facebook-reels': '2026-11-23',
@@ -117,7 +117,7 @@ const LASTMOD: Record<string, string> = {
   'instagram-video': '2026-12-02',
   'linkedin-video': '2026-11-23',
   'media-downloader': '2026-12-02',
-  'pinterest-photo': '2026-11-23',
+  'pinterest-photo': '2026-12-04',
   'pinterest-video': '2026-12-02',
   'photo-downloader': '2026-12-03',
   'reddit-video': '2026-11-23',
@@ -125,7 +125,7 @@ const LASTMOD: Record<string, string> = {
   'threads-photo': '2026-11-23',
   'threads-video': '2026-11-23',
   'thumbnail-grabber': '2026-11-23',
-  'tiktok-audio': '2026-11-23',
+  'tiktok-audio': '2026-12-04',
   'tiktok-no-watermark': '2026-11-23',
   'tiktok-photo': '2026-12-02',
   'twitter-gif': '2026-11-23',

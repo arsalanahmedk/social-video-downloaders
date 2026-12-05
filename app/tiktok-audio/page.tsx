@@ -43,6 +43,7 @@ const config: ToolPageConfig = {
     { step: '05', title: 'Name It While You Remember', desc: 'Rename the file with the sound name and creator right away. TikTok’s default filenames are strings of numbers, and a folder of them is impossible to search a week later.' }
   ],
   faqs: [
+    { q: 'How does a TikTok audio download work?', a: 'A TikTok audio download extracts the soundtrack of a public TikTok video and saves it as an MP3 file. Paste the video link above, choose the MP3 audio option, and the file downloads to your device — with one honest caveat: TikTok video links often fail from server networks, so a video that will not resolve cannot have its audio extracted either.' },
     { q: 'Will the audio file have good sound quality?', a: 'It will match the quality TikTok serves for that video — usually clear stereo audio at a good bitrate. Extraction cannot improve on the source, so a video uploaded with muffled audio produces a muffled MP3, however it is labelled.' },
     { q: 'Can I extract sounds from private videos?', a: 'No, only publicly posted TikTok videos can have their audio extracted. Private videos, friends-only posts, and drafts are not publicly accessible.' },
     { q: 'Why does a TikTok link fail here when the video plays in the app?', a: 'TikTok aggressively blocks automated requests from cloud server addresses, which is where web-based downloaders run. The same link plays fine in your browser because TikTok treats your phone’s address differently. Photo posts resolve far more reliably than videos for exactly this reason.' },
