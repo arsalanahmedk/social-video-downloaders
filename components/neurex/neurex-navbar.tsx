@@ -30,7 +30,7 @@ export function NeurexNavbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full bg-[#030712]/95 backdrop-blur-md border-b border-white/10 text-white transition-all">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
         
         {/* Brand Logo - Hexagon Icon + Brand Title matching Neurex style */}
         <Link href="/" className="flex items-center gap-3 group">
@@ -44,7 +44,7 @@ export function NeurexNavbar() {
             </svg>
           </div>
           <div className="flex flex-col">
-            <span className="font-bold text-xl tracking-tight text-white group-hover:text-blue-200 transition-colors">
+            <span className="font-bold text-lg sm:text-xl tracking-tight text-white group-hover:text-blue-200 transition-colors">
               SocialVideo<span className="text-yellow-400">Downloader</span>
             </span>
           </div>

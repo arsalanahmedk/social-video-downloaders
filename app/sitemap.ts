@@ -69,7 +69,7 @@ const SEO_ROUTES = [
 // discount the sitemap, so these are pinned to real publish/edit dates.
 const LASTMOD: Record<string, string> = {
   // Homepage: explainer section added 23 Nov 2026.
-  '': '2026-12-04',
+  '': '2026-12-08',
   // Guides hub: now lists all 21 guides since 3 Dec 2026.
   'guides': '2026-12-03',
   // All 15 guides: first batch published 13 Nov, second batch 18 Nov, third
