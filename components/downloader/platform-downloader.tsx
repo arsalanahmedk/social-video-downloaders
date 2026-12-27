@@ -7,7 +7,6 @@ import {
   ChevronDown,
   RotateCcw,
   ArrowRight,
-  Zap,
   AlertCircle,
   X,
   FileVideo,
@@ -16,10 +15,6 @@ import {
   Download,
   Share2,
   Check,
-  Flame,
-  Layers,
-  Lock,
-  Sparkles,
   Link2,
   Clipboard,
   CheckCircle2,
@@ -227,7 +222,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[550px] pointer-events-none opacity-40">
           <div
             className="absolute top-[-80px] left-1/4 w-[480px] h-[480px] rounded-full blur-[130px]"
-            style={{ backgroundColor: `${platform.accentColor}33` }}
+            style={{ backgroundColor: '#1450C833' }}
           />
           <div className="absolute top-[80px] right-1/4 w-[400px] h-[400px] rounded-full bg-blue-600/20 blur-[120px]" />
         </div>
@@ -238,8 +233,8 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-400/25 animate-border-glow text-xs font-bold uppercase tracking-wider text-slate-200 shadow-lg shadow-blue-500/10"
           >
             <span className="relative flex h-2 w-2">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" style={{ backgroundColor: platform.accentColor }} />
-              <span className="relative inline-flex rounded-full h-2 w-2" style={{ backgroundColor: platform.accentColor }} />
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" style={{ backgroundColor: '#1450C8' }} />
+              <span className="relative inline-flex rounded-full h-2 w-2" style={{ backgroundColor: '#1450C8' }} />
             </span>
             <span>Official {platform.name} Extractor</span>
           </div>
@@ -248,7 +243,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
           <h1
             className="text-4xl sm:text-6xl lg:text-[72px] font-bold tracking-tight text-white leading-[1.06]"
           >
-            {platform.name} <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-white to-blue-200">Downloader.</span>
+            {platform.name} <span className="text-[#9DBDF5]">Downloader.</span>
           </h1>
 
           {/* Subtitle */}
@@ -307,9 +302,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
                 >
                   {isLoading ? (
                     <span className="w-4 h-4 border-2 border-black border-t-transparent rounded-full animate-spin" />
-                  ) : (
-                    <Sparkles size={16} className="text-black" />
-                  )}
+                  ) : null}
                   <span>{isLoading ? 'Processing...' : 'Download Now'}</span>
                 </button>
               </div>
@@ -582,7 +575,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
               >
                 <div
                   className="w-12 h-12 rounded-2xl flex items-center justify-center font-extrabold text-lg text-white shadow-md"
-                  style={{ backgroundColor: platform.accentColor }}
+                  style={{ backgroundColor: '#1450C8' }}
                 >
                   {step.step}
                 </div>
@@ -612,10 +605,10 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
-              { icon: Zap, title: 'High-Speed Extraction', desc: 'Direct public stream resolution without throttling, queue delays, or conversion lag.' },
-              { icon: Flame, title: 'Zero Loss Fidelity', desc: 'Preserves original source bitrates, colorspaces, and audio sample rates without re-compression.' },
-              { icon: Lock, title: 'Strict Privacy', desc: 'No user tracking, no session cookies saved, and zero server-side retention of downloaded files.' },
-              { icon: Layers, title: 'Universal Compatibility', desc: 'Seamlessly functions across iOS, Android, macOS, Windows, Linux, and all browsers.' },
+              { title: 'High-Speed Extraction', desc: 'Direct public stream resolution without throttling, queue delays, or conversion lag.' },
+              { title: 'Zero Loss Fidelity', desc: 'Preserves original source bitrates, colorspaces, and audio sample rates without re-compression.' },
+              { title: 'Strict Privacy', desc: 'No user tracking, no session cookies saved, and zero server-side retention of downloaded files.' },
+              { title: 'Universal Compatibility', desc: 'Seamlessly functions across iOS, Android, macOS, Windows, Linux, and all browsers.' },
             ].map((ft, idx) => (
               <motion.div
                 key={idx}
@@ -625,12 +618,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
                 transition={{ delay: idx * 0.1 }}
                 className="bg-white border border-slate-200/80 rounded-[28px] p-7 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 space-y-3"
               >
-                <div
-                  className="w-12 h-12 rounded-2xl flex items-center justify-center text-white shadow-md"
-                  style={{ backgroundColor: platform.accentColor }}
-                >
-                  <ft.icon size={22} />
-                </div>
+                <p className="font-mono text-sm font-bold text-[#1450C8]" aria-hidden="true">{String(idx + 1).padStart(2, '0')}</p>
                 <h3 className="text-lg font-bold text-slate-900">{ft.title}</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">{ft.desc}</p>
               </motion.div>
@@ -733,7 +721,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
                 className="bg-white border border-slate-200/80 rounded-2xl p-4 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all group"
               >
                 <div className="flex items-center gap-2 mb-2">
-                  <span className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: p.accentColor }} />
+                  <span className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: '#1450C8' }} />
                   <span className="font-bold text-sm text-slate-900 group-hover:text-blue-600 transition-colors">
                     {p.name}
                   </span>
@@ -744,7 +732,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
           </div>
 
           {/* Bottom Action Card */}
-          <div className="rounded-[32px] bg-gradient-to-r from-blue-900 to-indigo-950 p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-10">
+          <div className="rounded-[32px] bg-[#0E1B26] p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-10">
             <div className="space-y-3 relative z-10">
               <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                 Ready to download media from another site?
@@ -759,7 +747,6 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
                 href="/#downloader"
                 className="neurex-yellow-btn px-8 py-3.5 text-base inline-flex items-center gap-2 shadow-xl"
               >
-                <Sparkles size={16} className="text-black" />
                 Go to Universal Downloader
               </Link>
             </div>

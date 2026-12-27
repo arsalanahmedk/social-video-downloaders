@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'TikTok Sound & Audio Downloader | MP3 320kbps | SocialVideoDownloader',
     description: 'Free TikTok audio downloader: extract the sound, song or voice track from a public TikTok video and save it as an MP3. Paste the link — no login, no app.',
     url: '/tiktok-audio',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

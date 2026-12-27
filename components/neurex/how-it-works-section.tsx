@@ -1,7 +1,7 @@
 'use client'
 
 import * as React from 'react'
-import { Link2, Sparkles, Download, ArrowRight, CheckCircle2 } from 'lucide-react'
+import { Link2, Download, ArrowRight, CheckCircle2 } from 'lucide-react'
 
 const STEPS = [
   {
@@ -11,7 +11,7 @@ const STEPS = [
     description:
       'Open Instagram, TikTok, YouTube, X, Reddit, or any supported social network. Tap Share and copy the public post or reel link.',
     icon: Link2,
-    accent: 'from-blue-600 to-indigo-600',
+    accent: 'bg-[#1450C8]',
     highlight: 'Works with Reels, Shorts, Videos & Audio'
   },
   {
@@ -20,8 +20,8 @@ const STEPS = [
     title: 'Paste into SocialVideoDownloader',
     description:
       'Paste the link into the extractor input above. Our engine instantly validates the post and analyzes all available stream qualities.',
-    icon: Sparkles,
-    accent: 'from-amber-500 to-yellow-500',
+    icon: CheckCircle2,
+    accent: 'bg-[#1450C8]',
     highlight: 'Fast stream inspection'
   },
   {
@@ -31,7 +31,7 @@ const STEPS = [
     description:
       'Select your preferred video resolution or audio format. Save the file directly to your device.',
     icon: Download,
-    accent: 'from-emerald-500 to-teal-600',
+    accent: 'bg-[#1450C8]',
     highlight: 'Your files are not stored on our servers'
   }
 ]
@@ -69,7 +69,7 @@ export function HowItWorksSection() {
                     <span className="text-4xl sm:text-5xl font-extrabold text-slate-300 font-mono group-hover:text-blue-600 transition-colors">
                       {s.step}
                     </span>
-                    <div className={`w-12 h-12 rounded-2xl bg-gradient-to-tr ${s.accent} flex items-center justify-center text-white shadow-md group-hover:scale-110 transition-transform`}>
+                    <div className={`w-12 h-12 rounded-2xl ${s.accent} flex items-center justify-center text-white shadow-md group-hover:scale-110 transition-transform`}>
                       <Icon size={22} />
                     </div>
                   </div>

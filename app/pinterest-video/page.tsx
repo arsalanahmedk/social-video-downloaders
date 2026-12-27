@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Pinterest Video Downloader | HD MP4 | SocialVideoDownloader',
     description: 'Free Pinterest video downloader: save public video Pins and Idea Pins as HD MP4 with sound. Works with pin.it short links — no sign-up, no app, no login.',
     url: '/pinterest-video',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -57,7 +57,8 @@ const config: ToolPageConfig = {
   relatedTools: [
     { title: 'Pinterest Photo Downloader', href: '/pinterest-photo', badge: 'High-Res JPG' },
     { title: 'TikTok Video Downloader', href: '/tiktok-no-watermark', badge: 'Short Videos' },
-    { title: 'Instagram Reels Downloader', href: '/instagram-reels', badge: 'Aesthetic Reels' }
+    { title: 'Instagram Reels Downloader', href: '/instagram-reels', badge: 'Aesthetic Reels' },
+    { title: 'Pinterest Videos on iPhone Guide', href: '/guides/how-to-download-pinterest-videos-on-iphone', badge: 'pin.it · Files to Photos' }
   ]
 }
 

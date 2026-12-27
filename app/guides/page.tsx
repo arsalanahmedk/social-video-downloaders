@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/guides' },
   openGraph: {
     url: '/guides',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

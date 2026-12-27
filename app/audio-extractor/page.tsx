@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Audio Extractor | Video to MP3 From Any Link | SocialVideoDownloader',
     description: 'Free audio extractor: turn any public YouTube, TikTok, Instagram, X or Reddit video into an MP3 at the best bitrate served. Paste the link — no sign-up.',
     url: '/audio-extractor',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -52,7 +52,7 @@ const config: ToolPageConfig = {
     { q: 'Does the MP3 keep the video’s title and cover?', a: 'Usually the filename carries the video title, and many players show the video’s thumbnail as cover art. If your player shows a blank cover, that is cosmetic — the audio is unaffected.' }
   ],
   relatedTools: [
-    { title: 'YouTube to MP3 Converter', href: '/youtube-to-mp3', badge: 'YouTube 320kbps' },
+    { title: 'YouTube to MP3 Converter', href: '/youtube-to-mp3', badge: 'MP3 audio' },
     { title: 'TikTok Sound Extractor', href: '/tiktok-audio', badge: 'TikTok MP3' },
     { title: 'Universal Thumbnail Grabber', href: '/thumbnail-grabber', badge: 'Covers JPG' }
   ]

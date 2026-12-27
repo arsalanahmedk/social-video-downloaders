@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
-import { HelpCircle, ChevronRight, ShieldCheck, ArrowRight, Sparkles } from 'lucide-react'
+import { HelpCircle, ChevronRight, ShieldCheck, ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Frequently Asked Questions (FAQ)',
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: 'Frequently Asked Questions (FAQ) | SocialVideoDownloader',
     description: 'Find clear answers to common questions about downloading social media videos, quality formats, privacy, and mobile usage.',
     url: '/faq',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -214,7 +214,7 @@ export default function FAQPage() {
             ))}
 
             {/* Bottom Call to Action Card */}
-            <div className="rounded-[32px] bg-gradient-to-r from-blue-900 to-indigo-950 p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-12">
+            <div className="rounded-[32px] bg-[#0E1B26] p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-12">
               <div className="space-y-3 relative z-10">
                 <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                   Still have questions or need assistance?
@@ -235,7 +235,6 @@ export default function FAQPage() {
                   href="/#downloader"
                   className="neurex-yellow-btn px-8 py-3 text-sm inline-flex items-center gap-2 shadow-xl"
                 >
-                  <Sparkles size={16} className="text-black" />
                   Try Downloader
                 </Link>
               </div>

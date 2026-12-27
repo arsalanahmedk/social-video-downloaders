@@ -3,7 +3,7 @@
 import * as React from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { ChevronDown, Menu, X, ArrowUpRight, ShieldCheck, Sparkles } from 'lucide-react'
+import { ChevronDown, Menu, X, ArrowUpRight, ShieldCheck } from 'lucide-react'
 import { ThemeToggle } from '@/components/ui/theme-toggle'
 import { platforms } from '@/lib/platforms/registry'
 
@@ -91,8 +91,7 @@ export function Navbar() {
 
         <div className="nav-actions">
           <ThemeToggle />
-          <Link href="/#resolver" className="nav-cta">
-            <Sparkles size={14} /> Paste Link
+          <Link href="/#resolver" className="nav-cta"> Paste Link
           </Link>
           <button
             type="button"

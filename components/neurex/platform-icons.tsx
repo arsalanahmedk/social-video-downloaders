@@ -14,8 +14,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   instagram: {
     name: 'Instagram',
     label: 'Instagram',
-    gradient: 'from-[#f09433] via-[#dc2743] to-[#bc1888]',
-    glowColor: 'rgba(225, 48, 108, 0.45)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#ffffff',
     hoverRotate: 'group-hover:rotate-6',
     icon: (
@@ -29,8 +29,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   tiktok: {
     name: 'TikTok',
     label: 'TikTok',
-    gradient: 'from-[#00f2fe] via-[#000000] to-[#fe0979]',
-    glowColor: 'rgba(0, 242, 254, 0.45)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#ffffff',
     hoverRotate: 'group-hover:-rotate-6',
     icon: (
@@ -42,8 +42,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   youtube: {
     name: 'YouTube',
     label: 'YouTube',
-    gradient: 'from-[#FF0000] to-[#b20710]',
-    glowColor: 'rgba(255, 0, 0, 0.5)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#ffffff',
     hoverRotate: 'group-hover:scale-110',
     icon: (
@@ -55,8 +55,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   facebook: {
     name: 'Facebook',
     label: 'Facebook',
-    gradient: 'from-[#1877F2] to-[#0e5a8a]',
-    glowColor: 'rgba(24, 119, 242, 0.5)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#ffffff',
     hoverRotate: 'group-hover:-rotate-6',
     icon: (
@@ -68,8 +68,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   twitter: {
     name: 'X / Twitter',
     label: 'X.com',
-    gradient: 'from-slate-800 to-slate-950',
-    glowColor: 'rgba(255, 255, 255, 0.3)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#ffffff',
     hoverRotate: 'group-hover:rotate-12',
     icon: (
@@ -81,8 +81,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   pinterest: {
     name: 'Pinterest',
     label: 'Pinterest',
-    gradient: 'from-[#E60023] to-[#b8001b]',
-    glowColor: 'rgba(230, 0, 35, 0.5)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#ffffff',
     hoverRotate: 'group-hover:-translate-y-0.5',
     icon: (
@@ -94,8 +94,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   reddit: {
     name: 'Reddit',
     label: 'Reddit',
-    gradient: 'from-[#FF4500] to-[#d63a00]',
-    glowColor: 'rgba(255, 69, 0, 0.5)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#ffffff',
     hoverRotate: 'group-hover:rotate-6',
     icon: (
@@ -107,8 +107,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   linkedin: {
     name: 'LinkedIn',
     label: 'LinkedIn',
-    gradient: 'from-[#0A66C2] to-[#004182]',
-    glowColor: 'rgba(10, 102, 194, 0.5)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#ffffff',
     hoverRotate: 'group-hover:scale-110',
     icon: (
@@ -120,8 +120,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   snapchat: {
     name: 'Snapchat',
     label: 'Snapchat',
-    gradient: 'from-[#FFFC00] to-[#ffe600]',
-    glowColor: 'rgba(255, 252, 0, 0.45)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#090d16',
     hoverRotate: 'group-hover:-translate-y-0.5',
     icon: (
@@ -133,8 +133,8 @@ export const PLATFORM_VISUALS: Record<string, PlatformVisual> = {
   threads: {
     name: 'Threads',
     label: 'Threads',
-    gradient: 'from-slate-800 to-black',
-    glowColor: 'rgba(255, 255, 255, 0.3)',
+    gradient: '',
+    glowColor: 'transparent',
     iconColor: '#ffffff',
     hoverRotate: 'group-hover:rotate-12',
     icon: (

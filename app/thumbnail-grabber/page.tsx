@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Universal Thumbnail Grabber | High-Res Video Covers | SocialVideoDownloader',
     description: 'Free thumbnail grabber: download full-resolution cover images and thumbnails from public YouTube, TikTok, Facebook and Instagram videos. Save the JPG.',
     url: '/thumbnail-grabber',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

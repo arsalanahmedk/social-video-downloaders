@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
-import { ArrowLeft, Sparkles } from 'lucide-react'
+import { ArrowLeft } from 'lucide-react'
 
 export default function NotFound() {
   return (
@@ -16,12 +16,11 @@ export default function NotFound() {
         <div className="text-center max-w-xl mx-auto space-y-6 relative z-10 text-white">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/20 animate-border-glow text-xs font-semibold text-blue-300">
             <span className="w-2 h-2 rounded-full bg-yellow-400 animate-pulse" />
-            <Sparkles size={14} className="text-yellow-400" />
             404 • Resource Not Found
           </div>
 
           <div className="bg-[#0b1329]/90 border border-blue-900/40 animate-border-glow rounded-3xl p-8 sm:p-12 shadow-2xl backdrop-blur-xl space-y-6">
-            <div className="text-7xl sm:text-8xl font-black text-transparent bg-clip-text bg-gradient-to-b from-blue-400 via-indigo-200 to-indigo-600 tracking-tight">
+            <div className="text-7xl sm:text-8xl font-black text-[#1450C8] tracking-tight">
               404
             </div>
 

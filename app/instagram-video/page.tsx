@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Instagram Video Downloader | Save Feed Videos in HD MP4 | SocialVideoDownloader',
     description: 'Download public Instagram feed videos, Reels and carousel clips in HD MP4. Free, no login, no app — paste any public Instagram video link.',
     url: '/instagram-video',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

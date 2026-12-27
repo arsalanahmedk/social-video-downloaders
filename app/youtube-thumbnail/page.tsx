@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'YouTube Thumbnail Downloader | MaxRes 4K & HD JPG | SocialVideoDownloader',
     description: 'Download original full-resolution YouTube video and Shorts cover thumbnails in Maximum Resolution (1080p / 4K).',
     url: '/youtube-thumbnail',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

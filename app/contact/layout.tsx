@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     description:
       'Contact SocialVideoDownloader for help with a failed download, quality questions, privacy concerns or a copyright takedown request. We reply by email.',
     url: '/contact',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

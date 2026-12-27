@@ -3,7 +3,7 @@
 import * as React from 'react'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { ChevronDown, Menu, X, ArrowUpRight, ShieldCheck, Sparkles } from 'lucide-react'
+import { ChevronDown, Menu, X, ShieldCheck } from 'lucide-react'
 import { platforms } from '@/lib/platforms/registry'
 import { motion, AnimatePresence } from 'framer-motion'
 
@@ -34,15 +34,7 @@ export function NeurexNavbar() {
         
         {/* Brand Logo - Hexagon Icon + Brand Title matching Neurex style */}
         <Link href="/" className="flex items-center gap-3 group">
-          <div className="w-10 h-10 rounded-xl bg-[#1450C8] flex items-center justify-center group-hover:scale-105 transition-transform">
-            <svg
-              className="w-5 h-5 text-white"
-              viewBox="0 0 24 24"
-              fill="currentColor"
-            >
-              <path d="M12 2L2 7v10l10 5 10-5V7L12 2zm0 2.8L19.2 8 12 11.2 4.8 8 12 4.8zM4 9.6l7 3.1v6.7l-7-3.5V9.6zm9 9.8v-6.7l7-3.1v6.3l-7 3.5z" />
-            </svg>
-          </div>
+          <span className="font-mono text-xs font-bold text-white bg-[#1450C8] rounded-lg px-2 py-1.5">SVD</span>
           <div className="flex flex-col">
             <span className="font-bold text-base sm:text-xl tracking-tight whitespace-nowrap text-[#0E1B26] group-hover:text-[#1450C8] transition-colors">
               SocialVideo<span className="text-[#1450C8]">Downloader</span>
@@ -88,8 +80,8 @@ export function NeurexNavbar() {
                       className="flex items-center gap-2.5 p-2 rounded-xl hover:bg-[#EEF3F6] transition-colors group/item"
                     >
                       <span
-                        className="w-2.5 h-2.5 rounded-full flex-shrink-0"
-                        style={{ backgroundColor: p.accentColor }}
+                        className="w-2 h-2 rounded-full flex-shrink-0 bg-[#1450C8]"
+                        
                       />
                       <span className="text-sm font-medium text-[#0E1B26] group-hover/item:text-[#1450C8]">
                         {p.name}
@@ -127,7 +119,6 @@ export function NeurexNavbar() {
             href="#downloader"
             className="v2-btn px-6 py-2.5 text-sm inline-flex items-center gap-2 shadow-lg"
           >
-            <Sparkles size={14} className="text-white" />
             Get Started
           </a>
         </div>
@@ -211,8 +202,8 @@ export function NeurexNavbar() {
                     className="flex items-center gap-2 px-3 py-2 rounded-lg text-sm text-[#43586A] hover:bg-[#EEF3F6]"
                   >
                     <span
-                      className="w-2 h-2 rounded-full"
-                      style={{ backgroundColor: p.accentColor }}
+                      className="w-2 h-2 rounded-full bg-[#1450C8]"
+                      
                     />
                     <span>{p.name}</span>
                   </Link>

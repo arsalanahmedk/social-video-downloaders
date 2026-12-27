@@ -3651,8 +3651,6 @@ p {
 .v2-wordmark { font-size:clamp(1.75rem,7.4vw,6.5rem); line-height:.95; letter-spacing:-.045em;
   font-weight:600; color:transparent; -webkit-text-stroke:1px rgba(14,27,38,.28);
   white-space:nowrap; overflow:hidden; user-select:none; }
-.v2-foot .v2-tile { filter:grayscale(1); opacity:.75; transition:filter .3s,opacity .3s; }
-.v2-foot a:hover .v2-tile { filter:none; opacity:1; }
 @media (max-width:639px){
   .v2-row { grid-template-columns:32px 1fr auto; gap:12px; padding-inline:8px; }
   .v2-row .v2-row-name { font-size:18px; }

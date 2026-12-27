@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Facebook Photo Downloader | Save Public FB Photos | SocialVideoDownloader',
     description: 'Download photos from public Facebook posts as JPG files in the quality Facebook serves. No login, no app — paste the link and save.',
     url: '/facebook-photo',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

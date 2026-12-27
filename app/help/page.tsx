@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
-import { HelpCircle, MessageSquare, ArrowRight, ShieldCheck, Zap, AlertCircle } from 'lucide-react'
+import { HelpCircle, MessageSquare, ArrowRight, ShieldCheck, AlertCircle } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Help Center & Support',
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: 'Help Center & Support | SocialVideoDownloader',
     description: 'Help centre: fix a failed download, understand quality and formats, save videos on iPhone or Android, and find answers to common SocialVideoDownloader questions.',
     url: '/help',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

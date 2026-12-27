@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Instagram Reels Downloader | HD MP4 Without Watermark | SocialVideoDownloader',
     description: 'Free Instagram Reels downloader: save public Reels as HD MP4 with sound, or extract the audio as MP3. No watermark added, no login, works on iPhone and Android.',
     url: '/instagram-reels',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -55,7 +55,8 @@ const config: ToolPageConfig = {
   relatedTools: [
     { title: 'Instagram Stories Downloader', href: '/instagram-stories', badge: 'Stories & Highlights' },
     { title: 'Instagram Photo Downloader', href: '/instagram-photo', badge: 'High-Res JPG' },
-    { title: 'TikTok Video Downloader', href: '/tiktok-no-watermark', badge: 'Zero Watermark' }
+    { title: 'TikTok Video Downloader', href: '/tiktok-no-watermark', badge: 'Zero Watermark' },
+    { title: 'Save Reels to Camera Roll Guide', href: '/guides/how-to-save-instagram-reels-to-camera-roll', badge: 'iPhone · Files to Photos' }
   ]
 }
 

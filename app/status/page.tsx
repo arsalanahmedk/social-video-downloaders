@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { apiUrl } from '@/lib/api-url'
-import { CheckCircle2, Activity, Server, ShieldCheck, ArrowUpRight, Sparkles, AlertTriangle, RefreshCw } from 'lucide-react'
+import { CheckCircle2, Activity, Server, ShieldCheck, ArrowUpRight, AlertTriangle, RefreshCw } from 'lucide-react'
 
 type PlatformStatus = {
   id: string
@@ -209,7 +209,7 @@ export default function StatusPage() {
                     <div className="flex items-center gap-3.5">
                       <div
                         className="w-10 h-10 rounded-xl flex items-center justify-center text-white font-bold text-xs shadow-sm"
-                        style={{ backgroundColor: p.accentColor }}
+                        style={{ backgroundColor: '#1450C8' }}
                       >
                         {p.name.slice(0, 2).toUpperCase()}
                       </div>
@@ -258,7 +258,7 @@ export default function StatusPage() {
             )}
 
             {/* Bottom Call to Action Card */}
-            <div className="rounded-[32px] bg-gradient-to-r from-blue-900 to-indigo-950 p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-12">
+            <div className="rounded-[32px] bg-[#0E1B26] p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-12">
               <div className="space-y-3 relative z-10">
                 <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                   Ready to test our live pipeline?
@@ -273,7 +273,6 @@ export default function StatusPage() {
                   href="/#downloader"
                   className="neurex-yellow-btn px-8 py-3.5 text-base inline-flex items-center gap-2 shadow-xl"
                 >
-                  <Sparkles size={16} className="text-black" />
                   Go to Downloader
                 </Link>
               </div>

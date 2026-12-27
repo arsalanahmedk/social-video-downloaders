@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'X / Twitter GIF Downloader | GIF to MP4 | SocialVideoDownloader',
     description: 'Free Twitter GIF downloader: save animated GIFs from public X posts as looping MP4 or GIF files at full quality. Paste the post link — no login, no app.',
     url: '/twitter-gif',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

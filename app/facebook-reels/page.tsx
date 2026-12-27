@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Facebook Reels Downloader | HD MP4 Video | SocialVideoDownloader',
     description: 'Free Facebook Reels downloader: save public Reels as Full HD MP4 to your phone or computer in seconds. Paste the Reel link — no login, no app, no sign-up.',
     url: '/facebook-reels',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -19,7 +19,7 @@ const config: ToolPageConfig = {
   guideTitle: 'How to Download Facebook Reels',
   title: 'Facebook Reels Downloader',
   headline: 'Facebook Reels Downloader',
-  subtitle: 'Save public Facebook Reels — the short vertical videos filling the Facebook feed — as MP4 files in Full HD 1080p, with the soundtrack included. Paste a facebook.com or fb.watch link; no account, no app, no payment. Reels from private groups cannot be downloaded, and the FAQs below explain why.',
+  subtitle: 'Save public Facebook Reels — the short vertical videos filling the Facebook feed — as MP4 files at the quality Facebook serves — up to Full HD 1080p where available — with the soundtrack included. Paste a facebook.com or fb.watch link; no account, no app, no payment. Reels from private groups cannot be downloaded, and the FAQs below explain why.',
   badge: 'FB REELS HD EXTRACTOR',
   accentColor: '#1877F2',
   targetPlatformId: 'facebook',

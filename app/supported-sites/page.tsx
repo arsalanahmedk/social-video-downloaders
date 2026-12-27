@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: 'Supported Sites & Platforms | SocialVideoDownloader',
     description: 'Complete directory of supported social media platforms, supported URL formats, and available media types on SocialVideoDownloader.',
     url: '/supported-sites',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -224,7 +224,7 @@ export default function SupportedSitesPage() {
             </div>
 
             {/* Bottom Call to Action */}
-            <div className="rounded-[32px] bg-gradient-to-r from-blue-900 to-indigo-950 p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-12">
+            <div className="rounded-[32px] bg-[#0E1B26] p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-12">
               <div className="space-y-3 relative z-10">
                 <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                   Have a link from one of these platforms?

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'YouTube Shorts Downloader | 1080p Vertical Video | SocialVideoDownloader',
     description: 'Free YouTube Shorts downloader: save public Shorts as Full HD MP4, or extract just the audio as MP3. Paste the Shorts link — no software, no sign-up.',
     url: '/youtube-shorts',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -53,7 +53,7 @@ const config: ToolPageConfig = {
     { q: 'Will the download work on iPhone?', a: 'Yes. In Safari the file saves to the Downloads folder in the Files app; open it there, tap share, and choose Save Video to move it into Photos. If Safari opens the video in its player instead, long-press the download link and choose Download Linked File.' }
   ],
   relatedTools: [
-    { title: 'YouTube to MP3 Converter', href: '/youtube-to-mp3', badge: '320kbps Audio' },
+    { title: 'YouTube to MP3 Converter', href: '/youtube-to-mp3', badge: 'MP3 Audio' },
     { title: 'YouTube Thumbnail Saver', href: '/youtube-thumbnail', badge: 'MaxRes JPG' },
     { title: 'Instagram Reels Downloader', href: '/instagram-reels', badge: 'Reels MP4' }
   ]

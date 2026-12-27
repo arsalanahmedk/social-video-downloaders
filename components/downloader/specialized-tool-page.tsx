@@ -7,7 +7,6 @@ import {
   Clipboard,
   Check,
   X,
-  Sparkles,
   Download,
   AlertCircle,
   FileVideo,
@@ -17,7 +16,6 @@ import {
   ShieldCheck,
   ChevronDown,
   RotateCcw,
-  Zap,
   CheckCircle2,
   ArrowRight,
   ArrowUpRight,
@@ -184,7 +182,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[550px] pointer-events-none opacity-40">
             <div
               className="absolute top-[-80px] left-1/4 w-[480px] h-[480px] rounded-full blur-[130px]"
-              style={{ backgroundColor: `${config.accentColor}33` }}
+              style={{ backgroundColor: '#1450C833' }}
             />
             <div className="absolute top-[80px] right-1/4 w-[400px] h-[400px] rounded-full bg-blue-600/20 blur-[120px]" />
           </div>
@@ -195,8 +193,8 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-400/25 animate-border-glow text-xs font-bold uppercase tracking-wider text-slate-200 shadow-lg shadow-blue-500/10"
             >
               <span className="relative flex h-2 w-2">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" style={{ backgroundColor: config.accentColor }} />
-                <span className="relative inline-flex rounded-full h-2 w-2" style={{ backgroundColor: config.accentColor }} />
+                <span className="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" style={{ backgroundColor: '#1450C8' }} />
+                <span className="relative inline-flex rounded-full h-2 w-2" style={{ backgroundColor: '#1450C8' }} />
               </span>
               <span>{config.badge}</span>
             </div>
@@ -264,9 +262,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                   >
                     {isLoading ? (
                       <span className="w-4 h-4 border-2 border-black border-t-transparent rounded-full animate-spin" />
-                    ) : (
-                      <Sparkles size={16} className="text-black" />
-                    )}
+                    ) : null}
                     <span>{isLoading ? 'Processing...' : 'Download Now'}</span>
                   </button>
                 </div>
@@ -535,8 +531,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                   className="bg-[#f8fafc] border border-slate-200/80 rounded-[28px] p-8 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 space-y-4"
                 >
                   <div
-                    className="w-12 h-12 rounded-2xl flex items-center justify-center font-extrabold text-lg text-white shadow-md"
-                    style={{ backgroundColor: config.accentColor }}
+                    className="font-mono text-sm font-bold text-[#1450C8]"
                   >
                     {step.step}
                   </div>
@@ -574,12 +569,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                   transition={{ delay: idx * 0.1 }}
                   className="bg-white border border-slate-200/80 rounded-[28px] p-7 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 space-y-3"
                 >
-                  <div
-                    className="w-12 h-12 rounded-2xl flex items-center justify-center text-white shadow-md"
-                    style={{ backgroundColor: config.accentColor }}
-                  >
-                    <Zap size={22} />
-                  </div>
+                  <p className="font-mono text-sm font-bold text-[#1450C8]" aria-hidden="true">{String(idx + 1).padStart(2, '0')}</p>
                   <h3 className="text-lg font-bold text-slate-900">{ft.title}</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">{ft.desc}</p>
                 </motion.div>
@@ -705,7 +695,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
               </div>
 
               {/* Bottom Action Card */}
-              <div className="rounded-[32px] bg-gradient-to-r from-blue-900 to-indigo-950 p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-10">
+              <div className="rounded-[32px] bg-[#0E1B26] p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-10">
                 <div className="space-y-3 relative z-10">
                   <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                     Explore all 10 social media extractors
@@ -720,7 +710,6 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                     href="/supported-sites"
                     className="neurex-yellow-btn px-8 py-3.5 text-base inline-flex items-center gap-2 shadow-xl"
                   >
-                    <Sparkles size={16} className="text-black" />
                     Browse All Platforms
                   </Link>
                 </div>

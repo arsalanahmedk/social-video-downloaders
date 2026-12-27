@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Instagram Photo Downloader | High-Res JPG | SocialVideoDownloader',
     description: 'Free Instagram photo downloader: save public photos and every image in a carousel at full resolution as JPG. Paste the post link — no login, no app.',
     url: '/instagram-photo',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

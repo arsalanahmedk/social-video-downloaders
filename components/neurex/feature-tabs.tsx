@@ -3,7 +3,7 @@
 import * as React from 'react'
 import Image from 'next/image'
 import { motion, AnimatePresence } from 'framer-motion'
-import { Check, ShieldCheck, Zap, Sparkles } from 'lucide-react'
+import { Check, ShieldCheck, Zap } from 'lucide-react'
 
 type TabKey = 'MANAGE' | 'OPTIMISE' | 'PERFORMANCE'
 

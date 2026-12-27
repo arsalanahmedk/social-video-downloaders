@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Facebook Video Downloader | Watch Videos & Clips HD | SocialVideoDownloader',
     description: 'Free Facebook video downloader: save public Facebook Watch videos, live replays and video posts as HD MP4 to your phone gallery. No login, no app.',
     url: '/facebook-video',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -56,7 +56,8 @@ const config: ToolPageConfig = {
     { title: 'Facebook Reels Downloader', href: '/facebook-reels', badge: 'Reels MP4' },
     { title: 'Facebook Photo Downloader', href: '/facebook-photo', badge: 'FB Photos' },
     { title: 'YouTube Video Downloader', href: '/youtube-shorts', badge: 'YouTube HD' },
-    { title: 'Twitter Video Downloader', href: '/twitter-video', badge: 'X Videos' }
+    { title: 'Twitter Video Downloader', href: '/twitter-video', badge: 'X Videos' },
+    { title: 'Facebook Videos to Phone Gallery Guide', href: '/guides/how-to-save-facebook-videos-to-phone-gallery', badge: 'Save is not download' }
   ]
 }
 

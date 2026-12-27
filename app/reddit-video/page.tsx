@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Reddit Video Downloader | Merged Audio & HD MP4 | SocialVideoDownloader',
     description: 'Reddit video downloader with sound: save public Reddit videos as one MP4 with the audio merged back in, instead of a silent file. Public posts only, free, no login.',
     url: '/reddit-video',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

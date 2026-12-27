@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: 'Media Downloader | Videos, Photos & Audio From a Link | SocialVideoDownloader',
     description: 'Free media downloader for public posts: paste one link, save the video, photo or audio from Instagram, TikTok, YouTube, Facebook, X and more.',
     url: '/media-downloader',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

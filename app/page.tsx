@@ -92,6 +92,13 @@ export default function HomePage() {
               <Link href="/facebook-video">Facebook video downloader</Link>
               <Link href="/photo-downloader">Photo downloader</Link>
               <Link href="/youtube-to-mp3">YouTube to MP3</Link>
+              <Link href="/pinterest-photo">Pinterest photo downloader</Link>
+              <Link href="/guides/how-to-download-pinterest-videos-on-iphone">Guide: Pinterest videos on iPhone (pin.it)</Link>
+              <Link href="/guides/how-to-download-pinterest-videos">Guide: download Pinterest videos</Link>
+              <Link href="/guides/how-to-save-instagram-reels-to-camera-roll">Guide: save Reels to camera roll</Link>
+              <Link href="/guides/how-to-download-tiktok-videos-without-watermark">Guide: TikTok without watermark</Link>
+              <Link href="/guides/how-to-save-facebook-videos-to-phone-gallery">Guide: Facebook videos to gallery</Link>
+              <Link href="/guides/how-to-download-youtube-shorts">Guide: download YouTube Shorts</Link>
               <Link href="/guides/how-to-download-video-from-a-link">Guide: download video from a link</Link>
               <Link href="/guides/how-to-download-videos-without-watermark">Guide: videos without watermark</Link>
               <Link href="/guides/how-to-download-videos-safely">Guide: download safely</Link>

@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'YouTube to MP3 Converter | High Quality 320kbps Audio | SocialVideoDownloader',
     description: 'Free YouTube to MP3 converter: turn public YouTube videos and Shorts into MP3 audio at the best bitrate YouTube serves. Paste the link — no sign-up, no app.',
     url: '/youtube-to-mp3',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

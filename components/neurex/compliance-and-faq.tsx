@@ -2,7 +2,7 @@
 
 import * as React from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { ShieldCheck, ChevronDown, Sparkles, ArrowRight, HelpCircle } from 'lucide-react'
+import { ShieldCheck, ChevronDown, ArrowRight, HelpCircle } from 'lucide-react'
 
 const FAQ_ITEMS = [
   {
@@ -147,7 +147,7 @@ export function ComplianceAndFAQ() {
         </div>
 
         {/* Bottom Call to Action Card */}
-        <div className="rounded-[32px] bg-gradient-to-r from-blue-900 to-indigo-950 p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden">
+        <div className="rounded-[32px] bg-[#0E1B26] p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden">
           <div className="space-y-3 relative z-10">
             <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
               Ready to download your first media stream?
@@ -162,7 +162,6 @@ export function ComplianceAndFAQ() {
               href="#downloader"
               className="neurex-yellow-btn px-8 py-3.5 text-base inline-flex items-center gap-2 shadow-xl"
             >
-              <Sparkles size={16} className="text-black" />
               Start Extracting Now
             </a>
           </div>

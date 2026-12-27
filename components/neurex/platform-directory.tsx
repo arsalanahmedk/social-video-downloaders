@@ -2,7 +2,7 @@
 
 import * as React from 'react'
 import Link from 'next/link'
-import { ArrowUpRight, Sparkles } from 'lucide-react'
+import { ArrowUpRight } from 'lucide-react'
 import { platforms } from '@/lib/platforms/registry'
 import { PLATFORM_VISUALS } from '@/components/neurex/platform-icons'
 
@@ -15,7 +15,6 @@ export function PlatformDirectory() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-3">
             <span className="text-xs font-bold tracking-wider text-blue-600 uppercase flex items-center gap-1.5">
-              <Sparkles size={14} />
               Dedicated Extractors
             </span>
             <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950 leading-tight">
@@ -42,7 +41,7 @@ export function PlatformDirectory() {
                     {/* Header: Platform Brand Icon & Badge */}
                     <div className="flex items-center justify-between mb-5">
                       <div
-                        className={`w-13 h-13 p-3 rounded-2xl bg-gradient-to-tr ${
+                        className={`w-13 h-13 p-3 rounded-2xl bg-[#0E1B26] ${
                           visual?.gradient || 'from-blue-600 to-indigo-600'
                         } flex items-center justify-center shadow-md transition-all duration-300 group-hover:scale-110 ${
                           visual?.hoverRotate || 'group-hover:rotate-6'

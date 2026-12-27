@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Twitter Photo Downloader | Save X Post Images Full Size | SocialVideoDownloader',
     description: 'Download photos from public X (Twitter) posts as JPG files in full size. Save every image in a tweet — no login, no app.',
     url: '/twitter-photo',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

@@ -6,7 +6,6 @@ import {
   Clipboard,
   Check,
   X,
-  Sparkles,
   Download,
   AlertCircle,
   FileVideo,
@@ -189,9 +188,7 @@ export function DownloaderForm({
           >
             {isLoading ? (
               <span className="w-4 h-4 border-2 border-black border-t-transparent rounded-full animate-spin" />
-            ) : (
-              <Sparkles size={16} className="text-black" />
-            )}
+            ) : null}
             <span>{isLoading ? 'Processing...' : 'Download Media'}</span>
           </button>
         </div>
@@ -203,7 +200,7 @@ export function DownloaderForm({
           <div className="inline-flex items-center gap-2 text-slate-300 font-semibold">
             <span
               className="w-2.5 h-2.5 rounded-full animate-pulse"
-              style={{ backgroundColor: detectedPlatform.accentColor }}
+              style={{ backgroundColor: '#1450C8' }}
             />
             <span>
               Detected: <strong className="text-white">{detectedPlatform.name}</strong> • Public permissions enabled
@@ -287,7 +284,7 @@ export function DownloaderForm({
                 {media.platformName} Verified &amp; Ready
               </span>
               <span className="text-xs font-bold text-blue-600 bg-blue-50 px-3 py-1 rounded-full">
-                ⚡ Ready for High-Speed Download
+                Ready for High-Speed Download
               </span>
             </div>
 

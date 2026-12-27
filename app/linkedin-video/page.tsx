@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'LinkedIn Video Downloader | Professional HD Videos | SocialVideoDownloader',
     description: 'Save public LinkedIn videos as HD MP4 where LinkedIn serves the file publicly. Most LinkedIn video is login-walled and cannot be downloaded — this page explains why.',
     url: '/linkedin-video',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

@@ -1,7 +1,7 @@
 'use client'
 
 import * as React from 'react'
-import { MoreVertical, ArrowUpRight, CheckCircle2, TrendingUp, Sparkles, Activity } from 'lucide-react'
+import { MoreVertical, ArrowUpRight, CheckCircle2, TrendingUp, Activity } from 'lucide-react'
 
 export function HeroShowcase() {
   return (
@@ -10,7 +10,7 @@ export function HeroShowcase() {
 
         {/* Main Curved Banner Card (Matches Image 4 from user) */}
         <div
-          className="relative rounded-[36px] bg-gradient-to-b from-[#0b1f5c] via-[#08153f] to-[#040a1c] border border-blue-600/30 overflow-hidden shadow-2xl p-4 sm:p-10 min-h-[480px] lg:min-h-[560px] flex items-center justify-center animate-in fade-in duration-700"
+          className="relative rounded-[36px] bg-[#0E1B26]  border border-blue-600/30 overflow-hidden shadow-2xl p-4 sm:p-10 min-h-[480px] lg:min-h-[560px] flex items-center justify-center animate-in fade-in duration-700"
         >
           {/* Subtle Ambient Glow and Vignette */}
           <div className="absolute inset-0 bg-radial-gradient from-blue-500/20 via-transparent to-transparent pointer-events-none" />
@@ -25,7 +25,7 @@ export function HeroShowcase() {
                 height={480}
                 className="w-[340px] sm:w-[420px] h-[400px] sm:h-[480px] object-cover rounded-3xl shadow-2xl filter brightness-95 contrast-105"
               />
-              <div className="absolute inset-0 rounded-3xl bg-gradient-to-t from-[#040a1c]/80 via-transparent to-transparent pointer-events-none" />
+              <div className="absolute inset-0 rounded-3xl bg-[#0E1B26] from-[#040a1c]/80 via-transparent to-transparent pointer-events-none" />
             </div>
           </div>
 

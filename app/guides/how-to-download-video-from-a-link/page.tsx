@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/guides/how-to-download-video-from-a-link' },
   openGraph: {
     url: '/guides/how-to-download-video-from-a-link',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 

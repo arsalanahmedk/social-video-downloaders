@@ -3,7 +3,7 @@
 import * as React from 'react'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
-import { Mail, MessageSquare, Send, CheckCircle2, Sparkles, ShieldCheck } from 'lucide-react'
+import { Mail, MessageSquare, Send, CheckCircle2, ShieldCheck } from 'lucide-react'
 
 const SUPPORT_EMAIL = 'support@socialvideodownloader.online'
 

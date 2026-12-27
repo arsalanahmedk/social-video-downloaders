@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
-import { Sparkles, ShieldCheck, Zap, Download, Layers, CheckCircle2, ArrowRight } from 'lucide-react'
+import { ShieldCheck, Download, Layers, CheckCircle2, ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'How It Works',
@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     title: 'How It Works | SocialVideoDownloader',
     description: 'Understand how SocialVideoDownloader resolves and extracts publicly accessible social media content with permission-first compliance.',
     url: '/how-it-works',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
@@ -59,8 +59,7 @@ export default function HowItWorksPage() {
 
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-6">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-400/20 animate-border-glow text-xs font-semibold text-blue-300">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <Sparkles size={14} /> Architecture &amp; Workflow
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> Architecture &amp; Workflow
             </div>
 
             <h1 className="text-4xl sm:text-6xl font-bold tracking-tight text-white leading-tight">
@@ -188,7 +187,7 @@ export default function HowItWorksPage() {
             </div>
 
             {/* Bottom Call to Action Card */}
-            <div className="rounded-[32px] bg-gradient-to-r from-blue-900 to-indigo-950 p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-12">
+            <div className="rounded-[32px] bg-[#0E1B26] p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-12">
               <div className="space-y-3 relative z-10">
                 <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                   Ready to extract your public media?

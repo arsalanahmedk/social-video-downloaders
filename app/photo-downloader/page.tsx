@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: 'Photo Downloader | Instagram, TikTok & Pinterest Images | SocialVideoDownloader',
     description: 'Download photos from public Instagram, TikTok, Pinterest, Facebook and X posts as full-size JPG files. Carousels saved in order — free, no login, no app.',
     url: '/photo-downloader',
-    images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
   },
 }
 
