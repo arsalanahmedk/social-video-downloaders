@@ -1,1 +1,2 @@
-google.com, pub-3329860361873436, DIRECT, f08c47fec0942fa0
+# socialvideodownloader.online does not use Google AdSense.
+# Authorised seller lines for other networks are added here only from their dashboard specifications.

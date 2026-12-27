@@ -38,7 +38,7 @@ export default function PrivacyPage() {
             </h1>
 
             <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
-              Last Updated: September 2026. SocialVideoDownloader operates under strict principles of Data Minimization and Zero Persistent Logging.
+              Last Updated: December 2026. SocialVideoDownloader operates under strict principles of Data Minimization and Zero Persistent Logging.
             </p>
           </div>
         </section>
@@ -50,7 +50,7 @@ export default function PrivacyPage() {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-slate-950 tracking-tight">1. Information We Do Not Collect</h2>
               <p className="text-slate-600 text-base">
-                SocialVideoDownloader does not require you to create an account, register, or provide your name, email address, password, or payment information. We do not use third-party behavioral ad trackers or sell data to brokers.
+                SocialVideoDownloader does not require you to create an account, register, or provide your name, email address, password, or payment information. We do not sell data to brokers. Advertising and analytics providers described below may process technical data such as your IP address, device and browser information, and cookie identifiers.
               </p>
             </div>
 
@@ -69,7 +69,7 @@ export default function PrivacyPage() {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-slate-950 tracking-tight">3. Browser Storage &amp; Cookies</h2>
               <p className="text-slate-600 text-base">
-                We only use essential local browser storage (such as your preferred Dark/Light theme mode). No persistent profiling cookies or cross-site tracking cookies are stored.
+                We use essential local browser storage (such as your preferred Dark/Light theme mode). In addition, Google Analytics and our advertising provider Adsterra may set cookies or similar identifiers to measure visits, deliver ads, limit how often an ad is shown, and detect invalid traffic. You can block or delete cookies in your browser settings; the downloader will still work.
               </p>
             </div>
 
@@ -97,7 +97,7 @@ export default function PrivacyPage() {
             <div className="space-y-3">
               <h2 className="text-2xl font-bold text-slate-950 tracking-tight">7. Third-Party Services</h2>
               <p className="text-slate-600 text-base">
-                The site runs on infrastructure provided by third parties: Vercel hosts the website, and Render hosts the service that resolves media links. When you use the downloader, your request passes through those providers&apos; servers, and their own privacy policies apply to the technical data they handle, such as IP addresses in server logs. The social platforms themselves — Instagram, TikTok, YouTube, and the rest — receive the public post link you submit, because resolving the media requires asking that platform&apos;s public page for it. We do not send your personal information to any platform, and we do not use advertising networks that track you across websites.
+                The site runs on infrastructure provided by third parties: Vercel hosts the website, and Render hosts the service that resolves media links. When you use the downloader, your request passes through those providers&apos; servers, and their own privacy policies apply to the technical data they handle, such as IP addresses in server logs. The social platforms themselves — Instagram, TikTok, YouTube, and the rest — receive the public post link you submit, because resolving the media requires asking that platform&apos;s public page for it. We do not send your account details to any platform because we do not collect any. Ads on this site are served by Adsterra, whose scripts may collect technical data (IP address, device/browser details, cookie identifiers) under Adsterra’s own privacy policy. We do not use Google AdSense on this site.
               </p>
             </div>
 

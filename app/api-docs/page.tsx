@@ -7,6 +7,7 @@ import { Terminal, ArrowRight, Code, Server, CheckCircle2 } from 'lucide-react'
 export const metadata: Metadata = {
   title: 'API Documentation | SocialVideoDownloader Developer Reference',
   description: 'Integrate SocialVideoDownloader media resolution and platform metadata endpoints into your applications and services.',
+  alternates: { canonical: '/api-docs' },
 }
 
 export default function ApiDocsPage() {
