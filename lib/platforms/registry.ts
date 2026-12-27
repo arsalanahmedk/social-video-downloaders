@@ -83,7 +83,7 @@ export const platforms: PlatformConfig[] = [
   {
     id: 'tiktok',
     name: 'TikTok',
-    tagline: 'Watermark-Free HD Videos & Sounds',
+    tagline: 'Watermark-Free HD Clips & Sounds',
     description: 'Download public TikTok videos in crisp HD without watermarks, or extract background music directly as MP3.',
     domains: ['tiktok.com', 'vm.tiktok.com', 'vt.tiktok.com'],
     media: ['HD Video', 'No-Watermark Video', 'Audio MP3', 'Thumbnails'],
@@ -117,7 +117,7 @@ export const platforms: PlatformConfig[] = [
   {
     id: 'youtube',
     name: 'YouTube',
-    tagline: 'Shorts, Clips, 4K Videos & Audio',
+    tagline: 'Shorts, Clips, 4K & Audio',
     description: 'Retrieve publicly posted YouTube Shorts, clips, and videos in crystal clear resolution or crystal clear MP3 audio.',
     domains: ['youtube.com', 'youtu.be', 'm.youtube.com'],
     media: ['YouTube Shorts', 'Public Videos', 'Clips', 'Audio Tracks'],
@@ -152,7 +152,7 @@ export const platforms: PlatformConfig[] = [
   {
     id: 'facebook',
     name: 'Facebook',
-    tagline: 'Public Watch Videos, Reels & Photos',
+    tagline: 'Watch Clips, Reels & Photos',
     description: 'Save public Facebook videos, Reels, and high-resolution photo posts with complete metadata.',
     domains: ['facebook.com', 'fb.watch', 'fb.com'],
     media: ['Watch Videos', 'Reels', 'Public Posts', 'Photos'],
@@ -185,7 +185,7 @@ export const platforms: PlatformConfig[] = [
   {
     id: 'twitter',
     name: 'X / Twitter',
-    tagline: 'Tweets, Videos, GIFs & High-Res Images',
+    tagline: 'Tweets, Clips, GIFs & High-Res Images',
     description: 'Download media from posts on X (formerly Twitter) including HD videos, native GIFs, and high-resolution photo attachments.',
     domains: ['x.com', 'twitter.com', 't.co'],
     media: ['Post Videos', 'Native GIFs', 'High-Res Photos', 'Threads'],
@@ -218,7 +218,7 @@ export const platforms: PlatformConfig[] = [
   {
     id: 'pinterest',
     name: 'Pinterest',
-    tagline: 'Pins, Idea Pins, High-Res Images & Videos',
+    tagline: 'Pins, Idea Pins, Images & Clips',
     description: 'Save original quality Pinterest pins, Idea video pins, and high-definition photography collections.',
     domains: ['pinterest.com', 'pin.it', 'pinterest.co.uk'],
     media: ['Pins', 'Idea Pins', 'High-Res Images', 'Video Pins'],
@@ -250,7 +250,7 @@ export const platforms: PlatformConfig[] = [
   {
     id: 'reddit',
     name: 'Reddit',
-    tagline: 'Videos with Sound, Galleries & GIFs',
+    tagline: 'Clips with Sound, Galleries & GIFs',
     description: 'Retrieve Reddit videos with synchronized audio tracks, multi-image galleries, and animated GIFs without quality loss.',
     domains: ['reddit.com', 'redd.it', 'v.redd.it'],
     media: ['Videos with Audio', 'Image Galleries', 'GIFs', 'Discussions'],
@@ -283,7 +283,7 @@ export const platforms: PlatformConfig[] = [
   {
     id: 'linkedin',
     name: 'LinkedIn',
-    tagline: 'Professional Videos, Slide Decks & Posts',
+    tagline: 'Professional Clips, Slide Decks & Posts',
     description: 'Download public LinkedIn video presentations, carousel PDF documents, and professional media posts.',
     domains: ['linkedin.com'],
     media: ['Professional Video', 'Slide Carousels', 'Document Previews', 'Photos'],
@@ -314,7 +314,7 @@ export const platforms: PlatformConfig[] = [
   {
     id: 'snapchat',
     name: 'Snapchat',
-    tagline: 'Public Spotlight & Curated Stories',
+    tagline: 'Spotlight Clips & Curated Stories',
     description: 'Save public Snapchat Spotlight videos and public story highlights easily in high resolution.',
     domains: ['snapchat.com', 'story.snapchat.com'],
     media: ['Spotlight Videos', 'Public Stories', 'Highlights', 'Snaps'],
@@ -345,7 +345,7 @@ export const platforms: PlatformConfig[] = [
   {
     id: 'threads',
     name: 'Threads',
-    tagline: 'Threads Videos, Photos & Carousels',
+    tagline: 'Threads Clips, Photos & Carousels',
     description: 'Download media from Meta Threads posts including high-resolution images, video clips, and voice notes.',
     domains: ['threads.net', 'threads.com'],
     media: ['Videos', 'Photos', 'Voice Clips', 'Carousels'],

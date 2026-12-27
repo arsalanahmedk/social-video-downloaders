@@ -21,13 +21,13 @@ export function NeurexHero() {
           </h1>
           <div className="v2-rise v2-d2 lg:col-span-4">
             <p className="v2-lede">
-              Paste a public post link, pick a format, and download. Free, with no
+              Paste a shared link, pick a format, and save the file. Free, with no
               account and no app install.
             </p>
             <dl className="mt-6 hidden lg:block">
               <div className="v2-fact"><dt>Price</dt><dd>Free</dd></div>
               <div className="v2-fact"><dt>Sign-up</dt><dd>None</dd></div>
-              <div className="v2-fact"><dt>Posts</dt><dd>Public only</dd></div>
+              <div className="v2-fact"><dt>Access</dt><dd>Open links only</dd></div>
             </dl>
           </div>
         </div>

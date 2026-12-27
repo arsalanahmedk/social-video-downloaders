@@ -10,6 +10,7 @@ const instrumentSerif = Instrument_Serif({
   style: ['normal', 'italic'],
   subsets: ['latin'],
   display: 'swap',
+  preload: false,
   variable: '--font-instrument-serif',
 })
 import { ThemeProvider } from '@/components/theme-provider'
