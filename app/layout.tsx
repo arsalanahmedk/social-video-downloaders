@@ -32,8 +32,8 @@ export const metadata: Metadata = {
     'reddit video downloader',
     'public media downloader'
   ],
-  authors: [{ name: 'SocialVideoDownloader' }],
-  creator: 'SocialVideoDownloader',
+  authors: [{ name: 'Arsalan Ahmed Khan', url: 'https://github.com/arsalanahmedk' }],
+  creator: 'Arsalan Ahmed Khan',
   publisher: 'SocialVideoDownloader',
   category: 'technology',
   // HilltopAds website ownership verification (added 2 Dec 2026).
@@ -132,9 +132,22 @@ gtag('config', 'G-5LVLDHHPKC');`
                   url: 'https://www.socialvideodownloader.online',
                   logo: 'https://www.socialvideodownloader.online/icon.svg',
                   description: 'A permission-first tool for downloading publicly accessible social media videos, photos and audio.',
+                  founder: { '@id': 'https://www.socialvideodownloader.online/#founder' },
                   sameAs: [
                     'https://github.com/arsalanahmedk/social-video-downloaders',
-                    'https://www.linkedin.com/in/arsalan-ahmed-khan-b4a9a2310'
+                    'https://www.linkedin.com/in/arsalan-ahmed-khan-b4a9a2310',
+                    'https://portfolio-arsal-devs.vercel.app/'
+                  ]
+                },
+                {
+                  '@type': 'Person',
+                  '@id': 'https://www.socialvideodownloader.online/#founder',
+                  name: 'Arsalan Ahmed Khan',
+                  url: 'https://portfolio-arsal-devs.vercel.app/',
+                  sameAs: [
+                    'https://github.com/arsalanahmedk',
+                    'https://www.linkedin.com/in/arsalan-ahmed-khan-b4a9a2310',
+                    'https://portfolio-arsal-devs.vercel.app/'
                   ]
                 },
                 {
@@ -145,7 +158,9 @@ gtag('config', 'G-5LVLDHHPKC');`
                   url: 'https://www.socialvideodownloader.online',
                   inLanguage: 'en',
                   description: 'Free online downloader for publicly accessible Instagram, TikTok, YouTube, Facebook, Pinterest and X videos, photos and audio. No account, no app, public content only.',
-                  publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }
+                  publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' },
+                  author: { '@id': 'https://www.socialvideodownloader.online/#founder' },
+                  dateModified: '2026-12-27'
                 },
                 {
                   '@type': 'WebApplication',
@@ -155,6 +170,9 @@ gtag('config', 'G-5LVLDHHPKC');`
                   applicationCategory: 'MultimediaApplication',
                   operatingSystem: 'Web browser',
                   isAccessibleForFree: true,
+                  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+                  author: { '@id': 'https://www.socialvideodownloader.online/#founder' },
+                  dateModified: '2026-12-27',
                   publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }
                 }
               ]
@@ -167,7 +185,8 @@ gtag('config', 'G-5LVLDHHPKC');`
           enableSystem
           disableTransitionOnChange
         >
-          {children}
+          <a className="skip-link" href="#main-content">Skip to main content</a>
+          <div id="main-content">{children}</div>
           <DynamicViewportScript />
           <AppToaster />
           <AdsterraSocialBar />

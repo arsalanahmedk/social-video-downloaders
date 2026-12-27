@@ -3661,3 +3661,8 @@ p {
   .v2-tool .neurex-yellow-btn { transition:none; }
   .v2-row:hover .v2-row-name,.v2-row:hover .v2-row-arrow { transform:none; }
 }
+
+
+/* Skip link: first focusable element, visible on keyboard focus */
+.skip-link{position:absolute;left:1rem;top:-4rem;z-index:100;background:#1450C8;color:#fff;padding:.65rem 1rem;border-radius:.5rem;font-weight:600;transition:top .2s ease}
+.skip-link:focus{top:1rem}

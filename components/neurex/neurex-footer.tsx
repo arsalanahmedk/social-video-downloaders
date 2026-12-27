@@ -55,6 +55,7 @@ export function NeurexFooter() {
                 { label: 'Guides', href: '/guides' },
                 { label: 'Supported Sites', href: '/supported-sites' },
                 { label: 'FAQ & Help', href: '/faq' },
+                { label: 'About', href: '/about' },
               ].map((nav, i) => {
                 return (
                   <li key={nav.href}>
@@ -159,6 +160,12 @@ export function NeurexFooter() {
               className="hover:text-[#0E1B26] transition-colors relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#1450C8] hover:after:w-full after:transition-all after:duration-300"
             >
               Privacy Policy
+            </Link>
+            <Link
+              href="/about"
+              className="hover:text-[#0E1B26] transition-colors relative py-1 after:absolute after:bottom-0 after:left-0 after:w-0 after:h-0.5 after:bg-[#1450C8] hover:after:w-full after:transition-all after:duration-300"
+            >
+              About
             </Link>
             <Link
               href="/contact"
