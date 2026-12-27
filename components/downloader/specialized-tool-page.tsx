@@ -27,7 +27,7 @@ import { useMediaDownload } from '@/hooks/use-media-download'
 import { apiUrl } from '@/lib/api-url'
 import { motion, AnimatePresence } from 'framer-motion'
 import { AnswerSection, Breadcrumbs } from '@/components/seo/answer-section'
-import { answersFor, definitionFor, toolJsonLd } from '@/lib/seo'
+import { answersFor, definitionFor, headingId, toolJsonLd } from '@/lib/seo'
 
 export type ToolPageConfig = {
   slug: string
@@ -214,7 +214,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
             </div>
 
             {/* Bold Heading */}
-            <h1
+            <h1 id="tool-title"
               className="text-4xl sm:text-6xl lg:text-[72px] font-bold tracking-tight text-white leading-[1.06]"
             >
               {config.headline}
@@ -399,7 +399,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                 {/* Media Info & Formats */}
                 <div className="md:col-span-8 space-y-5">
                   <div>
-                    <h3 className="text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
+                    <h3 id="section" className="text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
                       {media.title}
                     </h3>
                     <p className="text-xs text-slate-500 mt-1">
@@ -548,7 +548,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
               <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
                 Quick Guide
               </span>
-              <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
+              <h2 id="how-to-use" className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
                 How to Use {config.title}
               </h2>
               <p className="text-slate-600 text-base max-w-xl mx-auto">
@@ -570,7 +570,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                   >
                     {step.step}
                   </div>
-                  <h3 className="text-xl font-bold text-slate-900 tracking-tight">
+                  <h3 id="section" className="text-xl font-bold text-slate-900 tracking-tight">
                     {step.title}
                   </h3>
                   <p className="text-slate-600 text-sm leading-relaxed">
@@ -589,7 +589,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
               <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
                 Features
               </span>
-              <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
+              <h2 id="why-use-this-tool" className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
                 Why Use This Tool
               </h2>
             </div>
@@ -605,7 +605,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                   className="bg-white border border-slate-200/80 rounded-[28px] p-7 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 space-y-3"
                 >
                   <p className="font-mono text-sm font-bold text-[#1450C8]" aria-hidden="true">{String(idx + 1).padStart(2, '0')}</p>
-                  <h3 className="text-lg font-bold text-slate-900">{ft.title}</h3>
+                  <h3 id={headingId(ft.title)} className="text-lg font-bold text-slate-900">{ft.title}</h3>
                   <p className="text-xs text-slate-600 leading-relaxed">{ft.desc}</p>
                 </motion.div>
               ))}
@@ -621,7 +621,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                 <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
                   FAQ
                 </span>
-                <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
+                <h2 id="questions" className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
                   {config.title} Questions
                 </h2>
               </div>
@@ -677,7 +677,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                 <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
                   Step-by-step guide
                 </span>
-                <h3 className="text-xl sm:text-2xl font-bold text-slate-900 mt-2">
+                <h3 id="section" className="text-xl sm:text-2xl font-bold text-slate-900 mt-2">
                   <Link href={`/guides/${config.guideSlug}`} className="hover:text-blue-600 transition-colors">
                     {config.guideTitle}
                   </Link>
@@ -704,7 +704,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                 <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
                   Discover More
                 </span>
-                <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-950">
+                <h2 id="related-downloader-tools" className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-950">
                   Related Downloader Tools
                 </h2>
               </div>
@@ -720,7 +720,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                       <span className="text-[11px] font-bold px-2 py-0.5 rounded bg-blue-50 text-blue-600 mb-3 inline-block">
                         {tool.badge}
                       </span>
-                      <h3 className="font-bold text-lg text-slate-900 group-hover:text-blue-600 transition-colors flex items-center justify-between">
+                      <h3 id="section" className="font-bold text-lg text-slate-900 group-hover:text-blue-600 transition-colors flex items-center justify-between">
                         <span>{tool.title}</span>
                         <ArrowUpRight size={16} className="text-slate-400 group-hover:text-blue-600 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </h3>
@@ -732,7 +732,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
               {/* Bottom Action Card */}
               <div className="rounded-[32px] bg-[#0E1B26] p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-10">
                 <div className="space-y-3 relative z-10">
-                  <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
+                  <h3 id="explore-all-10-social-media-extractors" className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                     Explore all 10 social media extractors
                   </h3>
                   <p className="text-slate-300 text-base max-w-xl mx-auto">

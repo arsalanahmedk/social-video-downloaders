@@ -24,9 +24,9 @@ export default function HomePage() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
           '@context': 'https://schema.org',
           '@graph': [
-            { '@type': 'WebPage', '@id': 'https://www.socialvideodownloader.online/#webpage', url: 'https://www.socialvideodownloader.online/', name: 'Free Social Media Video Downloader', description: 'Download public Instagram Reels, TikTok videos, YouTube Shorts, Facebook videos, X clips, Reddit videos, photos, and audio in HD. Free, fast, no registration.', inLanguage: 'en', isPartOf: { '@id': 'https://www.socialvideodownloader.online/#website' }, dateModified: '2026-12-27', author: { '@id': 'https://www.socialvideodownloader.online/#founder' }, publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }, breadcrumb: { '@id': 'https://www.socialvideodownloader.online/#breadcrumb' }, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.definition-lead', '#quick-answers'] } },
-            { '@type': 'BreadcrumbList', '@id': 'https://www.socialvideodownloader.online/#breadcrumb', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.socialvideodownloader.online' }] },
-            { '@type': 'FAQPage', '@id': 'https://www.socialvideodownloader.online/#faq', mainEntity: [{'@type':'Question',name:'Is this social media video downloader free?',acceptedAnswer:{'@type':'Answer',text:'Yes. SocialVideoDownloader is free to use in your browser, with no registration, subscription, or app install. Paste a public post link, choose an available format, and save the file to your phone, tablet, or computer. Ads support the service, so the core download stays free for everyone.'}},
+            { '@type': 'WebPage', '@id': 'https://www.socialvideodownloader.online/#webpage', url: 'https://www.socialvideodownloader.online/', name: 'Free Social Media Video Downloader', description: 'Download public Instagram Reels, TikTok videos, YouTube Shorts, Facebook videos, X clips, Reddit videos, photos, and audio in HD. Free, fast, no registration.', inLanguage: 'en', isPartOf: { '@id': 'https://www.socialvideodownloader.online/#website' }, dateModified: '2026-12-27', author: { '@id': 'https://www.socialvideodownloader.online/#founder' }, publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }, breadcrumb: { '@id': 'https://www.socialvideodownloader.online/#breadcrumb' }, mainEntity: { '@id': 'https://www.socialvideodownloader.online/#application' }, mainEntityOfPage: 'https://www.socialvideodownloader.online/', about: { '@type': 'Thing', name: 'Downloading public social media videos, photos and audio' }, image: { '@type': 'ImageObject', url: 'https://www.socialvideodownloader.online/opengraph-image', width: 1200, height: 630 }, primaryImageOfPage: { '@type': 'ImageObject', url: 'https://www.socialvideodownloader.online/opengraph-image', width: 1200, height: 630 }, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.definition-lead', '#quick-answers', '.definition-list'] } },
+            { '@type': 'BreadcrumbList', '@id': 'https://www.socialvideodownloader.online/#breadcrumb', name: 'Breadcrumb', description: 'Breadcrumb trail for the SocialVideoDownloader home page.', inLanguage: 'en', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.socialvideodownloader.online' }] },
+            { '@type': 'FAQPage', '@id': 'https://www.socialvideodownloader.online/#faq', name: 'SocialVideoDownloader — common questions', description: 'Answers about downloading public videos, photos and audio for free, with no account or app.', url: 'https://www.socialvideodownloader.online/', inLanguage: 'en', isPartOf: { '@id': 'https://www.socialvideodownloader.online/#website' }, mainEntityOfPage: 'https://www.socialvideodownloader.online/', about: { '@type': 'Thing', name: 'Social media video downloading' }, author: { '@id': 'https://www.socialvideodownloader.online/#founder' }, publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }, dateModified: '2026-12-27', mainEntity: [{'@type':'Question',name:'Is this social media video downloader free?',acceptedAnswer:{'@type':'Answer',text:'Yes. SocialVideoDownloader is free to use in your browser, with no registration, subscription, or app install. Paste a public post link, choose an available format, and save the file to your phone, tablet, or computer. Ads support the service, so the core download stays free for everyone.'}},
 {'@type':'Question',name:'Which platforms can I download from?',acceptedAnswer:{'@type':'Answer',text:'You can download public posts from Instagram, TikTok, YouTube Shorts, Facebook, X, Pinterest, Reddit, Threads, and more. Each platform page lists the video, photo, and audio formats it serves. Private, login-only, or deleted posts cannot be downloaded, because the tool only reads publicly accessible links.'}},
 {'@type':'Question',name:'What quality will my download be?',acceptedAnswer:{'@type':'Answer',text:'You receive the quality the platform itself serves for that post, up to HD where the source provides it. Files are not upscaled, watermarked by us, or re-encoded, so they stay close to the original. If a post was uploaded in low resolution, the download cannot become sharper.'}},
 {'@type':'Question',name:'Can I save audio or photos instead of video?',acceptedAnswer:{'@type':'Answer',text:'Yes. Where a post offers them, MP3 audio and photo options appear beside the video formats after you paste the link. Dedicated photo downloader and YouTube to MP3 tools are linked below. Availability depends on the platform and the original post, not on a paid plan.'}},
@@ -41,6 +41,11 @@ export default function HomePage() {
             from social media links to your own device. It needs no account or app. Only public
             posts work, at the quality the platform serves.
           </p>
+          <dl className="definition-list mt-6 grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl text-[#43586A] leading-relaxed">
+            <div><dt className="font-bold text-[#0E1B26]">A public post</dt><dd>A public post is a post anyone can open without logging in. Private posts cannot be saved, on <Link className="font-semibold underline" href="/instagram-reels">Instagram</Link>, <Link className="font-semibold underline" href="/facebook-video">Facebook</Link>, or anywhere else.</dd></div>
+            <div><dt className="font-bold text-[#0E1B26]">MP4 and MP3</dt><dd>MP4 is a video file for phones and computers. MP3 is an audio file with sound only, like the files from the <Link className="font-semibold underline" href="/youtube-to-mp3">YouTube to MP3 tool</Link>.</dd></div>
+            <div><dt className="font-bold text-[#0E1B26]">HD quality</dt><dd>HD is high-definition video. You get HD only when the platform serves it, for example on some <Link className="font-semibold underline" href="/pinterest-video">Pinterest pins</Link> and <Link className="font-semibold underline" href="/youtube-shorts">YouTube Shorts</Link>.</dd></div>
+          </dl>
           <p className="mt-3 text-sm text-[#43586A]">Last updated <time dateTime="2026-12-27">27 December 2026</time> · Built by <a className="font-semibold underline" href="/about">Arsalan Ahmed Khan</a> · <a className="underline" href="/contact">Contact</a></p>
           <nav aria-label="On this page" className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
             <a href="#platform-index" className="underline-offset-2 hover:underline">Platform index</a>
@@ -89,7 +94,7 @@ export default function HomePage() {
               ].map(([num, title, body]) => (
                 <div key={num} className="v2-step">
                   <p className="v2-step-num" aria-hidden="true">{num}</p>
-                  <h3 className="mt-4 text-xl font-semibold tracking-tight text-[#0E1B26]">{title}</h3>
+                  <h3 id={title.toLowerCase().replace(/[^a-z0-9]+/g, '-')} className="mt-4 text-xl font-semibold tracking-tight text-[#0E1B26]">{title}</h3>
                   <p className="mt-2 text-base leading-relaxed text-[#43586A] max-w-xs">{body}</p>
                 </div>
               ))}
@@ -153,7 +158,7 @@ export default function HomePage() {
                 ['Is it legal to download public videos?', 'Saving a public video for personal, offline viewing is usually fine, but reposting or selling someone else\'s work can break copyright rules and platform terms. Always respect the creator\'s rights, ask permission for reuse, and never download private content. When unsure, check the platform\'s own terms first.'],
               ].map(([q, a]) => (
                 <div key={q} className="v2-step">
-                  <h3 className="text-xl font-semibold tracking-tight text-[#0E1B26]">{q}</h3>
+                  <h3 id={q.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')} className="text-xl font-semibold tracking-tight text-[#0E1B26]">{q}</h3>
                   <p className="mt-2 text-base leading-relaxed text-[#43586A]">{a}</p>
                 </div>
               ))}
@@ -185,6 +190,7 @@ export default function HomePage() {
           <div className="v2-wrap">
             <div className="v2-close">
               <p className="v2-label" style={{ color: '#9DBDF5' }}>About this tool</p>
+              <h2 id="about-this-tool" className="mt-3 text-2xl font-bold tracking-tight">What is SocialVideoDownloader?</h2>
               <p className="mt-4 text-lg leading-relaxed max-w-3xl">
                 SocialVideoDownloader saves public videos, photos, and audio as files on your device.
                 It covers Instagram, TikTok, YouTube, Facebook, X, and Pinterest. Only public posts

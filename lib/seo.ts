@@ -10,6 +10,18 @@ export const LAST_UPDATED_LABEL = '27 December 2026'
 
 export type FaqItem = { q: string; a: string }
 
+/** Stable slug id for a heading, for deep links and agent navigation. */
+export function headingId(text: string): string {
+  return text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'section'
+}
+
+const OG_IMAGE = {
+  '@type': 'ImageObject',
+  url: `${SITE_URL}/opengraph-image`,
+  width: 1200,
+  height: 630,
+}
+
 // Honest limits, kept in sync with public/llms.txt. Platforms not listed
 // have no known systematic block beyond the public-only rule.
 export const PLATFORM_LIMITS: Record<string, string> = {
@@ -97,6 +109,9 @@ export function breadcrumbJsonLd(items: { name: string; path: string }[], pageUr
   return {
     '@type': 'BreadcrumbList',
     '@id': `${pageUrl}/#breadcrumb`,
+    name: 'Breadcrumb',
+    description: `Breadcrumb trail for ${items[items.length - 1]?.name ?? SITE_NAME}.`,
+    inLanguage: 'en',
     itemListElement: items.map((item, i) => ({
       '@type': 'ListItem',
       position: i + 1,
@@ -139,9 +154,14 @@ export function toolJsonLd(opts: {
         publisher: { '@id': `${SITE_URL}/#organization` },
         dateModified: LAST_UPDATED,
         breadcrumb: { '@id': `${url}/#breadcrumb` },
+        mainEntity: { '@id': `${url}/#application` },
+        mainEntityOfPage: url,
+        about: { '@type': 'Thing', name: opts.name, description: opts.description },
+        image: OG_IMAGE,
+        primaryImageOfPage: OG_IMAGE,
         speakable: {
           '@type': 'SpeakableSpecification',
-          cssSelector: ['.definition-lead', '#quick-answers'],
+          cssSelector: ['.definition-lead', '#quick-answers', '.definition-list'],
         },
       },
       breadcrumbJsonLd(opts.breadcrumb, url),
@@ -155,7 +175,13 @@ export function toolJsonLd(opts: {
         operatingSystem: 'Web browser',
         browserRequirements: 'Requires a modern web browser with JavaScript enabled.',
         isAccessibleForFree: true,
-        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+        inLanguage: 'en',
+        isPartOf: { '@id': `${SITE_URL}/#website` },
+        mainEntityOfPage: url,
+        about: { '@type': 'Thing', name: opts.name, description: opts.description },
+        image: OG_IMAGE,
+        installUrl: url,
+        offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
         author: { '@id': `${SITE_URL}/#founder` },
         publisher: { '@id': `${SITE_URL}/#organization` },
         dateModified: LAST_UPDATED,
@@ -164,7 +190,16 @@ export function toolJsonLd(opts: {
       {
         '@type': 'FAQPage',
         '@id': `${url}/#faq`,
+        name: `${opts.name} — common questions`,
+        description: opts.description,
+        url,
+        inLanguage: 'en',
         isPartOf: { '@id': `${SITE_URL}/#website` },
+        mainEntityOfPage: url,
+        about: { '@type': 'Thing', name: opts.name },
+        author: { '@id': `${SITE_URL}/#founder` },
+        publisher: { '@id': `${SITE_URL}/#organization` },
+        dateModified: LAST_UPDATED,
         mainEntity: faqs.map((f) => ({
           '@type': 'Question',
           name: f.q,
@@ -199,9 +234,13 @@ export function pageJsonLd(opts: {
         publisher: { '@id': `${SITE_URL}/#organization` },
         dateModified: LAST_UPDATED,
         breadcrumb: { '@id': `${url}/#breadcrumb` },
+        mainEntityOfPage: url,
+        about: { '@type': 'Thing', name: opts.name, description: opts.description },
+        image: OG_IMAGE,
+        primaryImageOfPage: OG_IMAGE,
         speakable: {
           '@type': 'SpeakableSpecification',
-          cssSelector: ['.definition-lead'],
+          cssSelector: ['.definition-lead', '.definition-list'],
         },
       },
       breadcrumbJsonLd(opts.breadcrumb, url),

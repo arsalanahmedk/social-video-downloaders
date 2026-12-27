@@ -6,6 +6,7 @@ import {
   FOUNDER_NAME,
   LAST_UPDATED,
   LAST_UPDATED_LABEL,
+  headingId,
   type AnswerInput,
 } from '@/lib/seo'
 
@@ -134,8 +135,14 @@ export function AnswerSection(input: AnswerInput) {
           </table>
         </div>
 
+        <dl className="definition-list grid grid-cols-1 sm:grid-cols-3 gap-6 text-slate-700 leading-relaxed">
+          <div><dt className="font-bold text-slate-900">A public post</dt><dd>A public post is a post anyone can open without logging in or following the account. Only public posts can be saved here.</dd></div>
+          <div><dt className="font-bold text-slate-900">MP4 and MP3</dt><dd>MP4 is a video file that plays on phones and computers. MP3 is an audio file with sound only, made for music and voice.</dd></div>
+          <div><dt className="font-bold text-slate-900">HD quality</dt><dd>HD is high-definition video. You get HD only when the platform serves it for that post; files are never upscaled.</dd></div>
+        </dl>
+
         <div id="how-to-use" className="space-y-4">
-          <h3 className="text-2xl font-bold tracking-tight text-slate-950">
+          <h3 id="how-to-download-step-by-step" className="text-2xl font-bold tracking-tight text-slate-950">
             How to download from {input.platformName}, step by step
           </h3>
           <ol className="list-decimal space-y-2 pl-6 text-slate-700 leading-relaxed">
@@ -146,13 +153,13 @@ export function AnswerSection(input: AnswerInput) {
         </div>
 
         <div id="common-questions" className="space-y-8">
-          <h3 className="text-2xl font-bold tracking-tight text-slate-950">
+          <h3 id="common-questions-heading" className="text-2xl font-bold tracking-tight text-slate-950">
             Common questions about the {input.name}
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {answers.map((item) => (
               <div key={item.q} className="space-y-2">
-                <h4 className="text-lg font-bold text-slate-900">{item.q}</h4>
+                <h4 id={headingId(item.q)} className="text-lg font-bold text-slate-900">{item.q}</h4>
                 <p className="text-slate-700 leading-relaxed">{item.a}</p>
               </div>
             ))}

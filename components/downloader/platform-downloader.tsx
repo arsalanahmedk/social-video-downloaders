@@ -28,7 +28,7 @@ import { apiUrl } from '@/lib/api-url'
 import { WorksWheel } from '@/components/ui/works-wheel'
 import { motion, AnimatePresence } from 'framer-motion'
 import { AnswerSection, Breadcrumbs } from '@/components/seo/answer-section'
-import { answersFor, definitionFor, toolJsonLd } from '@/lib/seo'
+import { answersFor, definitionFor, headingId, toolJsonLd } from '@/lib/seo'
 
 const PLATFORM_WHEEL_ITEMS: Record<string, { title: string; image: string; href?: string }[]> = {
   instagram: [
@@ -262,7 +262,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
           </div>
 
           {/* Bold Heading */}
-          <h1
+          <h1 id="tool-title"
             className="text-4xl sm:text-6xl lg:text-[72px] font-bold tracking-tight text-white leading-[1.06]"
           >
             {platform.name} <span className="text-[#9DBDF5]">Downloader.</span>
@@ -427,7 +427,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
               {/* Media Info & Formats */}
               <div className="md:col-span-8 space-y-5">
                 <div>
-                  <h3 className="text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
+                  <h3 id="section" className="text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
                     {media.title}
                   </h3>
                   <p className="text-xs text-slate-500 mt-1">
@@ -575,7 +575,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
       <section className="bg-white py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-100">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="space-y-1 text-center md:text-left">
-            <h2 className="text-lg font-bold text-slate-900">Supported {platform.name} Media Formats:</h2>
+            <h2 id="supported-media-formats" className="text-lg font-bold text-slate-900">Supported {platform.name} Media Formats:</h2>
             <p className="text-xs text-slate-500">Every format is extracted in original bitrate without transcoding loss.</p>
           </div>
           <div className="flex flex-wrap justify-center gap-2">
@@ -599,7 +599,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
             <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
               Step-by-Step Guide
             </span>
-            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
+            <h2 id="how-to-download-from" className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
               How to Download from {platform.name}
             </h2>
             <p className="text-slate-600 text-base max-w-xl mx-auto">
@@ -622,7 +622,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
                 >
                   {step.step}
                 </div>
-                <h3 className="text-xl font-bold text-slate-900 tracking-tight">
+                <h3 id={headingId(step.title)} className="text-xl font-bold text-slate-900 tracking-tight">
                   {step.title}
                 </h3>
                 <p className="text-slate-600 text-sm leading-relaxed">
@@ -641,7 +641,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
             <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
               Why SocialVideoDownloader
             </span>
-            <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
+            <h2 id="key-features-amp-performance" className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
               Key Features &amp; Performance
             </h2>
           </div>
@@ -662,7 +662,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
                 className="bg-white border border-slate-200/80 rounded-[28px] p-7 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 space-y-3"
               >
                 <p className="font-mono text-sm font-bold text-[#1450C8]" aria-hidden="true">{String(idx + 1).padStart(2, '0')}</p>
-                <h3 className="text-lg font-bold text-slate-900">{ft.title}</h3>
+                <h3 id={headingId(ft.title)} className="text-lg font-bold text-slate-900">{ft.title}</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">{ft.desc}</p>
               </motion.div>
             ))}
@@ -676,7 +676,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
           <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
             Interactive Showcase
           </span>
-          <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
+          <h2 id="content-gallery" className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
             {platform.name} Content Gallery
           </h2>
           <p className="text-slate-600 text-sm max-w-xl mx-auto">
@@ -696,7 +696,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
               <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
                 Questions &amp; Answers
               </span>
-              <h2 className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
+              <h2 id="download-faqs" className="text-3xl sm:text-5xl font-bold tracking-tight text-slate-950">
                 {platform.name} Download FAQs
               </h2>
             </div>
@@ -749,7 +749,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
             <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">
               More Extractors
             </span>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-950">
+            <h2 id="explore-more-supported-platforms" className="text-3xl sm:text-4xl font-bold tracking-tight text-slate-950">
               Explore More Supported Platforms
             </h2>
           </div>
@@ -775,7 +775,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
           {/* Bottom Action Card */}
           <div className="rounded-[32px] bg-[#0E1B26] p-8 sm:p-12 text-center text-white space-y-6 shadow-2xl relative overflow-hidden mt-10">
             <div className="space-y-3 relative z-10">
-              <h3 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
+              <h3 id="ready-to-download-media-from-another-site" className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                 Ready to download media from another site?
               </h3>
               <p className="text-slate-300 text-base max-w-xl mx-auto">

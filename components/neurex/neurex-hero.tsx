@@ -15,7 +15,7 @@ export function NeurexHero() {
 
         {/* Asymmetric split: headline left, lede + facts right */}
         <div className="mt-6 sm:mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
-          <h1 className="v2-h1 v2-rise v2-d1 lg:col-span-8">
+          <h1 id="free-social-media-video-downloader" className="v2-h1 v2-rise v2-d1 lg:col-span-8">
             Free social media<br />
             video <span className="v2-accent">downloader</span>
           </h1>

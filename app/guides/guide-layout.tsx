@@ -201,7 +201,7 @@ export function GuideLayout({
                 { name: title, path: `/guides/${currentSlug}` },
               ]}
             />
-            <h1 className="text-3xl sm:text-5xl font-bold tracking-tight leading-tight">{title}</h1>
+            <h1 id="guide-title" className="text-3xl sm:text-5xl font-bold tracking-tight leading-tight">{title}</h1>
             <p className="definition-lead text-lg text-slate-300 leading-relaxed">{description}</p>
             <p className="text-sm text-slate-400">
               By <Link href="/about" className="font-semibold text-slate-200 underline underline-offset-2">{FOUNDER_NAME}</Link>
@@ -257,7 +257,7 @@ export function GuideLayout({
               <div className="space-y-6 pt-2">
                 {guideFaqs.map((f) => (
                   <div key={f.q} className="space-y-2">
-                    <h3 className="text-lg font-bold text-slate-900">{f.q}</h3>
+                    <h3 id={f.q.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')} className="text-lg font-bold text-slate-900">{f.q}</h3>
                     <p>{f.a}</p>
                   </div>
                 ))}
@@ -293,7 +293,7 @@ export function GuideLayout({
           </div>
 
           <div className="max-w-3xl mx-auto mt-14">
-            <h2 className="text-2xl font-bold text-slate-900 mb-5">More guides</h2>
+            <h2 id="more-guides" className="text-2xl font-bold text-slate-900 mb-5">More guides</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {related.map((g) => (
                 <Link

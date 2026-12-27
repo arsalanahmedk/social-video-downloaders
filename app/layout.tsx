@@ -149,6 +149,8 @@ gtag('config', 'G-5LVLDHHPKC');`
                     availableLanguage: 'en',
                   },
                   description: 'A permission-first tool for downloading publicly accessible social media videos, photos and audio.',
+                  image: { '@type': 'ImageObject', url: 'https://www.socialvideodownloader.online/opengraph-image', width: 1200, height: 630 },
+                  mainEntityOfPage: 'https://www.socialvideodownloader.online/about',
                   founder: { '@id': 'https://www.socialvideodownloader.online/#founder' },
                   sameAs: [
                     'https://github.com/arsalanahmedk/social-video-downloaders',
@@ -161,6 +163,8 @@ gtag('config', 'G-5LVLDHHPKC');`
                   '@id': 'https://www.socialvideodownloader.online/#founder',
                   name: 'Arsalan Ahmed Khan',
                   description: 'Founder and maintainer of SocialVideoDownloader.',
+                  jobTitle: 'Founder',
+                  worksFor: { '@id': 'https://www.socialvideodownloader.online/#organization' },
                   url: 'https://www.socialvideodownloader.online/about',
                   mainEntityOfPage: 'https://www.socialvideodownloader.online/about',
                   sameAs: [
@@ -179,6 +183,11 @@ gtag('config', 'G-5LVLDHHPKC');`
                   description: 'Free online downloader for publicly accessible Instagram, TikTok, YouTube, Facebook, Pinterest and X videos, photos and audio. No account, no app, public content only.',
                   publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' },
                   author: { '@id': 'https://www.socialvideodownloader.online/#founder' },
+                  mainEntityOfPage: 'https://www.socialvideodownloader.online/',
+                  about: { '@type': 'Thing', name: 'Downloading public social media videos, photos and audio' },
+                  image: { '@type': 'ImageObject', url: 'https://www.socialvideodownloader.online/opengraph-image', width: 1200, height: 630 },
+                  copyrightHolder: { '@id': 'https://www.socialvideodownloader.online/#organization' },
+                  copyrightYear: 2026,
                   dateModified: '2026-12-27'
                 },
                 {
@@ -197,7 +206,13 @@ gtag('config', 'G-5LVLDHHPKC');`
                     'No account or app install',
                   ],
                   isAccessibleForFree: true,
-                  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+                  inLanguage: 'en',
+                  isPartOf: { '@id': 'https://www.socialvideodownloader.online/#website' },
+                  mainEntityOfPage: 'https://www.socialvideodownloader.online/',
+                  about: { '@type': 'Thing', name: 'Downloading public social media videos, photos and audio' },
+                  image: { '@type': 'ImageObject', url: 'https://www.socialvideodownloader.online/opengraph-image', width: 1200, height: 630 },
+                  installUrl: 'https://www.socialvideodownloader.online/',
+                  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
                   author: { '@id': 'https://www.socialvideodownloader.online/#founder' },
                   dateModified: '2026-12-27',
                   publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }

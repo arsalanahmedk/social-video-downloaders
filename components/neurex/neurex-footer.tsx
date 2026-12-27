@@ -43,7 +43,7 @@ export function NeurexFooter() {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#1450C8]" />
-              <h3 className="text-sm font-bold uppercase tracking-wider text-[#0E1B26]">
+              <h3 id="footer-navigation" className="text-sm font-bold uppercase tracking-wider text-[#0E1B26]">
                 Navigation
               </h3>
             </div>
@@ -81,7 +81,7 @@ export function NeurexFooter() {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#1450C8]" />
-              <h3 className="text-sm font-bold uppercase tracking-wider text-[#0E1B26]">
+              <h3 id="footer-extractors" className="text-sm font-bold uppercase tracking-wider text-[#0E1B26]">
                 Extractors
               </h3>
             </div>
@@ -112,7 +112,7 @@ export function NeurexFooter() {
           <div className="space-y-4">
             <div className="flex items-center gap-2">
               <span className="w-2 h-2 rounded-full bg-[#1450C8]" />
-              <h3 className="text-sm font-bold uppercase tracking-wider text-[#0E1B26]">
+              <h3 id="footer-more-formats" className="text-sm font-bold uppercase tracking-wider text-[#0E1B26]">
                 More Formats
               </h3>
             </div>
@@ -142,7 +142,7 @@ export function NeurexFooter() {
         </div>
 
         <nav aria-label="Popular download tools" className="border-t border-[#C9D6DF] pt-8">
-          <h3 className="text-sm font-bold uppercase tracking-wider text-[#0E1B26]">Popular tools</h3>
+          <h3 id="footer-popular-tools" className="text-sm font-bold uppercase tracking-wider text-[#0E1B26]">Popular tools</h3>
           <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-medium">
             {[
               ['Instagram Reels', '/instagram-reels'],
