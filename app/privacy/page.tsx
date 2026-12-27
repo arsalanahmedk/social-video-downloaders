@@ -5,11 +5,11 @@ import { ShieldCheck, Lock, EyeOff, FileText } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy',
-  description: 'Learn about our data minimization, zero-logging, and privacy safeguards.',
+  description: 'SocialVideoDownloader privacy policy: data minimization, no stored downloads, what analytics and advertising cookies are used, and how to contact us about your data.',
   alternates: { canonical: '/privacy' },
   openGraph: {
     title: 'Privacy Policy | SocialVideoDownloader',
-    description: 'Learn about our data minimization, zero-logging, and privacy safeguards.',
+    description: 'SocialVideoDownloader privacy policy: data minimization, no stored downloads, what analytics and advertising cookies are used, and how to contact us about your data.',
     url: '/privacy',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

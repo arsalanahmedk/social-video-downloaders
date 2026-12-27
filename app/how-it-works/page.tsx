@@ -1,5 +1,4 @@
 import type { Metadata } from 'next'
-import Script from 'next/script'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
@@ -18,27 +17,36 @@ export const metadata: Metadata = {
 }
 
 export default function HowItWorksPage() {
-  const howToSchema = {
+  // HowTo rich results are retired, so this page carries WebPage +
+  // BreadcrumbList schema instead, server-rendered in the raw HTML.
+  const pageSchema = {
     '@context': 'https://schema.org',
-    '@type': 'HowTo',
-    name: 'How to download public social media media',
-    description: 'Use SocialVideoDownloader to resolve, validate, and save publicly accessible videos, photos, and audio.',
-    totalTime: 'PT1M',
-    tool: [{ '@type': 'HowToTool', name: 'Web browser' }],
-    step: [
-      { '@type': 'HowToStep', name: 'Copy a public link', text: 'Copy the URL of a publicly accessible video, Reel, Short, photo, or audio post.' },
-      { '@type': 'HowToStep', name: 'Paste the link', text: 'Paste the link into the SocialVideoDownloader input and submit it.' },
-      { '@type': 'HowToStep', name: 'Choose a format', text: 'Review the available public formats and choose HD video, MP3 audio, or an image.' },
-      { '@type': 'HowToStep', name: 'Save the file', text: 'Start the download and save the validated media file to your device.' }
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': 'https://www.socialvideodownloader.online/how-it-works/#webpage',
+        url: 'https://www.socialvideodownloader.online/how-it-works',
+        name: 'How SocialVideoDownloader Works',
+        description: 'Copy a public link, paste it into the downloader, choose MP4, MP3 or a photo, and save the file — how the permission-first extractor works.',
+        isPartOf: { '@id': 'https://www.socialvideodownloader.online/#website' },
+        about: { '@id': 'https://www.socialvideodownloader.online/#application' }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.socialvideodownloader.online/' },
+          { '@type': 'ListItem', position: 2, name: 'How It Works', item: 'https://www.socialvideodownloader.online/how-it-works' }
+        ]
+      }
     ]
   }
 
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
-      <Script
-        id="how-to-structured-data"
+      <script
+        id="how-it-works-structured-data"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(howToSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(pageSchema) }}
       />
       <NeurexNavbar />
 

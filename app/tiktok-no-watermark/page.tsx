@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'TikTok Downloader Without Watermark | HD MP4',
-  description: 'Download public TikTok videos in full 1080p HD without the floating watermark. Clean, fast, and free.',
+  description: 'Free TikTok downloader without watermark: save public TikTok videos as clean HD MP4 without the floating username stamp. Paste the link — no login, no app.',
   alternates: { canonical: '/tiktok-no-watermark' },
   openGraph: {
     title: 'TikTok Downloader Without Watermark | HD MP4 | SocialVideoDownloader',
-    description: 'Download public TikTok videos in full 1080p HD without the floating watermark. Clean, fast, and free.',
+    description: 'Free TikTok downloader without watermark: save public TikTok videos as clean HD MP4 without the floating username stamp. Paste the link — no login, no app.',
     url: '/tiktok-no-watermark',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

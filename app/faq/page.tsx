@@ -3,7 +3,6 @@ import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { HelpCircle, ChevronRight, ShieldCheck, ArrowRight, Sparkles } from 'lucide-react'
-import Script from 'next/script'
 
 export const metadata: Metadata = {
   title: 'Frequently Asked Questions (FAQ)',
@@ -30,6 +29,14 @@ const faqs = [
         a: 'Yes, 100% free with no monthly subscription, credit card requirement, or download quotas.'
       },
       {
+        q: 'How do I download a video from a link?',
+        a: 'Copy the link to a public post, paste it into the downloader on the homepage or the matching platform page, choose MP4 video, MP3 audio or the photo, and save the file. It works in any modern browser on iPhone, Android, Windows and Mac, with no account and nothing to install.'
+      },
+      {
+        q: 'Which platforms does SocialVideoDownloader support?',
+        a: 'Instagram, TikTok, YouTube, Facebook, Pinterest, X (Twitter), Reddit, LinkedIn, Snapchat and Threads, with dedicated pages for Reels, Shorts, stories, photos, GIFs, thumbnails and audio. Only publicly accessible posts can be downloaded.'
+      },
+      {
         q: 'Do I need to install any app or browser extension?',
         a: 'No. SocialVideoDownloader is entirely browser-based and works seamlessly on Windows, macOS, Linux, iOS (Safari), and Android (Chrome/Firefox).'
       }
@@ -40,11 +47,11 @@ const faqs = [
     items: [
       {
         q: 'What video quality can I download?',
-        a: 'We offer available public stream resolutions up to 1080p Full HD (and 4K where supported by the source platform).'
+        a: 'You get the highest resolution the platform itself serves for that post, up to 1080p Full HD for most social video. Social platforms do not serve Reels, Shorts or TikToks in 4K, so any site promising a 4K download is upscaling the same 1080p file.'
       },
       {
         q: 'Can I extract MP3 audio tracks?',
-        a: 'Yes, we provide direct 320kbps MP3 audio extraction for YouTube, TikTok, Instagram Reels, X/Twitter, and Reddit.'
+        a: 'Yes. Audio is extracted as MP3 at the highest bitrate the platform serves for that video, up to 320kbps. If the original upload had lower-quality audio, the MP3 matches the source — conversion cannot add detail that was never uploaded.'
       },
       {
         q: 'Are TikTok videos downloaded with or without watermarks?',
@@ -73,6 +80,10 @@ const faqs = [
         a: 'Common causes include: the post is set to private, the creator deleted the video, the platform changed its URL format, or the URL contained broken tracking parameters. Try copying the clean link again.'
       },
       {
+        q: 'Why do TikTok, Reddit and LinkedIn downloads sometimes fail?',
+        a: 'These platforms often block datacenter IP addresses or keep video behind a login, so a public link can still fail to resolve. TikTok photos usually work, LinkedIn video mostly cannot be downloaded, and Reddit is hit-or-miss. When a platform refuses to serve the file, no legitimate tool can fetch it.'
+      },
+      {
         q: 'How do I download on iPhone or iPad (iOS)?',
         a: 'Open SocialVideoDownloader in Safari. Once the download link appears, tap it. Safari will prompt you to download the file. You can then access it in the Files app or save it directly to your Camera Roll.'
       }
@@ -95,7 +106,9 @@ export default function FAQPage() {
 
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
-      <Script
+      {/* Plain server-rendered JSON-LD so crawlers see it in raw HTML;
+          next/script injects via JS and is missing from the served markup. */}
+      <script
         id="faq-structured-data"
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}

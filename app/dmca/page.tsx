@@ -5,11 +5,11 @@ import { ShieldCheck, Scale, FileText } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'DMCA & Copyright Policy',
-  description: 'Learn about our DMCA compliance, copyright holder protections, and takedown notice procedures.',
+  description: 'DMCA and copyright policy for SocialVideoDownloader: how rights holders can report content, what a takedown notice must include, and how we respond.',
   alternates: { canonical: '/dmca' },
   openGraph: {
     title: 'DMCA & Copyright Policy | SocialVideoDownloader',
-    description: 'Learn about our DMCA compliance, copyright holder protections, and takedown notice procedures.',
+    description: 'DMCA and copyright policy for SocialVideoDownloader: how rights holders can report content, what a takedown notice must include, and how we respond.',
     url: '/dmca',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

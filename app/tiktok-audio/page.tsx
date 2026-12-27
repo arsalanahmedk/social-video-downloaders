@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'TikTok Sound & Audio Downloader | MP3 320kbps',
-  description: 'Extract and download original TikTok sounds, songs, and voice tracks directly into high-quality MP3 format.',
+  description: 'Free TikTok audio downloader: extract the sound, song or voice track from a public TikTok video and save it as an MP3. Paste the link — no login, no app.',
   alternates: { canonical: '/tiktok-audio' },
   openGraph: {
     title: 'TikTok Sound & Audio Downloader | MP3 320kbps | SocialVideoDownloader',
-    description: 'Extract and download original TikTok sounds, songs, and voice tracks directly into high-quality MP3 format.',
+    description: 'Free TikTok audio downloader: extract the sound, song or voice track from a public TikTok video and save it as an MP3. Paste the link — no login, no app.',
     url: '/tiktok-audio',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

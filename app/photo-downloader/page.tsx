@@ -6,11 +6,11 @@ import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { UniversalDownloader } from '@/components/downloader/universal-downloader'
 
 export const metadata: Metadata = {
-  title: 'Photo Downloader | Save Images From Instagram, TikTok & More',
+  title: 'Photo Downloader | Instagram, TikTok & Pinterest Images',
   description: 'Download photos from public Instagram, TikTok, Pinterest, Facebook and X posts as full-size JPG files. Carousels saved in order — free, no login, no app.',
   alternates: { canonical: '/photo-downloader' },
   openGraph: {
-    title: 'Photo Downloader | Save Images From Instagram, TikTok & More | SocialVideoDownloader',
+    title: 'Photo Downloader | Instagram, TikTok & Pinterest Images | SocialVideoDownloader',
     description: 'Download photos from public Instagram, TikTok, Pinterest, Facebook and X posts as full-size JPG files. Carousels saved in order — free, no login, no app.',
     url: '/photo-downloader',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],

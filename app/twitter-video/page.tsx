@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'X / Twitter Video Downloader | HD MP4',
-  description: 'Download video clips from X (Twitter) posts in 1080p, 720p, or extract MP3 audio. Fast, free, and secure.',
+  description: 'Free X (Twitter) video downloader: save public post videos as HD MP4, or extract the audio as MP3. Paste the post link — no login, works on phone and desktop.',
   alternates: { canonical: '/twitter-video' },
   openGraph: {
     title: 'X / Twitter Video Downloader | HD MP4 | SocialVideoDownloader',
-    description: 'Download video clips from X (Twitter) posts in 1080p, 720p, or extract MP3 audio. Fast, free, and secure.',
+    description: 'Free X (Twitter) video downloader: save public post videos as HD MP4, or extract the audio as MP3. Paste the post link — no login, works on phone and desktop.',
     url: '/twitter-video',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
@@ -54,6 +54,7 @@ const config: ToolPageConfig = {
   ],
   relatedTools: [
     { title: 'Twitter GIF Downloader', href: '/twitter-gif', badge: 'GIF to MP4' },
+    { title: 'Twitter Photo Downloader', href: '/twitter-photo', badge: 'X Images' },
     { title: 'Reddit Video Downloader', href: '/reddit-video', badge: 'Reddit Clips' },
     { title: 'Threads Video Downloader', href: '/threads-video', badge: 'Meta Threads' }
   ]

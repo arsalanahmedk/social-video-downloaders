@@ -6,6 +6,8 @@ no payment. Only content that is public, or the user's own content they have
 permission to save, can be downloaded. Private content, login-walled content,
 and content the poster has restricted are never accessed.
 
+Last updated: 27 December 2026.
+
 Full published text of every page, for AI search and answer engines:
 https://www.socialvideodownloader.online/llms-full.txt
 
@@ -41,8 +43,10 @@ https://www.socialvideodownloader.online/llms-full.txt
 - Facebook Downloader: https://www.socialvideodownloader.online/facebook
 - Facebook Reels Downloader: https://www.socialvideodownloader.online/facebook-reels
 - Facebook Video Downloader: https://www.socialvideodownloader.online/facebook-video
+- Facebook Photo Downloader: https://www.socialvideodownloader.online/facebook-photo
 - X / Twitter Downloader: https://www.socialvideodownloader.online/twitter
 - X / Twitter Video Downloader: https://www.socialvideodownloader.online/twitter-video
+- X / Twitter Photo Downloader: https://www.socialvideodownloader.online/twitter-photo
 - X / Twitter GIF Downloader: https://www.socialvideodownloader.online/twitter-gif
 - Pinterest Downloader: https://www.socialvideodownloader.online/pinterest
 - Pinterest Photo Downloader: https://www.socialvideodownloader.online/pinterest-photo
@@ -81,6 +85,10 @@ https://www.socialvideodownloader.online/llms-full.txt
 - How to Extract Audio from Videos: https://www.socialvideodownloader.online/guides/how-to-extract-audio-from-videos
 - How to Save Videos for Offline Viewing Legally: https://www.socialvideodownloader.online/guides/how-to-save-videos-for-offline-viewing-legally
 - Video Quality and Formats Explained: https://www.socialvideodownloader.online/guides/video-quality-formats-explained
+- How to Download Instagram Photos on iPhone: https://www.socialvideodownloader.online/guides/how-to-download-instagram-photos-on-iphone
+- How to Download Pinterest Videos on iPhone: https://www.socialvideodownloader.online/guides/how-to-download-pinterest-videos-on-iphone
+- How to Save Facebook Videos to Your Phone Gallery: https://www.socialvideodownloader.online/guides/how-to-save-facebook-videos-to-phone-gallery
+- How to Save Instagram Reels to Your Camera Roll: https://www.socialvideodownloader.online/guides/how-to-save-instagram-reels-to-camera-roll
 
 ## About and policies
 
@@ -95,8 +103,3 @@ https://www.socialvideodownloader.online/llms-full.txt
 - DMCA: https://www.socialvideodownloader.online/dmca
 - Security: https://www.socialvideodownloader.online/security
 
-## Guides
-- https://www.socialvideodownloader.online/guides/how-to-download-instagram-photos-on-iphone
-- https://www.socialvideodownloader.online/guides/how-to-download-pinterest-videos-on-iphone
-- https://www.socialvideodownloader.online/guides/how-to-save-facebook-videos-to-phone-gallery
-- https://www.socialvideodownloader.online/guides/how-to-save-instagram-reels-to-camera-roll

@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'YouTube to MP3 Converter | High Quality 320kbps Audio',
-  description: 'Convert and download public YouTube videos and Shorts to 320kbps MP3 audio tracks. Fast, secure, and free.',
+  description: 'Free YouTube to MP3 converter: turn public YouTube videos and Shorts into MP3 audio at the best bitrate YouTube serves. Paste the link — no sign-up, no app.',
   alternates: { canonical: '/youtube-to-mp3' },
   openGraph: {
     title: 'YouTube to MP3 Converter | High Quality 320kbps Audio | SocialVideoDownloader',
-    description: 'Convert and download public YouTube videos and Shorts to 320kbps MP3 audio tracks. Fast, secure, and free.',
+    description: 'Free YouTube to MP3 converter: turn public YouTube videos and Shorts into MP3 audio at the best bitrate YouTube serves. Paste the link — no sign-up, no app.',
     url: '/youtube-to-mp3',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

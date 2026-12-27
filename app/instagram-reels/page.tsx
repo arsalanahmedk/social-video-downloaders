@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'Instagram Reels Downloader | HD MP4 Without Watermark',
-  description: 'Download public Instagram Reels in original 1080p Full HD video or audio track. Fast, free, and no login required.',
+  description: 'Free Instagram Reels downloader: save public Reels as HD MP4 with sound, or extract the audio as MP3. No watermark added, no login, works on iPhone and Android.',
   alternates: { canonical: '/instagram-reels' },
   openGraph: {
     title: 'Instagram Reels Downloader | HD MP4 Without Watermark | SocialVideoDownloader',
-    description: 'Download public Instagram Reels in original 1080p Full HD video or audio track. Fast, free, and no login required.',
+    description: 'Free Instagram Reels downloader: save public Reels as HD MP4 with sound, or extract the audio as MP3. No watermark added, no login, works on iPhone and Android.',
     url: '/instagram-reels',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

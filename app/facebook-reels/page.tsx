@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'Facebook Reels Downloader | HD MP4 Video',
-  description: 'Download public Facebook Reels in Full HD 1080p MP4 directly to your device without quality loss.',
+  description: 'Free Facebook Reels downloader: save public Reels as Full HD MP4 to your phone or computer in seconds. Paste the Reel link — no login, no app, no sign-up.',
   alternates: { canonical: '/facebook-reels' },
   openGraph: {
     title: 'Facebook Reels Downloader | HD MP4 Video | SocialVideoDownloader',
-    description: 'Download public Facebook Reels in Full HD 1080p MP4 directly to your device without quality loss.',
+    description: 'Free Facebook Reels downloader: save public Reels as Full HD MP4 to your phone or computer in seconds. Paste the Reel link — no login, no app, no sign-up.',
     url: '/facebook-reels',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

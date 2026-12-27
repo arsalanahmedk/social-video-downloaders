@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'Threads Video Downloader | Meta Threads Clips & Media',
-  description: 'Download public videos and clips from Meta Threads posts in 1080p Full HD MP4. Free and fast.',
+  description: 'Threads video downloader: save videos from public Meta Threads posts as MP4 where Threads serves the file. Paste the post link — free, no login required.',
   alternates: { canonical: '/threads-video' },
   openGraph: {
     title: 'Threads Video Downloader | Meta Threads Clips & Media | SocialVideoDownloader',
-    description: 'Download public videos and clips from Meta Threads posts in 1080p Full HD MP4. Free and fast.',
+    description: 'Threads video downloader: save videos from public Meta Threads posts as MP4 where Threads serves the file. Paste the post link — free, no login required.',
     url: '/threads-video',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

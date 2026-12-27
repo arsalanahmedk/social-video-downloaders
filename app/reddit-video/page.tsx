@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'Reddit Video Downloader | Merged Audio & HD MP4',
-  description: 'Download Reddit videos with synchronized sound in 1080p Full HD MP4. Fixes silent Reddit video issues cleanly.',
+  description: 'Reddit video downloader with sound: save public Reddit videos as one MP4 with the audio merged back in, instead of a silent file. Public posts only, free, no login.',
   alternates: { canonical: '/reddit-video' },
   openGraph: {
     title: 'Reddit Video Downloader | Merged Audio & HD MP4 | SocialVideoDownloader',
-    description: 'Download Reddit videos with synchronized sound in 1080p Full HD MP4. Fixes silent Reddit video issues cleanly.',
+    description: 'Reddit video downloader with sound: save public Reddit videos as one MP4 with the audio merged back in, instead of a silent file. Public posts only, free, no login.',
     url: '/reddit-video',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

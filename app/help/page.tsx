@@ -6,11 +6,11 @@ import { HelpCircle, MessageSquare, ArrowRight, ShieldCheck, Zap, AlertCircle } 
 
 export const metadata: Metadata = {
   title: 'Help Center & Support',
-  description: 'Troubleshoot common issues, find answers to frequently asked questions, or contact the SocialVideoDownloader team.',
+  description: 'Help centre: fix a failed download, understand quality and formats, save videos on iPhone or Android, and find answers to common SocialVideoDownloader questions.',
   alternates: { canonical: '/help' },
   openGraph: {
     title: 'Help Center & Support | SocialVideoDownloader',
-    description: 'Troubleshoot common issues, find answers to frequently asked questions, or contact the SocialVideoDownloader team.',
+    description: 'Help centre: fix a failed download, understand quality and formats, save videos on iPhone or Android, and find answers to common SocialVideoDownloader questions.',
     url: '/help',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

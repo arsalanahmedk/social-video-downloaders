@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'Pinterest Video Downloader | HD MP4',
-  description: 'Download public Pinterest videos, Idea Pins, and animated clips in 1080p Full HD MP4 directly to your device.',
+  description: 'Free Pinterest video downloader: save public video Pins and Idea Pins as HD MP4 with sound. Works with pin.it short links — no sign-up, no app, no login.',
   alternates: { canonical: '/pinterest-video' },
   openGraph: {
     title: 'Pinterest Video Downloader | HD MP4 | SocialVideoDownloader',
-    description: 'Download public Pinterest videos, Idea Pins, and animated clips in 1080p Full HD MP4 directly to your device.',
+    description: 'Free Pinterest video downloader: save public video Pins and Idea Pins as HD MP4 with sound. Works with pin.it short links — no sign-up, no app, no login.',
     url: '/pinterest-video',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

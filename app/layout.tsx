@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.socialvideodownloader.online'),
   title: {
     default: 'SocialVideoDownloader | Free Public Video Downloader',
-    template: '%s | SocialVideoDownloader'
+    template: '%s'
   },
   description: 'Download public videos, Reels, Shorts, photos, and audio from Instagram, TikTok, YouTube, Facebook, X, Reddit, and more. Fast, free, and permission-first.',
   keywords: [
@@ -131,7 +131,7 @@ gtag('config', 'G-5LVLDHHPKC');`
                   name: 'SocialVideoDownloader',
                   url: 'https://www.socialvideodownloader.online',
                   logo: 'https://www.socialvideodownloader.online/icon.svg',
-                  description: 'A permission-first tool for downloading publicly accessible social media media.',
+                  description: 'A permission-first tool for downloading publicly accessible social media videos, photos and audio.',
                   sameAs: [
                     'https://github.com/arsalanahmedk/social-video-downloaders',
                     'https://www.linkedin.com/in/arsalan-ahmed-khan-b4a9a2310'
@@ -141,7 +141,10 @@ gtag('config', 'G-5LVLDHHPKC');`
                   '@type': 'WebSite',
                   '@id': 'https://www.socialvideodownloader.online/#website',
                   name: 'SocialVideoDownloader',
+                  alternateName: 'Free Social Media Video Downloader',
                   url: 'https://www.socialvideodownloader.online',
+                  inLanguage: 'en',
+                  description: 'Free online downloader for publicly accessible Instagram, TikTok, YouTube, Facebook, Pinterest and X videos, photos and audio. No account, no app, public content only.',
                   publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }
                 },
                 {

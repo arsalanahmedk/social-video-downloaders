@@ -6,11 +6,11 @@ import { ShieldCheck, Heart, Users, Target, ArrowRight, Sparkles } from 'lucide-
 
 export const metadata: Metadata = {
   title: 'About Us',
-  description: 'Learn about the mission, values, and permission-first philosophy behind SocialVideoDownloader.',
+  description: 'About SocialVideoDownloader: a free, permission-first tool for saving publicly accessible social media videos, photos and audio — and what it refuses to do.',
   alternates: { canonical: '/about' },
   openGraph: {
     title: 'About Us | SocialVideoDownloader',
-    description: 'Learn about the mission, values, and permission-first philosophy behind SocialVideoDownloader.',
+    description: 'About SocialVideoDownloader: a free, permission-first tool for saving publicly accessible social media videos, photos and audio — and what it refuses to do.',
     url: '/about',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

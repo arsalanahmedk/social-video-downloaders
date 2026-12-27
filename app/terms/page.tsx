@@ -5,11 +5,11 @@ import { ShieldCheck, Scale, FileText } from 'lucide-react'
 
 export const metadata: Metadata = {
   title: 'Terms of Service & Fair Use',
-  description: 'Understand the terms of service, public access policy, and copyright guidelines for SocialVideoDownloader.',
+  description: 'Terms of service for SocialVideoDownloader: public content only, download only what you own or have permission to save, and respect each platform’s rules.',
   alternates: { canonical: '/terms' },
   openGraph: {
     title: 'Terms of Service & Fair Use | SocialVideoDownloader',
-    description: 'Understand the terms of service, public access policy, and copyright guidelines for SocialVideoDownloader.',
+    description: 'Terms of service for SocialVideoDownloader: public content only, download only what you own or have permission to save, and respect each platform’s rules.',
     url: '/terms',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

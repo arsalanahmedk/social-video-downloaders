@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'Facebook Video Downloader | Watch Videos & Clips HD',
-  description: 'Download public Facebook Watch videos, live replays, and video posts in crisp HD 1080p MP4.',
+  description: 'Free Facebook video downloader: save public Facebook Watch videos, live replays and video posts as HD MP4 to your phone gallery. No login, no app.',
   alternates: { canonical: '/facebook-video' },
   openGraph: {
     title: 'Facebook Video Downloader | Watch Videos & Clips HD | SocialVideoDownloader',
-    description: 'Download public Facebook Watch videos, live replays, and video posts in crisp HD 1080p MP4.',
+    description: 'Free Facebook video downloader: save public Facebook Watch videos, live replays and video posts as HD MP4 to your phone gallery. No login, no app.',
     url: '/facebook-video',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
@@ -54,6 +54,7 @@ const config: ToolPageConfig = {
   ],
   relatedTools: [
     { title: 'Facebook Reels Downloader', href: '/facebook-reels', badge: 'Reels MP4' },
+    { title: 'Facebook Photo Downloader', href: '/facebook-photo', badge: 'FB Photos' },
     { title: 'YouTube Video Downloader', href: '/youtube-shorts', badge: 'YouTube HD' },
     { title: 'Twitter Video Downloader', href: '/twitter-video', badge: 'X Videos' }
   ]

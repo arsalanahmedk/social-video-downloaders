@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'LinkedIn Video Downloader | Professional HD Videos',
-  description: 'Download public LinkedIn videos, keynote presentations, and business media in 1080p Full HD MP4.',
+  description: 'Save public LinkedIn videos as HD MP4 where LinkedIn serves the file publicly. Most LinkedIn video is login-walled and cannot be downloaded — this page explains why.',
   alternates: { canonical: '/linkedin-video' },
   openGraph: {
     title: 'LinkedIn Video Downloader | Professional HD Videos | SocialVideoDownloader',
-    description: 'Download public LinkedIn videos, keynote presentations, and business media in 1080p Full HD MP4.',
+    description: 'Save public LinkedIn videos as HD MP4 where LinkedIn serves the file publicly. Most LinkedIn video is login-walled and cannot be downloaded — this page explains why.',
     url: '/linkedin-video',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

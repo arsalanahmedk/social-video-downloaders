@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'Pinterest Photo Downloader | Full-Res JPG',
-  description: 'Download original full-resolution Pinterest image pins, wallpapers, and aesthetic photos in maximum quality.',
+  description: 'Free Pinterest image downloader: save public Pins at the original full resolution the creator uploaded, not the compressed preview. pin.it links work, no sign-up.',
   alternates: { canonical: '/pinterest-photo' },
   openGraph: {
     title: 'Pinterest Photo Downloader | Full-Res JPG | SocialVideoDownloader',
-    description: 'Download original full-resolution Pinterest image pins, wallpapers, and aesthetic photos in maximum quality.',
+    description: 'Free Pinterest image downloader: save public Pins at the original full resolution the creator uploaded, not the compressed preview. pin.it links work, no sign-up.',
     url: '/pinterest-photo',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

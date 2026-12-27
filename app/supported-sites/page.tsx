@@ -6,20 +6,66 @@ import { Globe, ArrowUpRight, CheckCircle2, ShieldCheck, Download, AlertTriangle
 import { platforms } from '@/lib/platforms/registry'
 
 export const metadata: Metadata = {
-  title: 'Supported Sites & Platforms Directory',
+  title: 'Supported Sites & Platforms',
   description: 'Complete directory of supported social media platforms, supported URL formats, and available media types on SocialVideoDownloader.',
   alternates: { canonical: '/supported-sites' },
   openGraph: {
-    title: 'Supported Sites & Platforms Directory | SocialVideoDownloader',
+    title: 'Supported Sites & Platforms | SocialVideoDownloader',
     description: 'Complete directory of supported social media platforms, supported URL formats, and available media types on SocialVideoDownloader.',
     url: '/supported-sites',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },
 }
 
+const ALL_TOOLS = [
+  { href: '/media-downloader', label: 'Media Downloader' },
+  { href: '/photo-downloader', label: 'Photo Downloader' },
+  { href: '/audio-extractor', label: 'Audio Extractor' },
+  { href: '/thumbnail-grabber', label: 'Thumbnail Grabber' },
+  { href: '/instagram-reels', label: 'Instagram Reels' },
+  { href: '/instagram-video', label: 'Instagram Video' },
+  { href: '/instagram-photo', label: 'Instagram Photo' },
+  { href: '/instagram-stories', label: 'Instagram Stories' },
+  { href: '/tiktok-no-watermark', label: 'TikTok Without Watermark' },
+  { href: '/tiktok-photo', label: 'TikTok Photo' },
+  { href: '/tiktok-audio', label: 'TikTok Audio' },
+  { href: '/youtube-shorts', label: 'YouTube Shorts' },
+  { href: '/youtube-to-mp3', label: 'YouTube to MP3' },
+  { href: '/youtube-thumbnail', label: 'YouTube Thumbnail' },
+  { href: '/facebook-video', label: 'Facebook Video' },
+  { href: '/facebook-reels', label: 'Facebook Reels' },
+  { href: '/facebook-photo', label: 'Facebook Photo' },
+  { href: '/pinterest-video', label: 'Pinterest Video' },
+  { href: '/pinterest-photo', label: 'Pinterest Photo' },
+  { href: '/twitter-video', label: 'X / Twitter Video' },
+  { href: '/twitter-photo', label: 'X / Twitter Photo' },
+  { href: '/twitter-gif', label: 'X / Twitter GIF' },
+  { href: '/reddit-video', label: 'Reddit Video' },
+  { href: '/linkedin-video', label: 'LinkedIn Video' },
+  { href: '/snapchat-spotlight', label: 'Snapchat Spotlight' },
+  { href: '/threads-video', label: 'Threads Video' },
+  { href: '/threads-photo', label: 'Threads Photo' },
+]
+
 export default function SupportedSitesPage() {
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Supported download tools',
+    itemListElement: ALL_TOOLS.map((t, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: t.label,
+      url: `https://www.socialvideodownloader.online${t.href}`,
+    })),
+  }
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
+      <script
+        id="supported-sites-itemlist-structured-data"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
+      />
       <NeurexNavbar />
 
       <main>
@@ -155,6 +201,26 @@ export default function SupportedSitesPage() {
                   </div>
                 </div>
               ))}
+            </div>
+
+            {/* Every dedicated tool page, linked from one directory page */}
+            <div className="mt-12">
+              <h2 className="text-2xl font-bold text-slate-900 text-center">All download tools</h2>
+              <p className="text-slate-600 text-sm text-center mt-2 max-w-2xl mx-auto">
+                Dedicated pages for each platform and media type. Every tool works the same way:
+                paste a public link, choose the format, save the file. No account, no app.
+              </p>
+              <div className="flex flex-wrap justify-center gap-2 mt-6">
+                {ALL_TOOLS.map((t) => (
+                  <Link
+                    key={t.href}
+                    href={t.href}
+                    className="px-4 py-2 rounded-full bg-[#f8fafc] border border-slate-200 text-sm font-semibold text-slate-700 hover:text-blue-600 hover:border-blue-300 transition-colors"
+                  >
+                    {t.label}
+                  </Link>
+                ))}
+              </div>
             </div>
 
             {/* Bottom Call to Action */}

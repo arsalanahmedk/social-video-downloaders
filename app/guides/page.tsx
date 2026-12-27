@@ -8,7 +8,7 @@ import { GUIDE_LINKS } from './guide-layout'
 export const metadata: Metadata = {
   title: 'Video Download Guides for Every Platform',
   description:
-    'Step-by-step guides to downloading public Instagram Reels, TikTok videos, YouTube Shorts and Facebook videos.',
+    'Step-by-step guides to downloading public Instagram Reels, TikTok videos, YouTube Shorts, Facebook and Pinterest videos — on iPhone, Android and desktop, legally.',
   alternates: { canonical: '/guides' },
   openGraph: {
     url: '/guides',
@@ -45,13 +45,52 @@ const GUIDE_DESCRIPTIONS: Record<string, string> = {
     'Every GIF on X is secretly a silent MP4. Save it from any public post, and convert it back into a real GIF file when you actually need one.',
   'how-to-download-facebook-reels':
     'Save a public Facebook Reel as an MP4, including fb.watch links and the private-group limits — plus music, reposting, and quality choices.',
+  'how-to-download-video-from-a-link':
+    'The universal method: copy any public video link, paste it into the downloader, and save the MP4 or MP3 — plus how to tell a real link from a tracking link.',
+  'how-to-download-videos-without-watermark':
+    'When a clean original file exists and when it does not: platform overlays versus watermarks creators burn in, explained honestly for every platform.',
+  'how-to-download-instagram-photos-on-iphone':
+    'Save a public Instagram photo or carousel on iPhone with Safari and no app: copy the post link, download the full-size JPG, and find it in Files or Photos.',
+  'how-to-save-facebook-videos-to-phone-gallery':
+    'Get a public Facebook video into your Android gallery or iPhone Photos app, step by step, including fb.watch links and where the file actually lands.',
+  'how-to-download-pinterest-videos-on-iphone':
+    'Download a public Pinterest video Pin on iPhone with Safari: copy the pin.it link, save the MP4, and move it from Files into your Photos library.',
+  'how-to-save-instagram-reels-to-camera-roll':
+    'Save a public Instagram Reel straight to your iPhone camera roll or Android gallery, without the watermark Instagram adds to its own downloads.',
   'video-quality-formats-explained':
     'What 1080p, 720p, MP4, MP3 and bitrate really mean, how big each download will be, and which quality to pick for watching, editing, or archiving.',
 }
 
+const POPULAR_TOOLS = [
+  { href: '/pinterest-video', label: 'Pinterest Video Downloader' },
+  { href: '/instagram-reels', label: 'Instagram Reels Downloader' },
+  { href: '/tiktok-no-watermark', label: 'TikTok Downloader Without Watermark' },
+  { href: '/facebook-video', label: 'Facebook Video Downloader' },
+  { href: '/youtube-shorts', label: 'YouTube Shorts Downloader' },
+  { href: '/photo-downloader', label: 'Photo Downloader' },
+  { href: '/media-downloader', label: 'Media Downloader (any link)' },
+  { href: '/audio-extractor', label: 'Audio Extractor (video to MP3)' },
+]
+
 export default function GuidesIndexPage() {
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Video Download Guides',
+    itemListElement: GUIDE_LINKS.map((g, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: g.title,
+      url: `https://www.socialvideodownloader.online/guides/${g.slug}`,
+    })),
+  }
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
+      <script
+        id="guides-itemlist-structured-data"
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
+      />
       <NeurexNavbar />
       <main>
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
@@ -97,6 +136,24 @@ export default function GuidesIndexPage() {
                 </span>
               </Link>
             ))}
+          </div>
+
+          <div className="max-w-4xl mx-auto mt-12">
+            <h2 className="text-xl font-bold text-slate-900 text-center">Popular download tools</h2>
+            <p className="text-slate-600 text-sm text-center mt-2">
+              Already know the platform? Go straight to the tool instead of reading a guide.
+            </p>
+            <div className="flex flex-wrap justify-center gap-2 mt-5">
+              {POPULAR_TOOLS.map((t) => (
+                <Link
+                  key={t.href}
+                  href={t.href}
+                  className="px-4 py-2 rounded-full bg-[#f8fafc] border border-slate-200 text-sm font-semibold text-slate-700 hover:text-blue-600 hover:border-blue-300 transition-colors"
+                >
+                  {t.label}
+                </Link>
+              ))}
+            </div>
           </div>
 
           <div className="max-w-4xl mx-auto mt-12 text-center">

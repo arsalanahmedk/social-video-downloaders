@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'YouTube Shorts Downloader | 1080p Vertical Video',
-  description: 'Download public YouTube Shorts in Full HD MP4 or extract audio track as MP3. Fast, free, and no software required.',
+  description: 'Free YouTube Shorts downloader: save public Shorts as Full HD MP4, or extract just the audio as MP3. Paste the Shorts link — no software, no sign-up.',
   alternates: { canonical: '/youtube-shorts' },
   openGraph: {
     title: 'YouTube Shorts Downloader | 1080p Vertical Video | SocialVideoDownloader',
-    description: 'Download public YouTube Shorts in Full HD MP4 or extract audio track as MP3. Fast, free, and no software required.',
+    description: 'Free YouTube Shorts downloader: save public Shorts as Full HD MP4, or extract just the audio as MP3. Paste the Shorts link — no software, no sign-up.',
     url: '/youtube-shorts',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

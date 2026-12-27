@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'Instagram Photo Downloader | High-Res JPG',
-  description: 'Download full-resolution public Instagram photos, multi-image carousel albums, and high-res cover pictures.',
+  description: 'Free Instagram photo downloader: save public photos and every image in a carousel at full resolution as JPG. Paste the post link — no login, no app.',
   alternates: { canonical: '/instagram-photo' },
   openGraph: {
     title: 'Instagram Photo Downloader | High-Res JPG | SocialVideoDownloader',
-    description: 'Download full-resolution public Instagram photos, multi-image carousel albums, and high-res cover pictures.',
+    description: 'Free Instagram photo downloader: save public photos and every image in a carousel at full resolution as JPG. Paste the post link — no login, no app.',
     url: '/instagram-photo',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

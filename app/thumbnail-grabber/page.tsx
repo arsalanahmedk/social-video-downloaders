@@ -3,11 +3,11 @@ import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/spe
 
 export const metadata: Metadata = {
   title: 'Universal Thumbnail Grabber | High-Res Video Covers',
-  description: 'Download full-resolution video cover posters and thumbnails from YouTube, TikTok, Facebook, and Instagram.',
+  description: 'Free thumbnail grabber: download full-resolution cover images and thumbnails from public YouTube, TikTok, Facebook and Instagram videos. Save the JPG.',
   alternates: { canonical: '/thumbnail-grabber' },
   openGraph: {
     title: 'Universal Thumbnail Grabber | High-Res Video Covers | SocialVideoDownloader',
-    description: 'Download full-resolution video cover posters and thumbnails from YouTube, TikTok, Facebook, and Instagram.',
+    description: 'Free thumbnail grabber: download full-resolution cover images and thumbnails from public YouTube, TikTok, Facebook and Instagram videos. Save the JPG.',
     url: '/thumbnail-grabber',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
   },

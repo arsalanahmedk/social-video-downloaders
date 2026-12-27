@@ -6,11 +6,11 @@ import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { UniversalDownloader } from '@/components/downloader/universal-downloader'
 
 export const metadata: Metadata = {
-  title: 'Media Downloader | Save Videos, Photos & Audio From Any Link',
+  title: 'Media Downloader | Videos, Photos & Audio From a Link',
   description: 'Free media downloader for public posts: paste one link, save the video, photo or audio from Instagram, TikTok, YouTube, Facebook, X and more.',
   alternates: { canonical: '/media-downloader' },
   openGraph: {
-    title: 'Media Downloader | Save Videos, Photos & Audio From Any Link | SocialVideoDownloader',
+    title: 'Media Downloader | Videos, Photos & Audio From a Link | SocialVideoDownloader',
     description: 'Free media downloader for public posts: paste one link, save the video, photo or audio from Instagram, TikTok, YouTube, Facebook, X and more.',
     url: '/media-downloader',
     images: [{ url: '/icon.svg', width: 512, height: 512, alt: 'SocialVideoDownloader' }],
