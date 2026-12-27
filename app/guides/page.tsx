@@ -8,7 +8,7 @@ import { GUIDE_LINKS } from './guide-layout'
 export const metadata: Metadata = {
   title: 'Video Download Guides for Every Platform',
   description:
-    'Step-by-step guides to downloading public Instagram Reels, TikTok videos, YouTube Shorts, Facebook and Pinterest videos — on iPhone, Android and desktop, legally.',
+    'Step-by-step guides to downloading public Instagram Reels, TikTok, YouTube Shorts, Facebook and Pinterest videos — on iPhone, Android and desktop, legally.',
   alternates: { canonical: '/guides' },
   openGraph: {
     url: '/guides',
