@@ -1,6 +1,17 @@
 import type { Metadata, Viewport } from 'next'
 import { GeistSans } from 'geist/font/sans'
 import { GeistMono } from 'geist/font/mono'
+import { Instrument_Serif } from 'next/font/google'
+
+// Self-hosted at build time (display: swap) instead of a render-blocking
+// Google Fonts stylesheet; same typeface, no external request.
+const instrumentSerif = Instrument_Serif({
+  weight: '400',
+  style: ['normal', 'italic'],
+  subsets: ['latin'],
+  display: 'swap',
+  variable: '--font-instrument-serif',
+})
 import { ThemeProvider } from '@/components/theme-provider'
 import { AppToaster, DynamicViewportScript } from '@/components/ui/toaster'
 import { AdsterraSocialBar } from '@/components/ads/adsterra-socialbar'
@@ -79,16 +90,11 @@ export default function RootLayout({
     <html
       lang="en"
       suppressHydrationWarning
-      className={`${GeistSans.variable} ${GeistMono.variable}`}
+      className={`${GeistSans.variable} ${GeistMono.variable} ${instrumentSerif.variable}`}
     >
       <head>
-        {/* Instrument Serif for hero italics */}
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap"
-          rel="stylesheet"
-        />
+        <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+        <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt — site summary for AI assistants" />
         {/* Google Analytics 4 (property "socialvideodownloader.online", stream
             ID 16388009984). Production only, so local dev never pollutes
             analytics. The measurement ID is public by design (page source). */}
@@ -130,7 +136,18 @@ gtag('config', 'G-5LVLDHHPKC');`
                   '@id': 'https://www.socialvideodownloader.online/#organization',
                   name: 'SocialVideoDownloader',
                   url: 'https://www.socialvideodownloader.online',
-                  logo: 'https://www.socialvideodownloader.online/icon.svg',
+                  logo: {
+                    '@type': 'ImageObject',
+                    url: 'https://www.socialvideodownloader.online/icon.svg',
+                  },
+                  email: 'support@socialvideodownloader.online',
+                  contactPoint: {
+                    '@type': 'ContactPoint',
+                    contactType: 'customer support',
+                    email: 'support@socialvideodownloader.online',
+                    url: 'https://www.socialvideodownloader.online/contact',
+                    availableLanguage: 'en',
+                  },
                   description: 'A permission-first tool for downloading publicly accessible social media videos, photos and audio.',
                   founder: { '@id': 'https://www.socialvideodownloader.online/#founder' },
                   sameAs: [
@@ -143,7 +160,9 @@ gtag('config', 'G-5LVLDHHPKC');`
                   '@type': 'Person',
                   '@id': 'https://www.socialvideodownloader.online/#founder',
                   name: 'Arsalan Ahmed Khan',
-                  url: 'https://portfolio-arsal-devs.vercel.app/',
+                  description: 'Founder and maintainer of SocialVideoDownloader.',
+                  url: 'https://www.socialvideodownloader.online/about',
+                  mainEntityOfPage: 'https://www.socialvideodownloader.online/about',
                   sameAs: [
                     'https://github.com/arsalanahmedk',
                     'https://www.linkedin.com/in/arsalan-ahmed-khan-b4a9a2310',
@@ -169,6 +188,14 @@ gtag('config', 'G-5LVLDHHPKC');`
                   url: 'https://www.socialvideodownloader.online',
                   applicationCategory: 'MultimediaApplication',
                   operatingSystem: 'Web browser',
+                  browserRequirements: 'Requires a modern web browser with JavaScript enabled.',
+                  description: 'Free online downloader for publicly accessible social media videos, photos and audio. No account, no app, public content only.',
+                  featureList: [
+                    'Download public videos as MP4',
+                    'Extract audio as MP3 where available',
+                    'Save public photos at source resolution',
+                    'No account or app install',
+                  ],
                   isAccessibleForFree: true,
                   offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
                   author: { '@id': 'https://www.socialvideodownloader.online/#founder' },
@@ -186,7 +213,7 @@ gtag('config', 'G-5LVLDHHPKC');`
           disableTransitionOnChange
         >
           <a className="skip-link" href="#main-content">Skip to main content</a>
-          <div id="main-content">{children}</div>
+          <div id="main-content" tabIndex={-1}>{children}</div>
           <DynamicViewportScript />
           <AppToaster />
           <AdsterraSocialBar />

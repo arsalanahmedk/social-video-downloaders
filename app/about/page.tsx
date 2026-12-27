@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { ShieldCheck, Heart, Users, Target, ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'About Us',
+  title: 'About SocialVideoDownloader | Founder, Mission & Limits',
   description: 'About SocialVideoDownloader: a free, permission-first tool for saving publicly accessible social media videos, photos and audio — and what it refuses to do.',
   alternates: { canonical: '/about' },
   openGraph: {
@@ -19,9 +21,16 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'about', name: 'About SocialVideoDownloader', description: 'About SocialVideoDownloader: a free, permission-first tool for saving publicly accessible social media videos, photos and audio, built and maintained by Arsalan Ahmed Khan.', type: 'AboutPage', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'About SocialVideoDownloader', path: '/about' }] })) }} />
       <NeurexNavbar />
 
       <main>
+        <div className="bg-[#030712] px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs dark items={[{ name: 'Home', path: '/' }, { name: 'About SocialVideoDownloader', path: '/about' }]} />
+            <Byline dark />
+          </div>
+        </div>
         {/* Dark Hero Section */}
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] pointer-events-none opacity-40">
@@ -38,7 +47,7 @@ export default function AboutPage() {
               About SocialVideoDownloader
             </h1>
 
-            <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="definition-lead text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
               Building a clean, ethical, and modern platform for archiving and saving public social content without dark patterns, intrusive ads, or permission violations.
             </p>
 

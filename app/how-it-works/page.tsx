@@ -1,11 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { answersFor } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { ShieldCheck, Download, Layers, CheckCircle2, ArrowRight } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'How It Works',
+  title: 'How It Works | Public Link to MP4, MP3 or Photo',
   description: 'Understand how SocialVideoDownloader resolves and extracts publicly accessible social media content with permission-first compliance.',
   alternates: { canonical: '/how-it-works' },
   openGraph: {
@@ -28,8 +30,22 @@ export default function HowItWorksPage() {
         url: 'https://www.socialvideodownloader.online/how-it-works',
         name: 'How SocialVideoDownloader Works',
         description: 'Copy a public link, paste it into the downloader, choose MP4, MP3 or a photo, and save the file — how the permission-first extractor works.',
+        inLanguage: 'en',
+        dateModified: '2026-12-27',
+        author: { '@id': 'https://www.socialvideodownloader.online/#founder' },
+        publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' },
         isPartOf: { '@id': 'https://www.socialvideodownloader.online/#website' },
-        about: { '@id': 'https://www.socialvideodownloader.online/#application' }
+        about: { '@id': 'https://www.socialvideodownloader.online/#application' },
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.definition-lead'] }
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': 'https://www.socialvideodownloader.online/how-it-works/#faq',
+        mainEntity: answersFor({ name: 'SocialVideoDownloader', platformName: 'social media' }).map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
       },
       {
         '@type': 'BreadcrumbList',
@@ -51,6 +67,12 @@ export default function HowItWorksPage() {
       <NeurexNavbar />
 
       <main>
+        <div className="bg-[#030712] px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs dark items={[{ name: 'Home', path: '/' }, { name: 'How It Works', path: '/how-it-works' }]} />
+            <Byline dark />
+          </div>
+        </div>
         {/* Hero Section */}
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] pointer-events-none opacity-40">
@@ -66,7 +88,7 @@ export default function HowItWorksPage() {
               How SocialVideoDownloader Works
             </h1>
 
-            <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="definition-lead text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
               Learn how our modular resolution pipeline parses, validates, and delivers media from publicly accessible posts across the web in original quality.
             </p>
 
@@ -183,6 +205,18 @@ export default function HowItWorksPage() {
                     <span>Native browser attachment handling</span>
                   </div>
                 </div>
+              </div>
+            </div>
+
+            <div id="quick-answers" className="mt-12 space-y-8">
+              <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">Common questions</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                {answersFor({ name: 'SocialVideoDownloader', platformName: 'social media' }).map((f) => (
+                  <div key={f.q} className="space-y-2">
+                    <h3 className="text-lg font-bold text-slate-900">{f.q}</h3>
+                    <p className="text-slate-600 leading-relaxed">{f.a}</p>
+                  </div>
+                ))}
               </div>
             </div>
 

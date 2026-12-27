@@ -27,6 +27,8 @@ import { useMediaDownload } from '@/hooks/use-media-download'
 import { apiUrl } from '@/lib/api-url'
 import { WorksWheel } from '@/components/ui/works-wheel'
 import { motion, AnimatePresence } from 'framer-motion'
+import { AnswerSection, Breadcrumbs } from '@/components/seo/answer-section'
+import { answersFor, definitionFor, toolJsonLd } from '@/lib/seo'
 
 const PLATFORM_WHEEL_ITEMS: Record<string, { title: string; image: string; href?: string }[]> = {
   instagram: [
@@ -213,10 +215,29 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
 
   const selectedFormat = media?.formats.find((f) => f.id === selectedFormatId) || media?.formats[0]
   const otherPlatforms = platforms.filter((p) => p.id !== platform.id)
+  const answerInput = {
+    name: `${platform.name} Downloader`,
+    platformName: platform.name,
+    platformId: platform.id,
+    primaryMediaType: 'video' as const,
+  }
+  const breadcrumb = [
+    { name: 'Home', path: '/' },
+    { name: `${platform.name} Downloader`, path: `/${platform.id}` },
+  ]
+  const pageJsonLd = toolJsonLd({
+    slug: platform.id,
+    name: `${platform.name} Downloader`,
+    description: definitionFor(answerInput),
+    faqs: [...answersFor(answerInput), ...platform.faq],
+    breadcrumb,
+    featureList: platform.features,
+  })
 
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
-      
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd) }} />
+
       {/* ── 1. Hero Header matching Homepage Style ── */}
       <section className="relative bg-[#030712] text-white pt-16 pb-24 overflow-hidden border-b border-white/5">
         <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[550px] pointer-events-none opacity-40">
@@ -228,6 +249,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
         </div>
 
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-6">
+          <div className="flex justify-center"><Breadcrumbs items={breadcrumb} dark /></div>
           {/* Badge Pill */}
           <div
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-400/25 animate-border-glow text-xs font-bold uppercase tracking-wider text-slate-200 shadow-lg shadow-blue-500/10"
@@ -236,7 +258,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full opacity-75" style={{ backgroundColor: '#1450C8' }} />
               <span className="relative inline-flex rounded-full h-2 w-2" style={{ backgroundColor: '#1450C8' }} />
             </span>
-            <span>Official {platform.name} Extractor</span>
+            <span>Public {platform.name} posts only</span>
           </div>
 
           {/* Bold Heading */}
@@ -258,17 +280,35 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
             className="bg-[#0b1329]/95 border border-blue-900/40 animate-border-glow rounded-3xl p-5 sm:p-8 shadow-2xl backdrop-blur-xl max-w-3xl mx-auto mt-10 text-left relative overflow-hidden"
           >
             <form
+              id={`${platform.id}-form`}
+              name={`${platform.id}-form`}
+              aria-label={`${platform.name} Downloader`}
+              {...{
+                toolname: `download_${platform.id.replace(/-/g, '_')}`,
+                tooldescription: `Resolve a public ${platform.name} post link and list the downloadable formats. Public posts only; the user reviews and confirms before downloading.`,
+              }}
               onSubmit={(e) => {
                 e.preventDefault()
                 triggerResolve(url)
               }}
               className="space-y-4"
             >
+              <label htmlFor={`${platform.id}-url`} className="sr-only">
+                Public {platform.name} post URL
+              </label>
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 bg-[#040817] border border-blue-900/50 animate-border-glow rounded-2xl p-2 focus-within:border-yellow-400 focus-within:ring-2 focus-within:ring-yellow-400/20 transition-all">
                 <div className="flex items-center gap-2.5 px-3 flex-1 min-w-0">
                   <Link2 className="text-slate-400 flex-shrink-0" size={18} />
                   <input
+                    id={`${platform.id}-url`}
+                    name="media-url"
                     type="text"
+                    inputMode="url"
+                    autoComplete="off"
+                    autoCapitalize="off"
+                    spellCheck={false}
+                    required
+                    {...{ toolparamdescription: `Full URL of a public ${platform.name} post copied from its share menu` }}
                     className="w-full bg-transparent text-white placeholder-slate-500 text-sm sm:text-base focus:outline-none"
                     placeholder={`Paste public ${platform.name} post, video, or reel link...`}
                     value={url}
@@ -280,6 +320,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
                       type="button"
                       onClick={handleClear}
                       className="p-1 text-slate-400 hover:text-white"
+                      aria-label="Clear input"
                       title="Clear"
                     >
                       <X size={16} />
@@ -311,7 +352,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
             {/* Permission notice */}
             <div className="mt-4 pt-3.5 border-t border-white/5 flex items-center gap-2 text-xs text-slate-400">
               <ShieldCheck size={15} className="text-emerald-400 flex-shrink-0" />
-              <span>Public {platform.name} media only. 100% free, client-side safety with zero server storage.</span>
+              <span>Public {platform.name} media only. Free, no login, and downloads are not stored on our servers.</span>
             </div>
           </div>
 
@@ -528,6 +569,8 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
         </section>
       )}
 
+      <AnswerSection {...answerInput} />
+
       {/* ── 2. Supported Formats Pills ── */}
       <section className="bg-white py-14 px-4 sm:px-6 lg:px-8 border-b border-slate-100">
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
@@ -668,6 +711,9 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
                   >
                     <button
                       type="button"
+                      id={`${platform.id}-faq-${idx}-button`}
+                      aria-expanded={isOpen}
+                      aria-controls={`${platform.id}-faq-${idx}-panel`}
                       onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
                       className="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-slate-900 text-base sm:text-lg hover:text-blue-600 transition-colors"
                     >
@@ -679,20 +725,15 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
                         }`}
                       />
                     </button>
-                    <AnimatePresence>
-                      {isOpen && (
-                        <motion.div
-                          initial={{ opacity: 0, height: 0 }}
-                          animate={{ opacity: 1, height: 'auto' }}
-                          exit={{ opacity: 0, height: 0 }}
-                          transition={{ duration: 0.2 }}
-                        >
-                          <div className="px-6 pb-5 pt-1 text-slate-600 text-sm leading-relaxed border-t border-slate-200/60">
-                            {faqItem.a}
-                          </div>
-                        </motion.div>
-                      )}
-                    </AnimatePresence>
+                    <div
+                      id={`${platform.id}-faq-${idx}-panel`}
+                      role="region"
+                      aria-labelledby={`${platform.id}-faq-${idx}-button`}
+                      hidden={!isOpen}
+                      className="px-6 pb-5 pt-1 text-slate-600 text-sm leading-relaxed border-t border-slate-200/60"
+                    >
+                      {faqItem.a}
+                    </div>
                   </div>
                 )
               })}
@@ -702,7 +743,7 @@ export function PlatformDownloader({ platform }: { platform: PlatformConfig }) {
       )}
 
       {/* ── 7. Explore Other Platform Downloaders ── */}
-      <section className="bg-[#f8fafc] py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-200/60">
+      <section id="related-tools" className="bg-[#f8fafc] py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-200/60">
         <div className="max-w-6xl mx-auto space-y-12">
           <div className="text-center space-y-3">
             <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">

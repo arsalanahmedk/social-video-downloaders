@@ -38,7 +38,7 @@ export default function GuidePage() {
         right side of both the platform&apos;s rules and basic fairness.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the TikTok link</h2>
+      <h2 id="step-1-copy-the-tiktok-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the TikTok link</h2>
       <p>
         Open TikTok and find the video. Tap the share arrow on the right-hand side, then tap
         &ldquo;Copy link&rdquo;. The link looks like tiktok.com/@username/video/ followed by a long
@@ -55,7 +55,7 @@ export default function GuidePage() {
         direct message, it is not public and no legitimate downloader will be able to fetch it.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose the clean video</h2>
+      <h2 id="step-2-paste-the-link-and-choose-the-clean-video" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose the clean video</h2>
       <p>
         Paste the link into the downloader on SocialVideoDownloader, or use the dedicated TikTok
         no-watermark page. After a few seconds the tool lists the formats TikTok makes available for
@@ -73,7 +73,7 @@ export default function GuidePage() {
         anything that demands more than that is usually making money from you in another way.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file on your phone or computer</h2>
+      <h2 id="step-3-save-the-file-on-your-phone-or-computer" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file on your phone or computer</h2>
       <p>
         On iPhone, Safari saves the MP4 to the Downloads folder in the Files app. Open Files, find the
         video, and use the share button to save it to Photos so it appears in your camera roll. On
@@ -92,7 +92,7 @@ export default function GuidePage() {
         on Wi-Fi and pick the HD option.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What to do when a TikTok will not download</h2>
+      <h2 id="what-to-do-when-a-tiktok-will-not-download" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What to do when a TikTok will not download</h2>
       <p>
         First, check whether the video is still there. TikTok creators delete videos often, and a
         deleted video cannot be downloaded by anyone. Open the link in a private browser window: if
@@ -111,7 +111,7 @@ export default function GuidePage() {
         site that promises to work when nothing else does.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Reposting a TikTok without the watermark</h2>
+      <h2 id="reposting-a-tiktok-without-the-watermark" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Reposting a TikTok without the watermark</h2>
       <p>
         A clean download makes reposting tempting, and that is exactly where people get into trouble.
         The watermark was TikTok&apos;s way of crediting the creator; without it, the credit has to
@@ -123,7 +123,7 @@ export default function GuidePage() {
         Those are the behaviours that get accounts banned and, in serious cases, lead to copyright
         complaints.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Why TikTok video downloads often fail right now</h2>
+      <h2 id="why-tiktok-video-downloads-often-fail-right-now" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Why TikTok video downloads often fail right now</h2>
       <p>
         Honesty first: TikTok video downloads are the least reliable downloads on this site at the
         moment, and you should know why before you rely on them. TikTok aggressively blocks
@@ -146,7 +146,7 @@ export default function GuidePage() {
         directly.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">TikTok photo posts: the reliable alternative</h2>
+      <h2 id="tiktok-photo-posts-the-reliable-alternative" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">TikTok photo posts: the reliable alternative</h2>
       <p>
         Not everything on TikTok is a video. Photo posts — carousels of still images, often with
         music — are a large and growing share of what people publish, and they download far more
@@ -166,7 +166,7 @@ export default function GuidePage() {
         do when a carousel only partly loads.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Using a clean download in an edit</h2>
+      <h2 id="using-a-clean-download-in-an-edit" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Using a clean download in an edit</h2>
       <p>
         A clean TikTok file is a vertical video, usually 1080 pixels wide and 1920 tall, at 30
         frames per second. Most phone editors — CapCut, InShot, VN, and the built-in editors on
@@ -187,7 +187,7 @@ export default function GuidePage() {
         keep public reposts to content you made or have permission to share.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Is downloading the clean file the same as removing a watermark?</strong> No. Removing
         a watermark means editing a stamped video to hide its origin. Downloading the clean source

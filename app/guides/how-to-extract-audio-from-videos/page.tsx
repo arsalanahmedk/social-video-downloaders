@@ -37,7 +37,7 @@ export default function GuidePage() {
         you plan to reuse the audio anywhere, ask the creator first.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Extract Audio from Facebook Video</h2>
+      <h2 id="extract-audio-from-facebook-video" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Extract Audio from Facebook Video</h2>
       <p>
         To extract audio from a Facebook video, copy the link of the public Facebook video and
         paste it into the audio extractor, then choose the MP3 option. The tool returns the
@@ -52,7 +52,7 @@ export default function GuidePage() {
         is the link the extractor needs.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the video link</h2>
+      <h2 id="step-1-copy-the-video-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the video link</h2>
       <p>
         Copy the link exactly as you would for a video download. Open the video, tap the share
         button and choose &ldquo;Copy link&rdquo;, or copy the address from the browser bar on
@@ -70,7 +70,7 @@ export default function GuidePage() {
         where to start, but the extracted file is the full audio from the beginning.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose MP3</h2>
+      <h2 id="step-2-paste-the-link-and-choose-mp3" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose MP3</h2>
       <p>
         Paste the link into the audio extractor at /audio-extractor. After a few seconds you will
         see the audio options, usually an MP3 at one or two bitrates. Pick MP3: it plays on
@@ -88,7 +88,7 @@ export default function GuidePage() {
         app or a podcast player.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Why audio-only is smaller, and when it matters</h2>
+      <h2 id="why-audio-only-is-smaller-and-when-it-matters" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Why audio-only is smaller, and when it matters</h2>
       <p>
         Video is most of the file size. A ten-minute video at 1080p can be several hundred
         megabytes, while the same ten minutes as an MP3 is roughly ten to fifteen megabytes at 128
@@ -107,7 +107,7 @@ export default function GuidePage() {
         whether the audio is speech or music.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What people use extracted audio for</h2>
+      <h2 id="what-people-use-extracted-audio-for" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What people use extracted audio for</h2>
       <p>
         Music is the most common use: a song from a video you like, kept for personal listening on
         a device without the video app. Podcasts and talks are next — episodes posted as video, but
@@ -125,7 +125,7 @@ export default function GuidePage() {
         freely, and ask before you reuse someone else&apos;s.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When audio cannot be extracted</h2>
+      <h2 id="when-audio-cannot-be-extracted" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When audio cannot be extracted</h2>
       <p>
         Videos with certain licensed music or DRM protection may block extraction: the platform
         restricts those at the source, and no extractor can fetch what the platform does not serve
@@ -144,7 +144,7 @@ export default function GuidePage() {
         their systems regularly, and an extractor that worked yesterday can need a short while to
         adapt.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Bitrate and quality: what to expect</h2>
+      <h2 id="bitrate-and-quality-what-to-expect" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Bitrate and quality: what to expect</h2>
       <p>
         Audio quality is measured in bitrate — kilobits per second — and the number tells you how
         much detail the file keeps. A 320 kbps MP3 is close to CD quality for most ears, 192 kbps
@@ -165,7 +165,7 @@ export default function GuidePage() {
         accepts, and export to MP3 only at the end, because every re-encode loses a little detail.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Editing and using extracted audio</h2>
+      <h2 id="editing-and-using-extracted-audio" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Editing and using extracted audio</h2>
       <p>
         An extracted MP3 is an ordinary audio file, and everything that works on a song works on
         it. Trim it in any audio editor — Audacity is free and does the job on desktop, while
@@ -186,7 +186,7 @@ export default function GuidePage() {
         defensible.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Podcasts, lectures, and long videos</h2>
+      <h2 id="podcasts-lectures-and-long-videos" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Podcasts, lectures, and long videos</h2>
       <p>
         Long videos are where audio extraction shines. A two-hour lecture as video can be over a
         gigabyte; as audio it is roughly 100 megabytes at 128 kbps, small enough to keep on a phone
@@ -205,7 +205,7 @@ export default function GuidePage() {
         download again on a stable connection rather than assuming the original video is broken.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Can I extract audio from a video with copyrighted music?</strong> You can extract
         it for private listening, but you may not reuse the music in your own public content. The

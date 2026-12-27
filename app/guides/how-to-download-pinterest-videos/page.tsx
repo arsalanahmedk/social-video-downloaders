@@ -36,7 +36,7 @@ export default function GuidePage() {
         yourself, and ask before you reuse.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the Pin link</h2>
+      <h2 id="step-1-copy-the-pin-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the Pin link</h2>
       <p>
         Open the video Pin — tap it so it opens full screen, not just the preview in the feed. Tap
         the share icon (the three dots on mobile, or the share arrow on desktop) and choose
@@ -53,7 +53,7 @@ export default function GuidePage() {
         downloading your own Pin is the simplest way to get the original file back.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and pick a format</h2>
+      <h2 id="step-2-paste-the-link-and-pick-a-format" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and pick a format</h2>
       <p>
         Paste the link into the downloader on SocialVideoDownloader, or use the dedicated Pinterest
         video page at /pinterest-video. After a few seconds you will see the MP4 options Pinterest
@@ -70,7 +70,7 @@ export default function GuidePage() {
         offers one quality is normal on Pinterest; not every Pin has several versions.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file on phone or desktop</h2>
+      <h2 id="step-3-save-the-file-on-phone-or-desktop" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file on phone or desktop</h2>
       <p>
         Download the file and rename it straight away. A useful name includes the creator&apos;s
         name and a few words about the content — for example,
@@ -90,7 +90,7 @@ export default function GuidePage() {
         file with the link is enough.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Video Pins vs idea Pins</h2>
+      <h2 id="video-pins-vs-idea-pins" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Video Pins vs idea Pins</h2>
       <p>
         A standard video Pin is a single video file, and it downloads in one step. An idea Pin —
         Pinterest&apos;s multi-page format — is different: it can hold several pages of images and
@@ -107,7 +107,7 @@ export default function GuidePage() {
         keep. If the source is a shop or a paywalled site, the video is out of scope.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a Pin will not download</h2>
+      <h2 id="when-a-pin-will-not-download" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a Pin will not download</h2>
       <p>
         Private boards and secret boards are the most common reason. If a Pin sits on a board only
         its owner can see, there is no public page to fetch, and no downloader can reach it — that is
@@ -124,7 +124,7 @@ export default function GuidePage() {
         domains, and wait an hour before retrying — Pinterest changes its systems regularly, and a
         downloader that worked yesterday can need a short while to adapt.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Video Pins, idea Pins, and story Pins</h2>
+      <h2 id="video-pins-idea-pins-and-story-pins" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Video Pins, idea Pins, and story Pins</h2>
       <p>
         Pinterest has three video-like formats, and they behave differently. Ordinary video Pins
         are single videos attached to a Pin, usually short, and they download as MP4 files like
@@ -147,7 +147,7 @@ export default function GuidePage() {
         seller intact.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Image Pins: getting the full-resolution original</h2>
+      <h2 id="image-pins-getting-the-full-resolution-original" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Image Pins: getting the full-resolution original</h2>
       <p>
         Pinterest shows you compressed previews as you browse: small 236-pixel-wide thumbnails in
         the feed, 564-pixel versions when you open a Pin. The original upload is usually much
@@ -167,7 +167,7 @@ export default function GuidePage() {
         the Pin usually links to, and download or license the original there.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Organising downloads: boards, folders, and credits</h2>
+      <h2 id="organising-downloads-boards-folders-and-credits" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Organising downloads: boards, folders, and credits</h2>
       <p>
         Pinterest users are collectors by nature, and downloads pile up fast. A folder per project
         — &ldquo;kitchen-renovation&rdquo;, &ldquo;wedding-moodboard&rdquo;, &ldquo;poster-ideas&rdquo;
@@ -187,7 +187,7 @@ export default function GuidePage() {
         your downloads folder from becoming a second, worse copy of Pinterest.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Can I download Pins from a secret board?</strong> No. Secret boards are private, and
         their Pins are not publicly accessible. If it is your own board, use Pinterest&apos;s own

@@ -39,7 +39,7 @@ export default function GuidePage() {
         posted it still owns it, so keep it for personal use unless they have said otherwise.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the story link before it expires</h2>
+      <h2 id="step-1-copy-the-story-link-before-it-expires" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the story link before it expires</h2>
       <p>
         Time is the whole challenge with stories. Open Instagram, tap the profile picture of the
         account whose story you want, and watch the story until you reach the frame you want to
@@ -59,7 +59,7 @@ export default function GuidePage() {
         the contents, which helps you name the downloaded files later.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose the frames</h2>
+      <h2 id="step-2-paste-the-link-and-choose-the-frames" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose the frames</h2>
       <p>
         Paste the copied link into the downloader on SocialVideoDownloader, or use the dedicated
         Instagram stories page, and press the download or extract button. After a few seconds the
@@ -78,7 +78,7 @@ export default function GuidePage() {
         that is definitely live and public still fails, waiting an hour and retrying is worth it.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the files on your phone or computer</h2>
+      <h2 id="step-3-save-the-files-on-your-phone-or-computer" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the files on your phone or computer</h2>
       <p>
         The saving step is the same as for Reels. On iPhone, Safari puts the file in the Downloads
         folder in the Files app; open it there, tap share, and save it to Photos if you want it in
@@ -97,7 +97,7 @@ export default function GuidePage() {
         played, and the fix is simply to download it again while the story is still live.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Stories vs highlights: what to know</h2>
+      <h2 id="stories-vs-highlights-what-to-know" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Stories vs highlights: what to know</h2>
       <p>
         Highlights are stories an account owner chose to keep, grouped under a named circle on
         their profile — &ldquo;Travel&rdquo;, &ldquo;Reviews&rdquo;, &ldquo;FAQ&rdquo;, and so on.
@@ -118,7 +118,7 @@ export default function GuidePage() {
         and if the music was removed for licensing reasons, the file will be silent.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Privacy, screenshots, and the view notification question</h2>
+      <h2 id="privacy-screenshots-and-the-view-notification-question" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Privacy, screenshots, and the view notification question</h2>
       <p>
         The question everyone asks is whether the account owner knows. Instagram does not notify
         account owners when someone downloads a public story through a web tool, and it does not
@@ -140,7 +140,7 @@ export default function GuidePage() {
         still wrong. The tool you use does not change the rules; it only changes the file quality.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Can I download a story after it expires?</strong> No. Once the 24 hours pass and
         the story is not saved as a highlight, it is removed from Instagram&apos;s public pages

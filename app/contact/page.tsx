@@ -2,6 +2,8 @@
 
 import * as React from 'react'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { Mail, MessageSquare, Send, CheckCircle2, ShieldCheck } from 'lucide-react'
 
@@ -32,9 +34,16 @@ export default function ContactPage() {
 
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'contact', name: 'Contact', description: 'Contact SocialVideoDownloader support about a failed download, a platform limit, privacy, or a copyright concern.', type: 'ContactPage', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact' }] })) }} />
       <NeurexNavbar />
 
       <main>
+        <div className="bg-[#030712] px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs dark items={[{ name: 'Home', path: '/' }, { name: 'Contact', path: '/contact' }]} />
+            <Byline dark />
+          </div>
+        </div>
         {/* Dark Hero Section */}
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] pointer-events-none opacity-40">
@@ -51,7 +60,7 @@ export default function ContactPage() {
               Contact Support &amp; Feedback
             </h1>
 
-            <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="definition-lead text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
               Have questions, feedback, partnership inquiries, or need assistance? Send us a message using the form below — it opens your own mail app with the message addressed to us.
             </p>
           </div>
@@ -115,14 +124,29 @@ export default function ContactPage() {
                     </button>
                   </div>
                 ) : (
-                  <form onSubmit={handleSubmit} className="space-y-5">
+                  <form
+                    id="contact-form"
+                    name="contact-form"
+                    aria-label="Contact SocialVideoDownloader"
+                    {...{
+                      toolname: 'contact_support',
+                      tooldescription:
+                        'Prepare a support message to SocialVideoDownloader. Opens the user mail client with the message pre-filled; the user reviews and sends it.',
+                    }}
+                    onSubmit={handleSubmit}
+                    className="space-y-5"
+                  >
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      <label htmlFor="contact-name" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
                         Your Name
                       </label>
                       <input
+                        id="contact-name"
+                        name="name"
                         type="text"
+                        autoComplete="name"
                         required
+                        {...{ toolparamdescription: 'Your Name of the person sending the message' }}
                         value={name}
                         onChange={(e) => setName(e.target.value)}
                         placeholder="Alex Morgan"
@@ -131,12 +155,16 @@ export default function ContactPage() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      <label htmlFor="contact-email" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
                         Your Email Address
                       </label>
                       <input
+                        id="contact-email"
+                        name="email"
                         type="email"
+                        autoComplete="email"
                         required
+                        {...{ toolparamdescription: 'Your Email Address of the person sending the message' }}
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="alex@example.com"
@@ -145,11 +173,14 @@ export default function ContactPage() {
                     </div>
 
                     <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
+                      <label htmlFor="contact-message" className="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-2">
                         Message or Inquiry
                       </label>
                       <textarea
+                        id="contact-message"
+                        name="message"
                         required
+                        {...{ toolparamdescription: 'The support question or feedback message, including the platform and link type if a download failed' }}
                         rows={4}
                         value={message}
                         onChange={(e) => setMessage(e.target.value)}

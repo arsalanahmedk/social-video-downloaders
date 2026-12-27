@@ -32,7 +32,7 @@ export default function GuidePage() {
         here; private Reels cannot, and no step below changes that.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The built-in Download option — and what it costs</h2>
+      <h2 id="the-built-in-download-option-and-what-it-costs" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The built-in Download option — and what it costs</h2>
       <p>
         Open the Reel, tap the share icon (the paper plane), and look for
         Download in the share sheet. For your own Reels it is always there.
@@ -60,7 +60,7 @@ export default function GuidePage() {
         music limits apply to the saved copies.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The downloader method: clean file, soundtrack included</h2>
+      <h2 id="the-downloader-method-clean-file-soundtrack-included" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The downloader method: clean file, soundtrack included</h2>
       <p>
         For a public Reel whose Download option is missing, switched off, or
         watermarked, the downloader route gives you the file Instagram
@@ -87,7 +87,7 @@ export default function GuidePage() {
         and no retry will help.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Screen recording: the fallback</h2>
+      <h2 id="screen-recording-the-fallback" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Screen recording: the fallback</h2>
       <p>
         When every download route is closed — downloads switched off, private
         account, a Reel you can watch but not fetch — screen recording still

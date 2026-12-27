@@ -37,7 +37,7 @@ export default function GuidePage() {
         the three kinds come in.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The three kinds of watermark</h2>
+      <h2 id="the-three-kinds-of-watermark" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The three kinds of watermark</h2>
       <p>
         The first kind is the platform&apos;s own stamp: the bouncing username and
         logo TikTok&apos;s app applies when you save through the app, or the watermark
@@ -55,7 +55,7 @@ export default function GuidePage() {
         burned-in mark is promising to repaint the video, and the result always shows.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What each platform actually serves</h2>
+      <h2 id="what-each-platform-actually-serves" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What each platform actually serves</h2>
       <p>
         Instagram serves its video files clean. Feed videos, Reels, and Stories arrive
         without any platform stamp; the watermark people associate with Instagram
@@ -80,7 +80,7 @@ export default function GuidePage() {
         place, and they download reliably through a separate route.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">How to download without a watermark, step by step</h2>
+      <h2 id="how-to-download-without-a-watermark-step-by-step" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">How to download without a watermark, step by step</h2>
       <p>
         Copy the link to the public post — not a screenshot, not a screen recording,
         which re-encodes the video and bakes in whatever the screen showed, including
@@ -105,7 +105,7 @@ export default function GuidePage() {
         mark replaced those pixels when the video was made.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Your own videos come first</h2>
+      <h2 id="your-own-videos-come-first" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Your own videos come first</h2>
       <p>
         If the video is yours, you never need a downloader or a watermark discussion
         at all. The original file on your phone or computer is the cleanest copy that

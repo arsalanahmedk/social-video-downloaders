@@ -39,7 +39,7 @@ export default function GuidePage() {
         platform say so.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">First, check the built-in Download option</h2>
+      <h2 id="first-check-the-built-in-download-option" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">First, check the built-in Download option</h2>
       <p>
         Open the video Pin in the Pinterest app, tap the share icon, and look
         for Download in the share menu. For full-screen 9:16 video Pins where
@@ -62,7 +62,7 @@ export default function GuidePage() {
         parameters, and the downloader follows it to the Pin.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The Safari downloader flow</h2>
+      <h2 id="the-safari-downloader-flow" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The Safari downloader flow</h2>
       <p>
         Open Safari — the real Safari app, not the in-app browser Pinterest
         opens from messages — go to the Pinterest video downloader, paste the
@@ -89,7 +89,7 @@ export default function GuidePage() {
         Pin&apos;s subject before you forget what it was.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Screen recording: the fallback that always works</h2>
+      <h2 id="screen-recording-the-fallback-that-always-works" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Screen recording: the fallback that always works</h2>
       <p>
         When no download route produces a file — adaptive-stream Pins,
         externally embedded videos, disabled downloads — screen recording
@@ -104,7 +104,7 @@ export default function GuidePage() {
         with the same permission rule as every other method in this guide.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When the Pin will not download</h2>
+      <h2 id="when-the-pin-will-not-download" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When the Pin will not download</h2>
       <p>
         Four causes cover nearly every failure. First, the video is embedded
         from another platform — YouTube, Vimeo, or a shop site — so Pinterest

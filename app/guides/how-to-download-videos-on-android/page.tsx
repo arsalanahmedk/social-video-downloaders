@@ -36,7 +36,7 @@ export default function GuidePage() {
         account restricted. Download for yourself, and ask before you reuse.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the video link</h2>
+      <h2 id="step-1-copy-the-video-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the video link</h2>
       <p>
         Open the video in its app — Instagram, TikTok, YouTube, Facebook, X or Pinterest — tap the
         share button and choose &ldquo;Copy link&rdquo;. If you are already in Chrome, you can copy
@@ -52,7 +52,7 @@ export default function GuidePage() {
         the one you get from the share button while the video is playing.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link in Chrome</h2>
+      <h2 id="step-2-paste-the-link-in-chrome" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link in Chrome</h2>
       <p>
         Open Chrome, go to SocialVideoDownloader, paste the link into the downloader box and tap
         download. After a few seconds you will see the formats the platform makes available for
@@ -69,7 +69,7 @@ export default function GuidePage() {
         have, and it handles downloads without extra setup.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Find the file and move it to your gallery</h2>
+      <h2 id="step-3-find-the-file-and-move-it-to-your-gallery" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Find the file and move it to your gallery</h2>
       <p>
         When the download finishes, Chrome shows a notification — tap it to play the video. To find
         it later, open the Files app (or &ldquo;My Files&rdquo; on Samsung), go to Downloads, and
@@ -86,7 +86,7 @@ export default function GuidePage() {
         it scans for new files when it opens, and a restart is usually enough.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Storage tips</h2>
+      <h2 id="storage-tips" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Storage tips</h2>
       <p>
         Video files add up fast. A minute of 1080p video is roughly 100 to 200 megabytes depending
         on the platform, so ten short clips can be a gigabyte. Check your free space in Settings
@@ -103,7 +103,7 @@ export default function GuidePage() {
         half the size of the 1080p version.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What does not work on Android</h2>
+      <h2 id="what-does-not-work-on-android" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What does not work on Android</h2>
       <p>
         Private accounts, private groups and friends-only videos cannot be downloaded through a
         public link, because the link itself is the access control. DRM-protected or paywalled videos
@@ -119,7 +119,7 @@ export default function GuidePage() {
         If a download arrives as an .apk or .exe instead of an .mp4, delete it without opening it —
         it is not a video.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Chrome settings that make downloads easier</h2>
+      <h2 id="chrome-settings-that-make-downloads-easier" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Chrome settings that make downloads easier</h2>
       <p>
         A few minutes in Chrome&apos;s settings prevents most Android download headaches. Open
         Chrome, tap the three-dot menu, and go to Settings, then Downloads. Turn on &ldquo;Ask
@@ -141,7 +141,7 @@ export default function GuidePage() {
         diagnostic step you have.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Moving files to your gallery and sharing them</h2>
+      <h2 id="moving-files-to-your-gallery-and-sharing-them" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Moving files to your gallery and sharing them</h2>
       <p>
         Android&apos;s gallery apps scan certain folders automatically — DCIM, Pictures, and
         Movies — and usually pick up Downloads too, but not always, and not immediately. If a
@@ -164,7 +164,7 @@ export default function GuidePage() {
         video.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Mobile data vs Wi-Fi</h2>
+      <h2 id="mobile-data-vs-wi-fi" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Mobile data vs Wi-Fi</h2>
       <p>
         A minute of 1080p video is 10 to 25 megabytes, and a long Facebook broadcast can pass a
         gigabyte. On a capped mobile plan, that adds up fast: ten minutes of HD video is a
@@ -184,7 +184,7 @@ export default function GuidePage() {
         early, which is worse than no file at all.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Where do downloads go on Android?</strong> To the Downloads folder on your
         internal storage, unless you changed the location in your browser&apos;s settings. Find

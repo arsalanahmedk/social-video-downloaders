@@ -36,7 +36,7 @@ export default function GuidePage() {
         platform. This guide covers the rest: how to tell a real downloader from a trap.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Use browser-based downloaders only</h2>
+      <h2 id="use-browser-based-downloaders-only" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Use browser-based downloaders only</h2>
       <p>
         A downloader that works in your browser — paste a link, get a file — is the safest kind. It
         runs nothing on your device and asks for nothing from you. If a site asks you to install an
@@ -54,7 +54,7 @@ export default function GuidePage() {
         names and very different intentions.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Fake download buttons and pop-ups</h2>
+      <h2 id="fake-download-buttons-and-pop-ups" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Fake download buttons and pop-ups</h2>
       <p>
         The classic trick is a page covered in large green &ldquo;DOWNLOAD&rdquo; buttons, where only
         one of them is the real one and the rest are ads. The real button is usually smaller, near
@@ -71,7 +71,7 @@ export default function GuidePage() {
         three new tabs when you click once, close them all and do not go back to that site.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Never install random downloader apps</h2>
+      <h2 id="never-install-random-downloader-apps" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Never install random downloader apps</h2>
       <p>
         A .exe file on Windows, a .apk on Android, or a program from a site you have never heard of
         is the highest-risk thing in this whole process. Malicious &ldquo;downloader&rdquo; apps are
@@ -89,7 +89,7 @@ export default function GuidePage() {
         and if you already installed something from a downloader site, remove it and run a scan.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Check the file before you open it</h2>
+      <h2 id="check-the-file-before-you-open-it" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Check the file before you open it</h2>
       <p>
         Before you open a downloaded file, look at its name, extension and size. A video should end
         in .mp4, .webm or .mov, and an audio file in .mp3. A file called
@@ -106,7 +106,7 @@ export default function GuidePage() {
         download again on a stable connection rather than trying to open it in another player.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Keep your device protected, and respect the content</h2>
+      <h2 id="keep-your-device-protected-and-respect-the-content" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Keep your device protected, and respect the content</h2>
       <p>
         Keep your browser and your operating system updated — updates close the security holes that
         malicious sites try to use. Keep your antivirus switched on and updated if you use one, and
@@ -123,7 +123,7 @@ export default function GuidePage() {
         all, because nothing leaves the platform and the creator is supported. The downloader is
         for the cases those features do not cover, and the same rules apply there.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">How to tell a legitimate downloader from a trap</h2>
+      <h2 id="how-to-tell-a-legitimate-downloader-from-a-trap" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">How to tell a legitimate downloader from a trap</h2>
       <p>
         A legitimate downloader has a short list of recognisable traits. It works entirely in your
         browser, with no app, extension, or program to install. It never asks you to log in — not
@@ -146,7 +146,7 @@ export default function GuidePage() {
         honesty on every other question.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What to do if you already clicked something suspicious</h2>
+      <h2 id="what-to-do-if-you-already-clicked-something-suspicious" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What to do if you already clicked something suspicious</h2>
       <p>
         It happens to everyone, and quick action limits the damage. First, close the tab — do not
         click anything else on the page, including a fake &ldquo;close&rdquo; button or a fake
@@ -166,7 +166,7 @@ export default function GuidePage() {
         worse than spam, but the password-change step is the one you must not skip.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Ads, redirects, and notification spam</h2>
+      <h2 id="ads-redirects-and-notification-spam" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Ads, redirects, and notification spam</h2>
       <p>
         Free downloader sites pay their server bills with advertising, and some of that advertising
         is aggressive. The pattern to watch for: you tap download, a new tab opens to something
@@ -186,7 +186,7 @@ export default function GuidePage() {
         stops immediately, and no damage is done beyond annoyance.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Is downloading a public video illegal?</strong> Downloading a public video for
         personal offline viewing is widely tolerated and rarely pursued, but it is not a legal

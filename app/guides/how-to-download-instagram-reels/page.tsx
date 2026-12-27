@@ -36,7 +36,7 @@ export default function GuidePage() {
         whether you have permission, ask — most creators are happy to say yes when you credit them.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">No app needed: Save is not the same as downloading</h2>
+      <h2 id="no-app-needed-save-is-not-the-same-as-downloading" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">No app needed: Save is not the same as downloading</h2>
       <p>
         Instagram offers two things that sound alike and are not. Tapping Save (the
         bookmark icon) stores the Reel inside Instagram, for watching later in the app
@@ -51,7 +51,7 @@ export default function GuidePage() {
         &ldquo;without app&rdquo; leads here: the app was never the missing piece.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the Reel link</h2>
+      <h2 id="step-1-copy-the-reel-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the Reel link</h2>
       <p>
         Open Instagram and find the Reel you want. On the Reel, tap the share icon — the paper plane on
         the right-hand side on mobile, or the share button under the video on desktop. In the share
@@ -70,7 +70,7 @@ export default function GuidePage() {
         original file instead.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link into the downloader</h2>
+      <h2 id="step-2-paste-the-link-into-the-downloader" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link into the downloader</h2>
       <p>
         Go to SocialVideoDownloader and paste the copied link into the box at the top of the homepage.
         You can use the dedicated Instagram Reels page if you prefer — it works the same way, with the
@@ -89,7 +89,7 @@ export default function GuidePage() {
         to use as a reference while editing.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file and check it</h2>
+      <h2 id="step-3-save-the-file-and-check-it" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file and check it</h2>
       <p>
         Tap the download button next to the format you chose. On iPhone with Safari, the file goes to
         the Downloads folder in the Files app; open Files, tap Downloads, then tap the MP4 to play it,
@@ -110,7 +110,7 @@ export default function GuidePage() {
         permission to watch.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a Reel will not download</h2>
+      <h2 id="when-a-reel-will-not-download" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a Reel will not download</h2>
       <p>
         The most common reason is that the Reel is not actually public. If the account is private, or
         the Reel was shared only with close friends, no downloader can fetch it — and that is by
@@ -128,7 +128,7 @@ export default function GuidePage() {
         some networks block the domains downloaders use, and that looks exactly like a broken tool.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">A note on quality and watermarks</h2>
+      <h2 id="a-note-on-quality-and-watermarks" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">A note on quality and watermarks</h2>
       <p>
         Reels downloaded through a link downloader come from the same video file Instagram streams to
         viewers, so they do not carry the extra watermark Instagram adds when you use its built-in
@@ -137,7 +137,7 @@ export default function GuidePage() {
         repost a Reel, keep the creator&apos;s credit visible and link back to the original post — it
         is the simplest way to stay honest, and it is what most creators actually ask for.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Downloading Reels on iPhone, Android, and desktop</h2>
+      <h2 id="downloading-reels-on-iphone-android-and-desktop" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Downloading Reels on iPhone, Android, and desktop</h2>
       <p>
         The steps are the same on every device, but where the file ends up is different, and that is
         where most people get stuck. On iPhone, Safari downloads the MP4 into the Files app, under
@@ -159,7 +159,7 @@ export default function GuidePage() {
         &ldquo;video_48291.mp4&rdquo; is almost impossible to search.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Choosing the right quality for a Reel</h2>
+      <h2 id="choosing-the-right-quality-for-a-reel" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Choosing the right quality for a Reel</h2>
       <p>
         Instagram serves each Reel at the quality it was uploaded in, compressed to suit streaming.
         Most Reels shot on a recent phone are available at 1080p, which is 1080 pixels wide in
@@ -180,7 +180,7 @@ export default function GuidePage() {
         the button.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Saving the sound and the cover, not just the video</h2>
+      <h2 id="saving-the-sound-and-the-cover-not-just-the-video" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Saving the sound and the cover, not just the video</h2>
       <p>
         Sometimes the part of a Reel you actually want is not the picture. A trending sound, a
         voiceover, or a piece of music may be the reason you saved the link in the first place. In
@@ -199,7 +199,7 @@ export default function GuidePage() {
         post, exactly as you would for the video itself.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Can I download a Reel from a private account?</strong> No. If the account is private,
         or the Reel was shared only with close friends, no legitimate tool can fetch it. Anyone

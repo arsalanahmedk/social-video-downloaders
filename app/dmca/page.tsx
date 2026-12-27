@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { ShieldCheck, Scale, FileText } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'DMCA & Copyright Policy',
+  title: 'DMCA & Copyright Policy | SocialVideoDownloader',
   description: 'DMCA and copyright policy for SocialVideoDownloader: how rights holders can report content, what a takedown notice must include, and how we respond.',
   alternates: { canonical: '/dmca' },
   openGraph: {
@@ -18,9 +20,16 @@ export const metadata: Metadata = {
 export default function DmcaPage() {
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'dmca', name: 'DMCA and Copyright Policy', description: 'How to report copyright concerns to SocialVideoDownloader and how takedown requests for public-post download links are handled.', type: 'WebPage', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'DMCA and Copyright Policy', path: '/dmca' }] })) }} />
       <NeurexNavbar />
 
       <main>
+        <div className="bg-[#030712] px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs dark items={[{ name: 'Home', path: '/' }, { name: 'DMCA and Copyright Policy', path: '/dmca' }]} />
+            <Byline dark />
+          </div>
+        </div>
         {/* Dark Hero Section */}
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] pointer-events-none opacity-40">
@@ -37,7 +46,7 @@ export default function DmcaPage() {
               DMCA &amp; Copyright Guidelines
             </h1>
 
-            <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="definition-lead text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
               SocialVideoDownloader is committed to respecting the intellectual property rights of creators and content owners worldwide.
             </p>
           </div>

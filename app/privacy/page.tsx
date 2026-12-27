@@ -1,10 +1,12 @@
 import type { Metadata } from 'next'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { ShieldCheck, Lock, EyeOff, FileText } from 'lucide-react'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy',
+  title: 'Privacy Policy | Cookies, Ads & Your Downloads',
   description: 'SocialVideoDownloader privacy policy: data minimization, no stored downloads, what analytics and advertising cookies are used, and how to contact us about your data.',
   alternates: { canonical: '/privacy' },
   openGraph: {
@@ -18,9 +20,16 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'privacy', name: 'Privacy Policy', description: 'What SocialVideoDownloader collects, how analytics and advertising cookies work, and why downloaded files are not stored on our servers.', type: 'WebPage', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Privacy Policy', path: '/privacy' }] })) }} />
       <NeurexNavbar />
 
       <main>
+        <div className="bg-[#030712] px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs dark items={[{ name: 'Home', path: '/' }, { name: 'Privacy Policy', path: '/privacy' }]} />
+            <Byline dark />
+          </div>
+        </div>
         {/* Dark Hero Section */}
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] pointer-events-none opacity-40">
@@ -37,7 +46,7 @@ export default function PrivacyPage() {
               Privacy Policy
             </h1>
 
-            <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="definition-lead text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
               Last Updated: December 2026. SocialVideoDownloader operates under strict principles of Data Minimization and Zero Persistent Logging.
             </p>
           </div>

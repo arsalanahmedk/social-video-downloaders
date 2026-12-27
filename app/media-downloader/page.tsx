@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { UniversalDownloader } from '@/components/downloader/universal-downloader'
 
@@ -33,8 +35,8 @@ const MATRIX: { platform: string; href: string; video: string; photo: string; au
 const FAQS = [
   { q: 'What does "media downloader" mean here?', a: 'It means one tool that saves the media attached to a public social media post: the video, photo, or audio file the platform itself serves for that post. Paste the post link, and the tool returns the files — it is not software you install, and it does not convert files you upload from your device.' },
   { q: 'Which platforms does the media downloader support?', a: 'Instagram, TikTok, YouTube, Facebook, X (Twitter), Pinterest, Reddit, LinkedIn, Snapchat, and Threads. Support is honest per platform: YouTube, Instagram, Facebook, X, and Pinterest resolve reliably for public posts, while TikTok videos, Reddit, LinkedIn, Snapchat, and Threads carry the limits listed in the table above.' },
-  { q: 'Is the media downloader free?', a: 'Yes — free, with no account, no app install, and no limit stated on the number of public posts you can try. The practical limit is your own storage: video files, especially in HD, add up quickly.' },
-  { q: 'Can I download private posts or stories from private accounts?', a: 'No. Only public posts can be downloaded. Private accounts, private groups, and posts behind a login are out of reach by design, and no tool that asks for your password should ever be trusted.' },
+  { q: 'Is the media downloader free?', a: 'Yes, it is free, with no account, app install, or payment required, and no paid tier unlocking better quality. Paste a public post link, choose an available format, and save the file in your browser. Ads support the service. The practical limit is your own storage, because HD video files add up quickly.' },
+  { q: 'Can I download private posts or stories from private accounts?', a: 'No. Only public posts can be downloaded, because the tool reads the same public page any logged-out visitor can see. Private accounts, close-friends stories, private groups, and deleted posts are out of reach by design. Never enter your password into a downloader; no legitimate tool needs your login.' },
   { q: 'Does downloading give me the right to reuse the media?', a: 'No. The creator still owns their work. A downloaded video, photo, or song is for personal, offline use unless the creator has said otherwise. Reposting someone else’s work as your own, using it in an advert, or selling it requires permission in writing, with credit.' },
   { q: 'Why did my link fail?', a: 'The usual reasons are that the post is not public, it was deleted, or the platform blocks this kind of request — TikTok videos and Reddit posts are the common cases. The per-platform tool pages explain the exact cause and what to do instead, including keeping your own original file, which is always the cleanest copy.' },
 ]
@@ -57,9 +59,16 @@ export default function MediaDownloaderPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'media-downloader', name: 'Media Downloader', description: 'Media Downloader is a free online tool that saves videos, photos, and audio from a public social media link to your device, with no account or app.', type: 'WebPage', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Media Downloader', path: '/media-downloader' }] })) }} />
       <NeurexNavbar />
 
       <main>
+        <div className="bg-white px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Media Downloader', path: '/media-downloader' }]} />
+            <Byline  />
+          </div>
+        </div>
         <section className="bg-white px-4 py-16 sm:py-20 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-5xl space-y-8">
             <div className="space-y-3 text-center">
@@ -69,7 +78,7 @@ export default function MediaDownloaderPage() {
               <h1 className="text-3xl font-bold tracking-tight text-slate-950 sm:text-5xl">
                 Media Downloader
               </h1>
-              <p className="mx-auto max-w-2xl text-base leading-relaxed text-slate-600">
+              <p className="definition-lead mx-auto max-w-2xl text-base leading-relaxed text-slate-600">
                 &ldquo;Media&rdquo; here means exactly what a social post is made of: a video, a photo,
                 or an audio track. Paste the link to a public post and save the file the platform
                 itself serves — video as MP4, photo as JPG, audio as MP3 — without installing
@@ -105,12 +114,13 @@ export default function MediaDownloaderPage() {
 
             <div className="overflow-x-auto rounded-[28px] border border-slate-200/80 shadow-sm">
               <table className="w-full min-w-[640px] text-left text-sm">
+                <caption className="px-5 py-4 text-left font-bold text-slate-900">Platform formats and honest limits</caption>
                 <thead>
                   <tr className="bg-[#f8fafc] text-xs font-bold uppercase tracking-wider text-slate-500">
-                    <th className="px-5 py-4">Platform</th>
-                    <th className="px-5 py-4">Video</th>
-                    <th className="px-5 py-4">Photo</th>
-                    <th className="px-5 py-4">Audio</th>
+                    <th scope="col" className="px-5 py-4">Platform</th>
+                    <th scope="col" className="px-5 py-4">Video</th>
+                    <th scope="col" className="px-5 py-4">Photo</th>
+                    <th scope="col" className="px-5 py-4">Audio</th>
                   </tr>
                 </thead>
                 <tbody>

@@ -135,6 +135,14 @@ export function DownloaderForm({
     >
       {/* ── Input Form ── */}
       <form
+        id="universal-downloader-form"
+        name="universal-downloader-form"
+        aria-label="Social media video downloader"
+        {...{
+          toolname: 'download_public_media',
+          tooldescription:
+            'Resolve a public social media post link and list the downloadable video, photo, and audio formats. Public posts only; the user reviews and confirms before downloading.',
+        }}
         onSubmit={async (e) => {
           e.preventDefault()
           if (media && media.originalUrl === url.trim()) {
@@ -146,11 +154,25 @@ export function DownloaderForm({
         }}
         className="w-full"
       >
+        <label htmlFor="universal-media-url" className="sr-only">
+          Public social media post URL
+        </label>
         <div className="premium-url-shell flex flex-col sm:flex-row items-stretch sm:items-center gap-2 rounded-2xl p-2 transition-all">
           <div className="flex items-center gap-2.5 px-3 flex-1 min-w-0">
             <Link2 className="text-slate-400 flex-shrink-0" size={19} />
             <input
+              id="universal-media-url"
+              name="media-url"
               type="text"
+              inputMode="url"
+              autoComplete="off"
+              autoCapitalize="off"
+              spellCheck={false}
+              required
+              {...{
+                toolparamdescription:
+                  'Full URL of a public social media post, for example an Instagram Reel, TikTok, YouTube Shorts, Facebook, X, or Pinterest link copied from the share menu',
+              }}
               className="w-full bg-transparent text-white placeholder-slate-500 text-sm sm:text-base focus:outline-none"
               placeholder={placeholder}
               value={url}

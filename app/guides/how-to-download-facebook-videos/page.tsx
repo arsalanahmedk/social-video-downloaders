@@ -38,7 +38,7 @@ export default function GuidePage() {
         Facebook password into a downloader, and never let one log in on your behalf.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the video link</h2>
+      <h2 id="step-1-copy-the-video-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the video link</h2>
       <p>
         Open the video on Facebook. On mobile, tap the share button under the video and choose
         &ldquo;Copy link&rdquo;. On desktop, click on the video to open it in its own page, then copy
@@ -57,7 +57,7 @@ export default function GuidePage() {
         video ID and ignores the rest.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose a quality</h2>
+      <h2 id="step-2-paste-the-link-and-choose-a-quality" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose a quality</h2>
       <p>
         Paste the link into the downloader on SocialVideoDownloader, or use the dedicated Facebook
         video page. After a few seconds the tool lists the qualities Facebook provides for that
@@ -76,7 +76,7 @@ export default function GuidePage() {
         with someone who only wants to listen.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file and check it plays</h2>
+      <h2 id="step-3-save-the-file-and-check-it-plays" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file and check it plays</h2>
       <p>
         Tap download and wait — long Facebook videos take longer than a Reel, and the progress bar in
         your browser is the honest signal. On iPhone, Safari saves the MP4 to the Downloads folder in
@@ -95,7 +95,7 @@ export default function GuidePage() {
         is not a backup service and posts do disappear.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Why some Facebook videos cannot be downloaded</h2>
+      <h2 id="why-some-facebook-videos-cannot-be-downloaded" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Why some Facebook videos cannot be downloaded</h2>
       <p>
         The first thing to check is the audience selector on the post. If it says &ldquo;Friends&rdquo;
         or shows a group name instead of a globe icon, the video is not public, and no downloader can
@@ -115,7 +115,7 @@ export default function GuidePage() {
         it — a direct message takes a minute and avoids a privacy problem.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">A better way to keep your own Facebook videos</h2>
+      <h2 id="a-better-way-to-keep-your-own-facebook-videos" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">A better way to keep your own Facebook videos</h2>
       <p>
         If the video is yours, Facebook gives you a better option than any downloader: your account
         settings let you download a copy of your information, including all the videos you have ever
@@ -126,7 +126,7 @@ export default function GuidePage() {
         prepared. And whichever way you save a video, remember that the person who posted it still
         owns it — keep it for personal use, and ask before you repost it anywhere else.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Facebook Watch, Reels, and live replays</h2>
+      <h2 id="facebook-watch-reels-and-live-replays" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Facebook Watch, Reels, and live replays</h2>
       <p>
         Facebook hosts several kinds of video, and the download steps are the same for all of them,
         but it helps to know which kind you are dealing with. Facebook Watch videos are the
@@ -148,7 +148,7 @@ export default function GuidePage() {
         and more reliable than any tool, and it respects their choice about who sees it.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">fb.watch and mobile links</h2>
+      <h2 id="fb-watch-and-mobile-links" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">fb.watch and mobile links</h2>
       <p>
         Facebook share links come in several shapes, and all of them work here. The most common is
         the fb.watch short link, which Facebook generates when you tap share on a phone — it looks
@@ -171,7 +171,7 @@ export default function GuidePage() {
         the post public.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality and file sizes for long videos</h2>
+      <h2 id="quality-and-file-sizes-for-long-videos" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality and file sizes for long videos</h2>
       <p>
         Short clips are small, but a two-hour Facebook Watch broadcast at 1080p can easily pass one
         gigabyte, and at 720p it is roughly half that. Before downloading a long video, check the
@@ -191,7 +191,7 @@ export default function GuidePage() {
         end.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Can I download a video from a private Facebook group?</strong> No. Private groups
         require membership and a login, so their videos are not public. Ask a group admin or the

@@ -40,7 +40,7 @@ export default function GuidePage() {
         are glad to be asked.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">TikTok Photo Downloader</h2>
+      <h2 id="tiktok-photo-downloader" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">TikTok Photo Downloader</h2>
       <p>
         A TikTok photo downloader saves the images from a public TikTok photo post as JPG files.
         Copy the link of the photo post — the /photo/ link, not a video link — paste it into the
@@ -55,7 +55,7 @@ export default function GuidePage() {
         creator&apos;s permission.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the photo post link</h2>
+      <h2 id="step-1-copy-the-photo-post-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the photo post link</h2>
       <p>
         Open TikTok and find the photo post. You can tell it is a photo post rather than a video
         because it shows a photo icon, the images advance when you swipe, and there is usually a
@@ -76,7 +76,7 @@ export default function GuidePage() {
         legitimate downloader will be able to fetch it.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and pick the images</h2>
+      <h2 id="step-2-paste-the-link-and-pick-the-images" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and pick the images</h2>
       <p>
         Go to SocialVideoDownloader and paste the copied link into the box at the top of the
         homepage, then press the download or extract button. After a few seconds the tool lists
@@ -96,7 +96,7 @@ export default function GuidePage() {
         before the post went up.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the files and keep them organised</h2>
+      <h2 id="step-3-save-the-files-and-keep-them-organised" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the files and keep them organised</h2>
       <p>
         On iPhone, Safari saves each JPG to the Downloads folder in the Files app. Open Files, tap
         the image, tap the share button, and choose &ldquo;Save Image&rdquo; to move it into
@@ -117,7 +117,7 @@ export default function GuidePage() {
         the two questions you will ask later: where did this come from, and may I use it.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Photo posts vs videos: why photos work better here</h2>
+      <h2 id="photo-posts-vs-videos-why-photos-work-better-here" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Photo posts vs videos: why photos work better here</h2>
       <p>
         The difference in reliability comes down to how TikTok serves the two formats. TikTok
         video streams are protected by systems that aggressively reject requests from cloud server
@@ -140,7 +140,7 @@ export default function GuidePage() {
         worthwhile.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality, slideshows, and music</h2>
+      <h2 id="quality-slideshows-and-music" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality, slideshows, and music</h2>
       <p>
         The JPG files you download are the images TikTok displays, at display resolution — sharp
         on screens, good for wallpapers and reference, but not the full resolution of the
@@ -161,7 +161,7 @@ export default function GuidePage() {
         keep the two separate.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Can I download all the slides in a carousel at once?</strong> The downloader lists
         each slide separately, so you download them one at a time. There is no single combined

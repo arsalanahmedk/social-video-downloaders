@@ -141,6 +141,62 @@ export function NeurexFooter() {
 
         </div>
 
+        <nav aria-label="Popular download tools" className="border-t border-[#C9D6DF] pt-8">
+          <h3 className="text-sm font-bold uppercase tracking-wider text-[#0E1B26]">Popular tools</h3>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-medium">
+            {[
+              ['Instagram Reels', '/instagram-reels'],
+              ['Instagram Photo', '/instagram-photo'],
+              ['TikTok No Watermark', '/tiktok-no-watermark'],
+              ['TikTok Photo', '/tiktok-photo'],
+              ['YouTube Shorts', '/youtube-shorts'],
+              ['YouTube to MP3', '/youtube-to-mp3'],
+              ['Facebook Video', '/facebook-video'],
+              ['Pinterest Video', '/pinterest-video'],
+              ['Pinterest Photo', '/pinterest-photo'],
+              ['X Video', '/twitter-video'],
+              ['Photo Downloader', '/photo-downloader'],
+              ['Media Downloader', '/media-downloader'],
+              ['Audio Extractor', '/audio-extractor'],
+              ['Thumbnail Grabber', '/thumbnail-grabber'],
+              ['Instagram Video', '/instagram-video'],
+              ['Instagram Stories', '/instagram-stories'],
+              ['Facebook Reels', '/facebook-reels'],
+              ['Facebook Photo', '/facebook-photo'],
+              ['X Photo', '/twitter-photo'],
+              ['X GIF', '/twitter-gif'],
+              ['TikTok Audio', '/tiktok-audio'],
+              ['YouTube Thumbnail', '/youtube-thumbnail'],
+              ['Reddit Video', '/reddit-video'],
+              ['LinkedIn Video', '/linkedin-video'],
+              ['Snapchat Spotlight', '/snapchat-spotlight'],
+              ['Threads Video', '/threads-video'],
+              ['Threads Photo', '/threads-photo'],
+            ].map(([label, href]) => (
+              <li key={href}>
+                <Link href={href} className="hover:text-[#0E1B26] underline-offset-2 hover:underline">
+                  {label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+
+        <nav aria-label="Help and legal" className="flex flex-wrap gap-x-6 gap-y-2 text-[15px] font-medium">
+          {[
+            ['Help Center', '/help'],
+            ['DMCA & Copyright', '/dmca'],
+            ['Security', '/security'],
+            ['API Documentation', '/api-docs'],
+            ['All Guides', '/guides'],
+            ['Supported Sites', '/supported-sites'],
+          ].map(([label, href]) => (
+            <Link key={href} href={href} className="hover:text-[#0E1B26] underline-offset-2 hover:underline">
+              {label}
+            </Link>
+          ))}
+        </nav>
+
         <div className="v2-wordmark" aria-hidden="true">SocialVideoDownloader</div>
 
         {/* Legal Disclaimer & Copyright Bottom Bar */}

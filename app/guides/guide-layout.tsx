@@ -3,6 +3,8 @@ import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { ArrowRight, BookOpen, ShieldCheck } from 'lucide-react'
+import { Breadcrumbs } from '@/components/seo/answer-section'
+import { FOUNDER_NAME } from '@/lib/seo'
 
 export const GUIDE_LINKS = [
   { slug: 'how-to-download-instagram-reels', title: 'How to Download Instagram Reels Without an App' },
@@ -33,30 +35,30 @@ export const GUIDE_LINKS = [
 // 23 Nov 2026. All guides' prose was expanded 23 Nov 2026, so modified is
 // 2026-11-23 for every guide.
 export const GUIDE_DATES: Record<string, { published: string; modified: string }> = {
-  'how-to-download-instagram-reels': { published: '2026-11-13', modified: '2026-11-23' },
-  'how-to-download-tiktok-videos-without-watermark': { published: '2026-11-13', modified: '2026-11-23' },
-  'how-to-download-youtube-shorts': { published: '2026-11-13', modified: '2026-11-23' },
-  'how-to-download-facebook-videos': { published: '2026-11-13', modified: '2026-11-23' },
-  'how-to-save-videos-for-offline-viewing-legally': { published: '2026-11-13', modified: '2026-11-23' },
-  'how-to-download-x-twitter-videos': { published: '2026-11-18', modified: '2026-11-23' },
-  'how-to-download-pinterest-videos': { published: '2026-11-18', modified: '2026-11-23' },
-  'how-to-extract-audio-from-videos': { published: '2026-11-18', modified: '2026-12-04' },
-  'how-to-download-videos-on-android': { published: '2026-11-18', modified: '2026-11-23' },
-  'how-to-download-videos-safely': { published: '2026-11-18', modified: '2026-11-23' },
+  'how-to-download-instagram-reels': { published: '2026-11-13', modified: '2026-12-27' },
+  'how-to-download-tiktok-videos-without-watermark': { published: '2026-11-13', modified: '2026-12-27' },
+  'how-to-download-youtube-shorts': { published: '2026-11-13', modified: '2026-12-27' },
+  'how-to-download-facebook-videos': { published: '2026-11-13', modified: '2026-12-27' },
+  'how-to-save-videos-for-offline-viewing-legally': { published: '2026-11-13', modified: '2026-12-27' },
+  'how-to-download-x-twitter-videos': { published: '2026-11-18', modified: '2026-12-27' },
+  'how-to-download-pinterest-videos': { published: '2026-11-18', modified: '2026-12-27' },
+  'how-to-extract-audio-from-videos': { published: '2026-11-18', modified: '2026-12-27' },
+  'how-to-download-videos-on-android': { published: '2026-11-18', modified: '2026-12-27' },
+  'how-to-download-videos-safely': { published: '2026-11-18', modified: '2026-12-27' },
   // Third batch, published 23 Nov 2026.
-  'how-to-download-tiktok-photos': { published: '2026-11-23', modified: '2026-12-04' },
-  'how-to-download-instagram-stories': { published: '2026-11-23', modified: '2026-11-23' },
-  'how-to-download-twitter-gifs': { published: '2026-11-23', modified: '2026-11-23' },
-  'how-to-download-facebook-reels': { published: '2026-11-23', modified: '2026-11-23' },
-  'video-quality-formats-explained': { published: '2026-11-23', modified: '2026-11-23' },
+  'how-to-download-tiktok-photos': { published: '2026-11-23', modified: '2026-12-27' },
+  'how-to-download-instagram-stories': { published: '2026-11-23', modified: '2026-12-27' },
+  'how-to-download-twitter-gifs': { published: '2026-11-23', modified: '2026-12-27' },
+  'how-to-download-facebook-reels': { published: '2026-11-23', modified: '2026-12-27' },
+  'video-quality-formats-explained': { published: '2026-11-23', modified: '2026-12-27' },
   // Fourth batch, published 2 Dec 2026.
-  'how-to-download-video-from-a-link': { published: '2026-12-02', modified: '2026-12-02' },
-  'how-to-download-videos-without-watermark': { published: '2026-12-02', modified: '2026-12-02' },
+  'how-to-download-video-from-a-link': { published: '2026-12-02', modified: '2026-12-27' },
+  'how-to-download-videos-without-watermark': { published: '2026-12-02', modified: '2026-12-27' },
   // Fifth batch, published 3 Dec 2026.
-  'how-to-download-instagram-photos-on-iphone': { published: '2026-12-03', modified: '2026-12-03' },
-  'how-to-save-facebook-videos-to-phone-gallery': { published: '2026-12-03', modified: '2026-12-03' },
-  'how-to-download-pinterest-videos-on-iphone': { published: '2026-12-03', modified: '2026-12-03' },
-  'how-to-save-instagram-reels-to-camera-roll': { published: '2026-12-03', modified: '2026-12-03' },
+  'how-to-download-instagram-photos-on-iphone': { published: '2026-12-03', modified: '2026-12-27' },
+  'how-to-save-facebook-videos-to-phone-gallery': { published: '2026-12-03', modified: '2026-12-27' },
+  'how-to-download-pinterest-videos-on-iphone': { published: '2026-12-03', modified: '2026-12-27' },
+  'how-to-save-instagram-reels-to-camera-roll': { published: '2026-12-03', modified: '2026-12-27' },
 }
 
 // Dedicated tool page for each guide, so guide readers can jump straight to
@@ -97,9 +99,35 @@ export function GuideLayout({
 
   // Plain server-rendered Article + BreadcrumbList schema (a normal script
   // tag, so it is present in the raw HTML for crawlers without JS).
+  const guideFaqs = [
+    {
+      q: 'Is this method free, and do I need an account?',
+      a: 'Yes, the method in this guide is free and needs no account, app install, or payment. It runs in your web browser on iPhone, Android, Windows, and Mac. Ads support the service, which is how the core download stays free. Never enter your platform password into any downloader site.',
+    },
+    {
+      q: 'Can I download private posts with this method?',
+      a: 'No. Only public posts can be downloaded, because the tool reads the same public page any logged-out visitor can see. Private accounts, close-friends posts, private groups, and deleted posts are out of reach for any legitimate tool. If a site promises private downloads, it is not being honest with you.',
+    },
+    {
+      q: 'What quality will the saved file be?',
+      a: 'You receive the quality the platform itself serves for that post, up to HD where the source provides it. Files are not upscaled, watermarked by us, or re-encoded, so they stay close to the original. If the post was uploaded in low resolution, the download cannot become sharper than that upload.',
+    },
+    {
+      q: 'Where does the downloaded file go?',
+      a: 'On iPhone, Safari saves the file to the Files app, and you can move it to Photos with the share button. On Android, it lands in Downloads and usually appears in your gallery. On Windows and Mac, it goes to your chosen download folder, ready to play or edit.',
+    },
+    {
+      q: 'Why might the download fail?',
+      a: 'The usual causes are a private or deleted post, an incomplete link, or a platform block. TikTok, Reddit, LinkedIn, and Snapchat frequently refuse requests from cloud servers, and Threads downloads are currently unavailable. Copy the link again from the original post and retry once before giving up.',
+    },
+    {
+      q: 'Is it legal to save a public video this way?',
+      a: 'Saving a public video for personal, offline viewing is usually fine, but reposting or selling someone else\'s work can break copyright rules and platform terms. Downloading does not transfer any rights. Always credit the creator, link the original post, and ask permission before reusing anything publicly.',
+    },
+  ]
   const siteUrl = 'https://www.socialvideodownloader.online'
   const guideUrl = `${siteUrl}/guides/${currentSlug}`
-  const dates = GUIDE_DATES[currentSlug] ?? { published: '2026-11-13', modified: '2026-11-13' }
+  const dates = GUIDE_DATES[currentSlug] ?? { published: '2026-11-13', modified: '2026-12-27' }
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -107,18 +135,38 @@ export function GuideLayout({
         '@type': 'BlogPosting',
         '@id': `${guideUrl}/#article`,
         headline: title,
+        description,
+        image: `${siteUrl}/opengraph-image`,
+        inLanguage: 'en',
         datePublished: dates.published,
         dateModified: dates.modified,
-        author: { '@id': `${siteUrl}/#organization` },
+        author: { '@id': `${siteUrl}/#founder` },
         publisher: { '@id': `${siteUrl}/#organization` },
         mainEntityOfPage: { '@id': `${guideUrl}/#webpage` },
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.definition-lead', '#quick-answer'] },
       },
       {
         '@type': 'WebPage',
         '@id': `${guideUrl}/#webpage`,
         url: guideUrl,
+        name: title,
+        description,
+        inLanguage: 'en',
+        datePublished: dates.published,
+        dateModified: dates.modified,
+        author: { '@id': `${siteUrl}/#founder` },
         isPartOf: { '@id': `${siteUrl}/#website` },
         breadcrumb: { '@id': `${guideUrl}/#breadcrumb` },
+        speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.definition-lead', '#quick-answer'] },
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${guideUrl}/#faq`,
+        mainEntity: guideFaqs.map((f) => ({
+          '@type': 'Question',
+          name: f.q,
+          acceptedAnswer: { '@type': 'Answer', text: f.a },
+        })),
       },
       {
         '@type': 'BreadcrumbList',
@@ -145,11 +193,21 @@ export function GuideLayout({
             <div className="absolute top-[-80px] left-1/4 w-[450px] h-[450px] rounded-full bg-blue-600/30 blur-[120px]" />
           </div>
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-5">
-            <Link href="/guides" className="inline-flex items-center gap-2 text-xs font-semibold text-blue-300 hover:text-white">
-              <BookOpen size={14} /> All guides
-            </Link>
+            <Breadcrumbs
+              dark
+              items={[
+                { name: 'Home', path: '/' },
+                { name: 'Guides', path: '/guides' },
+                { name: title, path: `/guides/${currentSlug}` },
+              ]}
+            />
             <h1 className="text-3xl sm:text-5xl font-bold tracking-tight leading-tight">{title}</h1>
-            <p className="text-lg text-slate-300 leading-relaxed">{description}</p>
+            <p className="definition-lead text-lg text-slate-300 leading-relaxed">{description}</p>
+            <p className="text-sm text-slate-400">
+              By <Link href="/about" className="font-semibold text-slate-200 underline underline-offset-2">{FOUNDER_NAME}</Link>
+              {' '}· Published <time dateTime={dates.published}>{dates.published}</time>
+              {' '}· Last updated <time dateTime={dates.modified}>{dates.modified}</time>
+            </p>
             <p className="text-xs text-slate-400">
               A practical, step-by-step guide. Only public posts can be downloaded — private
               accounts, paywalled videos and DRM-protected content are out of scope.
@@ -159,6 +217,52 @@ export function GuideLayout({
 
         <article className="bg-white py-16 px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto space-y-6 text-slate-700 text-base leading-relaxed guide-article">
+            <section id="quick-answer" aria-labelledby="quick-answer-heading" className="space-y-4">
+              <h2 id="quick-answer-heading" className="text-2xl sm:text-3xl font-bold text-slate-900">Quick answer</h2>
+              <p>
+                {title.replace(/^How to /, 'To ')}: copy the link to the public post, paste it into
+                the matching downloader on this site, choose an available format, and save the file
+                to your device. It is free, runs in your browser, and needs no account or app.
+                Private posts cannot be downloaded, and quality matches what the platform serves.
+              </p>
+              <div className="overflow-x-auto rounded-2xl border border-slate-200">
+                <table className="w-full min-w-[520px] text-left text-sm">
+                  <caption className="px-5 py-4 text-left font-bold text-slate-900">This guide at a glance</caption>
+                  <thead>
+                    <tr className="bg-slate-50 text-slate-900">
+                      <th scope="col" className="px-5 py-3 font-bold">Aspect</th>
+                      <th scope="col" className="px-5 py-3 font-bold">Detail</th>
+                      <th scope="col" className="px-5 py-3 font-bold">Limit</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr className="border-t border-slate-200">
+                      <th scope="row" className="px-5 py-3 font-semibold text-slate-900">Input</th>
+                      <td className="px-5 py-3">Link to a public post, copied from the share menu</td>
+                      <td className="px-5 py-3">Private or deleted posts will not work</td>
+                    </tr>
+                    <tr className="border-t border-slate-200">
+                      <th scope="row" className="px-5 py-3 font-semibold text-slate-900">Output</th>
+                      <td className="px-5 py-3">MP4 video, MP3 audio, or photo file on your device</td>
+                      <td className="px-5 py-3">Quality cannot exceed what the platform serves</td>
+                    </tr>
+                    <tr className="border-t border-slate-200">
+                      <th scope="row" className="px-5 py-3 font-semibold text-slate-900">Cost</th>
+                      <td className="px-5 py-3">Free in your browser; no account or app</td>
+                      <td className="px-5 py-3">Reuse needs the creator&apos;s permission</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div className="space-y-6 pt-2">
+                {guideFaqs.map((f) => (
+                  <div key={f.q} className="space-y-2">
+                    <h3 className="text-lg font-bold text-slate-900">{f.q}</h3>
+                    <p>{f.a}</p>
+                  </div>
+                ))}
+              </div>
+            </section>
             {children}
           </div>
 

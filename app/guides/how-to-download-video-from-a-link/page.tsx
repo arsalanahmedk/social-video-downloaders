@@ -37,7 +37,7 @@ export default function GuidePage() {
         and the honest pages for each platform say so.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What counts as a usable link</h2>
+      <h2 id="what-counts-as-a-usable-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What counts as a usable link</h2>
       <p>
         A usable link points at one specific post and contains that post&apos;s address.
         On Instagram it looks like instagram.com/p/ or instagram.com/reel/ followed by a
@@ -63,7 +63,7 @@ export default function GuidePage() {
         canonical form, and it is the one that fails least.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">How to copy the link in each app</h2>
+      <h2 id="how-to-copy-the-link-in-each-app" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">How to copy the link in each app</h2>
       <p>
         Instagram: open the post, tap the share icon (paper plane), and tap Copy Link.
         For a Reel the same share sheet applies. On desktop, open the post and copy the
@@ -87,7 +87,7 @@ export default function GuidePage() {
         resolve&rdquo; error, and it takes five seconds to spot.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Paste the link and pick the format</h2>
+      <h2 id="paste-the-link-and-pick-the-format" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Paste the link and pick the format</h2>
       <p>
         Paste the link into the downloader on the homepage or on the platform&apos;s
         dedicated tool page, and submit it. The tool reads the post&apos;s public page
@@ -108,7 +108,7 @@ export default function GuidePage() {
         video.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a link fails: the real causes</h2>
+      <h2 id="when-a-link-fails-the-real-causes" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a link fails: the real causes</h2>
       <p>
         A failed link almost always has one of five causes. First, the post is not
         public: private accounts, private groups, and login-walled posts are out of
@@ -133,7 +133,7 @@ export default function GuidePage() {
         the platform&apos;s studio tools, which never needs a downloader at all.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Links that should never be pasted anywhere</h2>
+      <h2 id="links-that-should-never-be-pasted-anywhere" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Links that should never be pasted anywhere</h2>
       <p>
         Never paste a link into a tool that asks for your account password, and never
         paste a login link, a password-reset link, or a link containing a session token

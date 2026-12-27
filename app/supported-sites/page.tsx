@@ -1,12 +1,14 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { Globe, ArrowUpRight, CheckCircle2, ShieldCheck, Download, AlertTriangle } from 'lucide-react'
 import { platforms } from '@/lib/platforms/registry'
 
 export const metadata: Metadata = {
-  title: 'Supported Sites & Platforms',
+  title: 'Supported Sites | Every Platform & Honest Limits',
   description: 'Complete directory of supported social media platforms, supported URL formats, and available media types on SocialVideoDownloader.',
   alternates: { canonical: '/supported-sites' },
   openGraph: {
@@ -66,9 +68,16 @@ export default function SupportedSitesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
       />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'supported-sites', name: 'Supported Sites and Platforms', description: 'Every platform and dedicated download tool on SocialVideoDownloader, with honest limits for TikTok, LinkedIn, Reddit, Snapchat, and Threads.', type: 'CollectionPage', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Supported Sites and Platforms', path: '/supported-sites' }] })) }} />
       <NeurexNavbar />
 
       <main>
+        <div className="bg-[#030712] px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs dark items={[{ name: 'Home', path: '/' }, { name: 'Supported Sites and Platforms', path: '/supported-sites' }]} />
+            <Byline dark />
+          </div>
+        </div>
         {/* Dark Hero Section */}
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] pointer-events-none opacity-40">
@@ -85,7 +94,7 @@ export default function SupportedSitesPage() {
               Supported Sites &amp; Platforms
             </h1>
 
-            <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="definition-lead text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
               Explore the 10 supported platforms, accepted URL patterns, and available download formats with dedicated extractors.
             </p>
 
@@ -201,6 +210,39 @@ export default function SupportedSitesPage() {
                   </div>
                 </div>
               ))}
+            </div>
+
+            <div className="mt-12 overflow-x-auto rounded-[28px] border border-slate-200/80 bg-white shadow-sm">
+              <table className="w-full min-w-[640px] text-left text-sm">
+                <caption className="px-5 py-4 text-left font-bold text-slate-900">Platform support and honest limits</caption>
+                <thead>
+                  <tr className="bg-[#f8fafc] text-slate-900">
+                    <th scope="col" className="px-5 py-3 font-bold">Platform</th>
+                    <th scope="col" className="px-5 py-3 font-bold">Public posts</th>
+                    <th scope="col" className="px-5 py-3 font-bold">Known limit</th>
+                  </tr>
+                </thead>
+                <tbody className="text-slate-600">
+                  {[
+                    ['Instagram', 'Reels, videos, photos, stories', 'Private accounts cannot be accessed'],
+                    ['TikTok', 'Videos and photo posts', 'Video often blocked from cloud servers; photos use a proxy'],
+                    ['YouTube', 'Shorts, videos, MP3, thumbnails', 'Private and age-restricted videos cannot be accessed'],
+                    ['Facebook', 'Videos, Reels, photos', 'Private groups cannot be accessed'],
+                    ['X / Twitter', 'Videos, GIFs, photos', 'Protected accounts cannot be accessed'],
+                    ['Pinterest', 'Video pins and pin images', 'One pin at a time, not whole boards'],
+                    ['Reddit', 'Videos with sound, galleries', 'Often blocked from cloud addresses'],
+                    ['LinkedIn', 'Rarely, public posts only', 'Most video is behind a login wall'],
+                    ['Snapchat', 'Public Spotlight, when it responds', 'Frequently times out; private Snaps never accessed'],
+                    ['Threads', 'Not available yet', 'No supported extractor'],
+                  ].map(([platform, posts, limit]) => (
+                    <tr key={platform} className="border-t border-slate-100">
+                      <th scope="row" className="px-5 py-3 font-semibold text-slate-900">{platform}</th>
+                      <td className="px-5 py-3">{posts}</td>
+                      <td className="px-5 py-3">{limit}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
 
             {/* Every dedicated tool page, linked from one directory page */}

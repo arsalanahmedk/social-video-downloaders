@@ -4,6 +4,7 @@ import { platforms } from '@/lib/platforms/registry'
 const SEO_ROUTES = [
   '',
   'about',
+  'api-docs',
   'audio-extractor',
   'contact',
   'dmca',
@@ -68,35 +69,36 @@ const SEO_ROUTES = [
 // actually changes. A lastmod that moves on every deploy teaches Google to
 // discount the sitemap, so these are pinned to real publish/edit dates.
 const LASTMOD: Record<string, string> = {
-  // Homepage: explainer section added 23 Nov 2026.
-  '': '2026-12-08',
+  // 27 Dec 2026 SEO/AEO/GEO pass touched every page (answer blocks,
+  // breadcrumbs, schema, footer links), so lastmod is that date throughout.
+  '': '2026-12-27',
   // 27 Dec 2026 SEO/GEO pass: metadata, schema and internal-link edits on the
   // pages dated 2026-12-27 below. Guides hub lists all 21 guides.
   'guides': '2026-12-27',
   // All 15 guides: first batch published 13 Nov, second batch 18 Nov, third
   // batch 23 Nov — every guide's prose was expanded 23 Nov 2026, so the
   // honest last-modified date for all of them is 23 Nov.
-  'guides/how-to-download-instagram-reels': '2026-12-02',
-  'guides/how-to-download-tiktok-videos-without-watermark': '2026-11-23',
-  'guides/how-to-download-youtube-shorts': '2026-11-23',
-  'guides/how-to-download-facebook-videos': '2026-11-23',
-  'guides/how-to-save-videos-for-offline-viewing-legally': '2026-11-23',
-  'guides/how-to-download-x-twitter-videos': '2026-11-23',
-  'guides/how-to-download-pinterest-videos': '2026-11-23',
-  'guides/how-to-extract-audio-from-videos': '2026-12-04',
-  'guides/how-to-download-videos-on-android': '2026-11-23',
-  'guides/how-to-download-videos-safely': '2026-11-23',
-  'guides/how-to-download-tiktok-photos': '2026-12-04',
-  'guides/how-to-download-instagram-stories': '2026-11-23',
-  'guides/how-to-download-twitter-gifs': '2026-11-23',
-  'guides/how-to-download-facebook-reels': '2026-11-23',
-  'guides/how-to-download-video-from-a-link': '2026-12-02',
-  'guides/how-to-download-videos-without-watermark': '2026-12-02',
-  'guides/how-to-download-instagram-photos-on-iphone': '2026-12-03',
-  'guides/how-to-save-facebook-videos-to-phone-gallery': '2026-12-03',
-  'guides/how-to-download-pinterest-videos-on-iphone': '2026-12-03',
-  'guides/how-to-save-instagram-reels-to-camera-roll': '2026-12-03',
-  'guides/video-quality-formats-explained': '2026-11-23',
+  'guides/how-to-download-instagram-reels': '2026-12-27',
+  'guides/how-to-download-tiktok-videos-without-watermark': '2026-12-27',
+  'guides/how-to-download-youtube-shorts': '2026-12-27',
+  'guides/how-to-download-facebook-videos': '2026-12-27',
+  'guides/how-to-save-videos-for-offline-viewing-legally': '2026-12-27',
+  'guides/how-to-download-x-twitter-videos': '2026-12-27',
+  'guides/how-to-download-pinterest-videos': '2026-12-27',
+  'guides/how-to-extract-audio-from-videos': '2026-12-27',
+  'guides/how-to-download-videos-on-android': '2026-12-27',
+  'guides/how-to-download-videos-safely': '2026-12-27',
+  'guides/how-to-download-tiktok-photos': '2026-12-27',
+  'guides/how-to-download-instagram-stories': '2026-12-27',
+  'guides/how-to-download-twitter-gifs': '2026-12-27',
+  'guides/how-to-download-facebook-reels': '2026-12-27',
+  'guides/how-to-download-video-from-a-link': '2026-12-27',
+  'guides/how-to-download-videos-without-watermark': '2026-12-27',
+  'guides/how-to-download-instagram-photos-on-iphone': '2026-12-27',
+  'guides/how-to-save-facebook-videos-to-phone-gallery': '2026-12-27',
+  'guides/how-to-download-pinterest-videos-on-iphone': '2026-12-27',
+  'guides/how-to-save-instagram-reels-to-camera-roll': '2026-12-27',
+  'guides/video-quality-formats-explained': '2026-12-27',
   // Info pages expanded 23 Nov 2026.
   'about': '2026-12-27',
   'contact': '2026-12-27',
@@ -104,18 +106,18 @@ const LASTMOD: Record<string, string> = {
   'faq': '2026-12-27',
   'help': '2026-12-27',
   'privacy': '2026-12-27',
-  'security': '2026-11-23',
+  'security': '2026-12-27',
   'supported-sites': '2026-12-27',
   'terms': '2026-12-27',
   // All 21 tool pages rewritten with unique prose 23 Nov 2026.
   'audio-extractor': '2026-12-27',
   'facebook-reels': '2026-12-27',
-  'facebook-photo': '2026-12-03',
+  'facebook-photo': '2026-12-27',
   'facebook-video': '2026-12-27',
   'instagram-photo': '2026-12-27',
   'instagram-reels': '2026-12-27',
   'instagram-stories': '2026-12-27',
-  'instagram-video': '2026-12-02',
+  'instagram-video': '2026-12-27',
   'linkedin-video': '2026-12-27',
   'media-downloader': '2026-12-27',
   'pinterest-photo': '2026-12-27',
@@ -128,18 +130,18 @@ const LASTMOD: Record<string, string> = {
   'thumbnail-grabber': '2026-12-27',
   'tiktok-audio': '2026-12-27',
   'tiktok-no-watermark': '2026-12-27',
-  'tiktok-photo': '2026-12-02',
+  'tiktok-photo': '2026-12-27',
   'twitter-gif': '2026-12-27',
-  'twitter-photo': '2026-12-03',
+  'twitter-photo': '2026-12-27',
   'twitter-video': '2026-12-27',
   'youtube-shorts': '2026-12-27',
-  'youtube-thumbnail': '2026-11-23',
+  'youtube-thumbnail': '2026-12-27',
   'youtube-to-mp3': '2026-12-27',
   'how-it-works': '2026-12-27',
 }
 
 // Everything else: content as of the 15 Nov 2026 SEO review.
-const DEFAULT_LASTMOD = '2026-11-15'
+const DEFAULT_LASTMOD = '2026-12-27'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.socialvideodownloader.online'

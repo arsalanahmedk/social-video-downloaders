@@ -38,7 +38,7 @@ export default function GuidePage() {
         close a channel. Download for yourself, and ask before you reuse.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the Short link</h2>
+      <h2 id="step-1-copy-the-short-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the Short link</h2>
       <p>
         Open the Short in the YouTube app or on youtube.com. Tap the share button — the curved arrow
         on the right-hand side on mobile — and choose &ldquo;Copy link&rdquo;. The link looks like
@@ -55,7 +55,7 @@ export default function GuidePage() {
         preview, which sometimes truncates the address.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and pick a format</h2>
+      <h2 id="step-2-paste-the-link-and-pick-a-format" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and pick a format</h2>
       <p>
         Paste the link into the downloader on SocialVideoDownloader, or use the dedicated YouTube
         Shorts page. After a few seconds you will see the formats YouTube makes available for that
@@ -73,7 +73,7 @@ export default function GuidePage() {
         it and use a different one.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save and organise the file</h2>
+      <h2 id="step-3-save-and-organise-the-file" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save and organise the file</h2>
       <p>
         Download the file and rename it straight away. A useful name includes the creator&apos;s
         channel name and a few words about the content — for example,
@@ -93,7 +93,7 @@ export default function GuidePage() {
         permission to use it.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">YouTube Premium vs downloading the file</h2>
+      <h2 id="youtube-premium-vs-downloading-the-file" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">YouTube Premium vs downloading the file</h2>
       <p>
         It is worth comparing the two options honestly. YouTube Premium costs a monthly subscription
         and lets you download videos inside the YouTube app for offline viewing, with no ads, and
@@ -112,7 +112,7 @@ export default function GuidePage() {
         permission to reuse.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a Short will not download</h2>
+      <h2 id="when-a-short-will-not-download" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a Short will not download</h2>
       <p>
         Private and unlisted videos cannot be downloaded through a public link, because the link
         itself is the access control — unlisted videos are only visible to people who have the exact
@@ -131,7 +131,7 @@ export default function GuidePage() {
         systems regularly; a downloader that worked yesterday can need a short while to adapt, so
         waiting an hour before retrying is a reasonable first step.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">MP4 or MP3: which format to pick</h2>
+      <h2 id="mp4-or-mp3-which-format-to-pick" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">MP4 or MP3: which format to pick</h2>
       <p>
         Every Short offers at least two kinds of download: the video itself as an MP4, and the
         soundtrack as an MP3. Pick the MP4 when the picture matters — a dance, a demo, a visual
@@ -152,7 +152,7 @@ export default function GuidePage() {
         files are the fastest way to fill a phone.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality: what 1080p really means for a Short</h2>
+      <h2 id="quality-what-1080p-really-means-for-a-short" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality: what 1080p really means for a Short</h2>
       <p>
         A Short is a vertical video, 1080 pixels wide and 1920 tall at full quality, usually running
         at 30 or 60 frames per second. The 60-frame versions look noticeably smoother for fast
@@ -172,7 +172,7 @@ export default function GuidePage() {
         same file.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Shorts on iPhone, Android, and desktop</h2>
+      <h2 id="shorts-on-iphone-android-and-desktop" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Shorts on iPhone, Android, and desktop</h2>
       <p>
         On iPhone, Safari saves the file to the Downloads folder in the Files app. From there, tap
         the share button and choose &ldquo;Save Video&rdquo; to move it into Photos, where it
@@ -193,7 +193,7 @@ export default function GuidePage() {
         seconds.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Can I download age-restricted Shorts?</strong> No. Shorts that require you to be
         signed in and age-verified cannot be downloaded by any legitimate tool, because the video

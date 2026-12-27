@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { Terminal, ArrowRight, Code, Server, CheckCircle2 } from 'lucide-react'
 
@@ -8,14 +10,27 @@ export const metadata: Metadata = {
   title: 'API Documentation | SocialVideoDownloader Developer Reference',
   description: 'Integrate SocialVideoDownloader media resolution and platform metadata endpoints into your applications and services.',
   alternates: { canonical: '/api-docs' },
+  openGraph: {
+    title: 'API Documentation | SocialVideoDownloader',
+    description: 'Integrate SocialVideoDownloader media resolution and platform metadata endpoints into your applications and services.',
+    url: '/api-docs',
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
+  },
 }
 
 export default function ApiDocsPage() {
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'api-docs', name: 'API Documentation', description: 'SocialVideoDownloader API documentation: endpoints for resolving public media links, listing supported platforms, and checking service health.', type: 'TechArticle', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'API Documentation', path: '/api-docs' }] })) }} />
       <NeurexNavbar />
 
       <main>
+        <div className="bg-[#030712] px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs dark items={[{ name: 'Home', path: '/' }, { name: 'API Documentation', path: '/api-docs' }]} />
+            <Byline dark />
+          </div>
+        </div>
         {/* Live Animated Hero Header */}
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] pointer-events-none opacity-40">
@@ -33,7 +48,7 @@ export default function ApiDocsPage() {
               API Documentation
             </h1>
 
-            <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="definition-lead text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
               Explore high-performance endpoints for querying platform metadata, resolving public media streams, and checking system health.
             </p>
 

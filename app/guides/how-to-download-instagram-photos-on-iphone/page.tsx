@@ -36,7 +36,7 @@ export default function GuidePage() {
         near the end is the cleanest route of all.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The iPhone flow, step by step</h2>
+      <h2 id="the-iphone-flow-step-by-step" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The iPhone flow, step by step</h2>
       <p>
         First, copy the link. Open the photo or carousel post in the Instagram app,
         tap the share icon (the paper plane), and tap Copy Link. Share links often
@@ -69,7 +69,7 @@ export default function GuidePage() {
         the creator and subject beats IMG_4829 every time.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Why screenshots and Notes are worse</h2>
+      <h2 id="why-screenshots-and-notes-are-worse" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Why screenshots and Notes are worse</h2>
       <p>
         The two workarounds everyone tries first both cost quality. A screenshot
         captures your screen at screen resolution, complete with the username,
@@ -92,7 +92,7 @@ export default function GuidePage() {
         leaves no app to uninstall afterwards.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Your own photos: the official route</h2>
+      <h2 id="your-own-photos-the-official-route" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Your own photos: the official route</h2>
       <p>
         If the photo is yours, Instagram&apos;s own tools give you the best copy.
         Open your profile, tap the menu, and go to Accounts Center, then Your
@@ -106,7 +106,7 @@ export default function GuidePage() {
         route, and only for public posts.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When the download fails on iPhone</h2>
+      <h2 id="when-the-download-fails-on-iphone" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When the download fails on iPhone</h2>
       <p>
         Four causes cover nearly every failure. First, the post is not public:
         private accounts and close-friends posts show a login wall, and the

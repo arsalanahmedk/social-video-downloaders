@@ -26,6 +26,8 @@ import { type ResolvedMedia } from '@/lib/services/resolver'
 import { useMediaDownload } from '@/hooks/use-media-download'
 import { apiUrl } from '@/lib/api-url'
 import { motion, AnimatePresence } from 'framer-motion'
+import { AnswerSection, Breadcrumbs } from '@/components/seo/answer-section'
+import { answersFor, definitionFor, toolJsonLd } from '@/lib/seo'
 
 export type ToolPageConfig = {
   slug: string
@@ -156,17 +158,28 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
 
   const selectedFormat = media?.formats.find((f) => f.id === selectedFormatId) || media?.formats[0]
 
-  // FAQPage schema from the same visible FAQs, so crawlers can surface them
-  // as rich results. Same plain-script pattern as the /faq page.
-  const faqJsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: config.faqs.map((faq) => ({
-      '@type': 'Question',
-      name: faq.q,
-      acceptedAnswer: { '@type': 'Answer', text: faq.a },
-    })),
+  // Full graph (WebPage+speakable, BreadcrumbList, WebApplication, FAQPage)
+  // built from the same visible copy rendered below, so schema and page
+  // always match. Plain script tag: present in raw HTML for crawlers.
+  const answerInput = {
+    name: config.title,
+    platformName: config.targetPlatformName,
+    platformId: config.targetPlatformId,
+    primaryMediaType: config.primaryMediaType,
   }
+  const breadcrumb = [
+    { name: 'Home', path: '/' },
+    { name: `${config.targetPlatformName} Downloader`, path: `/${config.targetPlatformId}` },
+    { name: config.title, path: `/${config.slug}` },
+  ]
+  const faqJsonLd = toolJsonLd({
+    slug: config.slug,
+    name: config.title,
+    description: definitionFor(answerInput),
+    faqs: [...answersFor(answerInput), ...config.faqs],
+    breadcrumb,
+    featureList: config.features.map((f) => f.title),
+  })
 
   return (
     <div className="min-h-screen bg-[#030712] font-sans antialiased text-slate-900 selection:bg-yellow-400 selection:text-black">
@@ -188,6 +201,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
           </div>
 
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-6">
+            <div className="flex justify-center"><Breadcrumbs items={breadcrumb} dark /></div>
             {/* Badge Pill */}
             <div
               className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-blue-500/10 border border-blue-400/25 animate-border-glow text-xs font-bold uppercase tracking-wider text-slate-200 shadow-lg shadow-blue-500/10"
@@ -218,17 +232,35 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
               className="bg-[#0b1329]/95 border border-blue-900/40 animate-border-glow rounded-3xl p-5 sm:p-8 shadow-2xl backdrop-blur-xl max-w-3xl mx-auto mt-10 text-left relative overflow-hidden"
             >
               <form
+                id={`${config.slug}-form`}
+                name={`${config.slug}-form`}
+                aria-label={config.title}
+                {...{
+                  toolname: `download_${config.slug.replace(/-/g, '_')}`,
+                  tooldescription: `Resolve a public ${config.targetPlatformName} post link and list the downloadable formats. Public posts only; the user reviews and confirms before downloading.`,
+                }}
                 onSubmit={(e) => {
                   e.preventDefault()
                   triggerResolve(url)
                 }}
                 className="space-y-4"
               >
+                <label htmlFor={`${config.slug}-url`} className="sr-only">
+                  Public {config.targetPlatformName} post URL
+                </label>
                 <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 bg-[#040817] border border-blue-900/50 animate-border-glow rounded-2xl p-2 focus-within:border-yellow-400 focus-within:ring-2 focus-within:ring-yellow-400/20 transition-all">
                   <div className="flex items-center gap-2.5 px-3 flex-1 min-w-0">
                     <Link2 className="text-slate-400 flex-shrink-0" size={18} />
                     <input
+                      id={`${config.slug}-url`}
+                      name="media-url"
                       type="text"
+                      inputMode="url"
+                      autoComplete="off"
+                      autoCapitalize="off"
+                      spellCheck={false}
+                      required
+                      {...{ toolparamdescription: `Full URL of a public ${config.targetPlatformName} post, for example ${config.sampleUrl || 'a link copied from the share menu'}` }}
                       className="w-full bg-transparent text-white placeholder-slate-500 text-sm sm:text-base focus:outline-none"
                       placeholder={config.inputPlaceholder}
                       value={url}
@@ -240,6 +272,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                         type="button"
                         onClick={handleClear}
                         className="p-1 text-slate-400 hover:text-white"
+                        aria-label="Clear input"
                         title="Clear"
                       >
                         <X size={16} />
@@ -294,6 +327,8 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
 
           </div>
         </section>
+
+        <AnswerSection {...answerInput} />
 
         {/* ── Error Banner ── */}
         <AnimatePresence>
@@ -601,6 +636,9 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                     >
                       <button
                         type="button"
+                        id={`${config.slug}-faq-${idx}-button`}
+                        aria-expanded={isOpen}
+                        aria-controls={`${config.slug}-faq-${idx}-panel`}
                         onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
                         className="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-semibold text-slate-900 text-base sm:text-lg hover:text-blue-600 transition-colors"
                       >
@@ -612,20 +650,17 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
                           }`}
                         />
                       </button>
-                      <AnimatePresence>
-                        {isOpen && (
-                          <motion.div
-                            initial={{ opacity: 0, height: 0 }}
-                            animate={{ opacity: 1, height: 'auto' }}
-                            exit={{ opacity: 0, height: 0 }}
-                            transition={{ duration: 0.2 }}
-                          >
-                            <div className="px-6 pb-5 pt-1 text-slate-600 text-sm leading-relaxed border-t border-slate-200/60">
-                              {faqItem.a}
-                            </div>
-                          </motion.div>
-                        )}
-                      </AnimatePresence>
+                      {/* Answer stays in the DOM when collapsed so the
+                          FAQPage schema always matches page content. */}
+                      <div
+                        id={`${config.slug}-faq-${idx}-panel`}
+                        role="region"
+                        aria-labelledby={`${config.slug}-faq-${idx}-button`}
+                        hidden={!isOpen}
+                        className="px-6 pb-5 pt-1 text-slate-600 text-sm leading-relaxed border-t border-slate-200/60"
+                      >
+                        {faqItem.a}
+                      </div>
                     </div>
                   )
                 })}
@@ -663,7 +698,7 @@ export function SpecializedToolPage({ config }: { config: ToolPageConfig }) {
 
         {/* ── 5. Related Tools Grid ── */}
         {config.relatedTools.length > 0 && (
-          <section className="bg-[#f8fafc] py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-200/60">
+          <section id="related-tools" className="bg-[#f8fafc] py-20 px-4 sm:px-6 lg:px-8 border-t border-slate-200/60">
             <div className="max-w-5xl mx-auto space-y-10">
               <div className="text-center space-y-3">
                 <span className="text-xs font-bold tracking-wider text-blue-600 uppercase">

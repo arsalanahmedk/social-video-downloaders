@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { BookOpen, ArrowRight } from 'lucide-react'
 import { GUIDE_LINKS } from './guide-layout'
@@ -91,8 +93,15 @@ export default function GuidesIndexPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
       />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'guides', name: 'Video Download Guides', description: 'Step-by-step guides for downloading public Instagram Reels, TikTok videos, YouTube Shorts, Facebook videos, Pinterest pins, and more, on phone and desktop.', type: 'CollectionPage', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Video Download Guides', path: '/guides' }] })) }} />
       <NeurexNavbar />
       <main>
+        <div className="bg-[#030712] px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs dark items={[{ name: 'Home', path: '/' }, { name: 'Video Download Guides', path: '/guides' }]} />
+            <Byline dark />
+          </div>
+        </div>
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] pointer-events-none opacity-40">
             <div className="absolute top-[-80px] left-1/4 w-[450px] h-[450px] rounded-full bg-blue-600/30 blur-[120px]" />
@@ -104,7 +113,7 @@ export default function GuidesIndexPage() {
             <h1 className="text-4xl sm:text-6xl font-bold tracking-tight leading-tight">
               Guides
             </h1>
-            <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="definition-lead text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
               How to download public videos from each platform — and how to do it legally.
               Every guide covers phone and desktop, the mistakes that stop downloads working,
               and the rules on crediting creators.

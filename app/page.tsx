@@ -23,7 +23,8 @@ export default function HomePage() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
           '@context': 'https://schema.org',
           '@graph': [
-            { '@type': 'WebPage', '@id': 'https://www.socialvideodownloader.online/#webpage', url: 'https://www.socialvideodownloader.online/', name: 'Free Social Media Video Downloader', inLanguage: 'en', dateModified: '2026-12-27', author: { '@id': 'https://www.socialvideodownloader.online/#founder' }, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.definition-lead', '#quick-answers'] } },
+            { '@type': 'WebPage', '@id': 'https://www.socialvideodownloader.online/#webpage', url: 'https://www.socialvideodownloader.online/', name: 'Free Social Media Video Downloader', description: 'Download public Instagram Reels, TikTok videos, YouTube Shorts, Facebook videos, X clips, Reddit videos, photos, and audio in HD. Free, fast, no registration.', inLanguage: 'en', isPartOf: { '@id': 'https://www.socialvideodownloader.online/#website' }, dateModified: '2026-12-27', author: { '@id': 'https://www.socialvideodownloader.online/#founder' }, publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }, breadcrumb: { '@id': 'https://www.socialvideodownloader.online/#breadcrumb' }, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.definition-lead', '#quick-answers'] } },
+            { '@type': 'BreadcrumbList', '@id': 'https://www.socialvideodownloader.online/#breadcrumb', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.socialvideodownloader.online' }] },
             { '@type': 'FAQPage', '@id': 'https://www.socialvideodownloader.online/#faq', mainEntity: [{'@type':'Question',name:'Is this social media video downloader free?',acceptedAnswer:{'@type':'Answer',text:'Yes. SocialVideoDownloader is free to use in your browser, with no registration, subscription, or app install. Paste a public post link, choose an available format, and save the file to your phone, tablet, or computer. Ads support the service, so the core download stays free for everyone.'}},
 {'@type':'Question',name:'Which platforms can I download from?',acceptedAnswer:{'@type':'Answer',text:'You can download public posts from Instagram, TikTok, YouTube Shorts, Facebook, X, Pinterest, Reddit, Threads, and more. Each platform page lists the video, photo, and audio formats it serves. Private, login-only, or deleted posts cannot be downloaded, because the tool only reads publicly accessible links.'}},
 {'@type':'Question',name:'What quality will my download be?',acceptedAnswer:{'@type':'Answer',text:'You receive the quality the platform itself serves for that post, up to HD where the source provides it. Files are not upscaled, watermarked by us, or re-encoded, so they stay close to the original. If a post was uploaded in low resolution, the download cannot become sharper.'}},
@@ -38,7 +39,13 @@ export default function HomePage() {
             from social media links to your own device. It needs no account or app. Only public
             posts work, at the quality the platform serves.
           </p>
-          <p className="mt-3 text-sm text-[#43586A]">Last updated <time dateTime="2026-12-27">27 December 2026</time> · Built by <a className="font-semibold underline" href="/about">Arsalan Ahmed Khan</a></p>
+          <p className="mt-3 text-sm text-[#43586A]">Last updated <time dateTime="2026-12-27">27 December 2026</time> · Built by <a className="font-semibold underline" href="/about">Arsalan Ahmed Khan</a> · <a className="underline" href="/contact">Contact</a></p>
+          <nav aria-label="On this page" className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+            <a href="#platform-index" className="underline-offset-2 hover:underline">Platform index</a>
+            <a href="#how-it-works" className="underline-offset-2 hover:underline">How it works</a>
+            <a href="#platform-limits" className="underline-offset-2 hover:underline">Formats and honest limits</a>
+            <a href="#quick-answers" className="underline-offset-2 hover:underline">Quick answers</a>
+          </nav>
         </div></section>
 
         {/* Platform index */}
@@ -47,7 +54,7 @@ export default function HomePage() {
             <div className="flex flex-wrap items-end justify-between gap-4">
               <div>
                 <p className="v2-label"><b>Index 02</b> — Pick a platform</p>
-                <h2 className="v2-h2 mt-4">One tool, every public post</h2>
+                <h2 id="platform-index" className="v2-h2 mt-4">One tool, every public post</h2>
               </div>
               <p className="v2-label">{platforms.length} platforms · Video, photo &amp; audio — free</p>
             </div>
@@ -70,6 +77,8 @@ export default function HomePage() {
         <section className="pb-16 sm:pb-24">
           <div className="v2-wrap">
             <p className="v2-label"><b>Index 03</b> — How it works</p>
+            <h2 id="how-it-works" className="v2-h2 mt-4">How do you save a public post?</h2>
+            <p className="mt-3 text-base leading-relaxed text-[#43586A] max-w-3xl">Copy the public post link, paste it into the box above, then choose an available MP4, MP3, or photo format and save the file. The whole process runs in your browser on phone, tablet, or computer. No account, app install, or payment is needed at any step.</p>
             <div className="mt-10 grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-8">
               {[
                 ['01', 'Copy the link', 'Open the public post and copy its link from the share menu.'],
@@ -86,11 +95,52 @@ export default function HomePage() {
           </div>
         </section>
 
+        {/* Formats + honest limits table (citable, matches llms.txt) */}
+        <section className="pb-16 sm:pb-24">
+          <div className="v2-wrap">
+            <p className="v2-label"><b>Index 04</b> — Formats and limits</p>
+            <h2 id="platform-limits" className="v2-h2 mt-4">What works, and what honestly does not</h2>
+            <div className="mt-8 overflow-x-auto rounded-2xl border border-[#D3DEE6] bg-white">
+              <table className="w-full min-w-[640px] text-left text-sm">
+                <caption className="px-5 py-4 text-left font-bold text-[#0E1B26]">Supported platforms, output formats, and known limits</caption>
+                <thead>
+                  <tr className="bg-[#EEF3F6] text-[#0E1B26]">
+                    <th scope="col" className="px-5 py-3 font-bold">Platform</th>
+                    <th scope="col" className="px-5 py-3 font-bold">You can save</th>
+                    <th scope="col" className="px-5 py-3 font-bold">Honest limit</th>
+                  </tr>
+                </thead>
+                <tbody className="text-[#43586A]">
+                  {[
+                    ['Instagram', 'Public Reels, videos, photos, stories', 'Private accounts and close-friends posts cannot be accessed'],
+                    ['TikTok', 'Public videos and photo posts, audio where offered', 'Video requests from cloud servers are often blocked; photos work through a proxy'],
+                    ['YouTube', 'Public Shorts and videos, MP3 audio, thumbnails', 'Private, members-only, and age-restricted videos cannot be accessed'],
+                    ['Facebook', 'Public videos, Reels, and photos', 'Private groups and login-only posts cannot be accessed'],
+                    ['X / Twitter', 'Public videos, GIFs as MP4, photos', 'Protected accounts cannot be accessed'],
+                    ['Pinterest', 'Public video pins and full-size pin images', 'One pin at a time; whole boards are not offered'],
+                    ['Reddit', 'Public videos with sound, galleries', 'Reddit blocks many cloud addresses, so downloads often fail'],
+                    ['LinkedIn', 'Rarely, public posts only', 'Most LinkedIn video sits behind a login wall and cannot be downloaded'],
+                    ['Snapchat', 'Public Spotlight videos, when they respond', 'Downloads frequently time out; private Snaps are never accessed'],
+                    ['Threads', 'Nothing yet', 'No supported extractor, so Threads downloads are currently unavailable'],
+                  ].map(([platform, saves, limit]) => (
+                    <tr key={platform} className="border-t border-[#D3DEE6]">
+                      <th scope="row" className="px-5 py-3 font-semibold text-[#0E1B26]">{platform}</th>
+                      <td className="px-5 py-3">{saves}</td>
+                      <td className="px-5 py-3">{limit}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-4 text-sm text-[#43586A]">Downloading does not transfer rights. For the rules that apply to reuse, see the <a className="font-semibold underline" href="/guides/how-to-save-videos-for-offline-viewing-legally">legal offline-viewing guide</a> and the <a className="font-semibold underline" href="https://www.copyright.gov/help/faq/" rel="noopener noreferrer">U.S. Copyright Office FAQ</a>.</p>
+          </div>
+        </section>
+
         {/* Answer-ready Q&A + top tools/guides (internal authority) */}
         <section id="quick-answers" className="pb-16 sm:pb-24">
           <div className="v2-wrap">
-            <p className="v2-label"><b>Index 04</b> — Quick answers</p>
-            <h2 className="v2-h2 mt-4">Downloading, explained simply</h2>
+            <p className="v2-label"><b>Index 05</b> — Quick answers</p>
+            <h2 id="quick-answers-heading" className="v2-h2 mt-4">Downloading, explained simply</h2>
             <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-8">
               {[
                 ['Is this social media video downloader free?', 'Yes. SocialVideoDownloader is free to use in your browser, with no registration, subscription, or app install. Paste a public post link, choose an available format, and save the file to your phone, tablet, or computer. Ads support the service, so the core download stays free for everyone.'],

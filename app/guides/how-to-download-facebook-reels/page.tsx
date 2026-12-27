@@ -39,7 +39,7 @@ export default function GuidePage() {
         are how download folders become unmanageable.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the Reel link</h2>
+      <h2 id="step-1-copy-the-reel-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the Reel link</h2>
       <p>
         Open Facebook and find the Reel. On mobile, tap the share button below the Reel — the
         arrow or the word &ldquo;Share&rdquo; — and choose &ldquo;Copy link&rdquo;. The link
@@ -60,7 +60,7 @@ export default function GuidePage() {
         tool claiming otherwise wants your Facebook login, which you should never hand over.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose a quality</h2>
+      <h2 id="step-2-paste-the-link-and-choose-a-quality" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and choose a quality</h2>
       <p>
         Paste the copied link into the downloader on SocialVideoDownloader, or use the dedicated
         Facebook Reels page, and press the download or extract button. After a few seconds the
@@ -81,7 +81,7 @@ export default function GuidePage() {
         fixes the problem.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file and check it plays</h2>
+      <h2 id="step-3-save-the-file-and-check-it-plays" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file and check it plays</h2>
       <p>
         Tap the download button next to the format you chose. On iPhone with Safari, the file
         goes to the Downloads folder in the Files app; open Files, tap the MP4, and use the share
@@ -101,7 +101,7 @@ export default function GuidePage() {
         permission to watch.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">fb.watch links and the Facebook app</h2>
+      <h2 id="fb-watch-links-and-the-facebook-app" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">fb.watch links and the Facebook app</h2>
       <p>
         Most Reel links people share come from the Facebook app, and the app generates fb.watch
         short links — fb.watch followed by a short code. These links redirect to the real Reel
@@ -121,7 +121,7 @@ export default function GuidePage() {
         you straight to the Reel playing on its own page, it is the right link.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Reels, music, and reposting</h2>
+      <h2 id="reels-music-and-reposting" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Reels, music, and reposting</h2>
       <p>
         Music is the heart of most Reels, and it is also the part most likely to cause trouble
         when a Reel is reused. The song in a Reel is licensed for Facebook, for that post, by
@@ -143,7 +143,7 @@ export default function GuidePage() {
         would.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Can I download Reels from a private Facebook group?</strong> No. Private group
         content requires membership and a login, so it is not public. Ask a group admin or the

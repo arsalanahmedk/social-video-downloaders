@@ -37,7 +37,7 @@ export default function GuidePage() {
         can get your own account restricted. Download for yourself, and ask before you reuse.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the post link</h2>
+      <h2 id="step-1-copy-the-post-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the post link</h2>
       <p>
         Open the post that contains the video. In the X app, tap the share icon — the arrow pointing
         up out of a box on iPhone, or the share arrow on Android — and choose &ldquo;Copy
@@ -56,7 +56,7 @@ export default function GuidePage() {
         post of the thread.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and pick a quality</h2>
+      <h2 id="step-2-paste-the-link-and-pick-a-quality" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and pick a quality</h2>
       <p>
         Paste the link into the downloader on SocialVideoDownloader, or use the dedicated X video
         page at /twitter-video. After a few seconds you will see the MP4 options X makes available
@@ -74,7 +74,7 @@ export default function GuidePage() {
         account and no installation. If a site asks for either, close it and use a different one.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file on phone or desktop</h2>
+      <h2 id="step-3-save-the-file-on-phone-or-desktop" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save the file on phone or desktop</h2>
       <p>
         Download the file and rename it straight away. A useful name includes the poster&apos;s
         handle and a few words about the clip — for example,
@@ -94,7 +94,7 @@ export default function GuidePage() {
         you an argument about where the clip came from.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Videos, GIFs and live broadcasts</h2>
+      <h2 id="videos-gifs-and-live-broadcasts" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Videos, GIFs and live broadcasts</h2>
       <p>
         Not everything that moves on X is a video file. X also has GIFs — short looping animations
         that are technically video files on X&apos;s servers, served in MP4 format. The
@@ -113,7 +113,7 @@ export default function GuidePage() {
         so give it a few minutes and try again.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a video will not download</h2>
+      <h2 id="when-a-video-will-not-download" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When a video will not download</h2>
       <p>
         Protected accounts are the most common reason. If an account is protected, only its approved
         followers can see its posts, and a public downloader cannot fetch them — that is the account
@@ -130,7 +130,7 @@ export default function GuidePage() {
         sometimes blocks downloader domains, and wait an hour before retrying — X changes its
         systems regularly, and a downloader that worked yesterday can need a short while to adapt.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Videos, GIFs, and photos in one post</h2>
+      <h2 id="videos-gifs-and-photos-in-one-post" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Videos, GIFs, and photos in one post</h2>
       <p>
         A post on X can carry several kinds of media at once: up to four photos, one video, or one
         animated GIF, and sometimes a video with photos alongside it. The downloader lists each
@@ -151,7 +151,7 @@ export default function GuidePage() {
         link, which you can reach by clicking the timestamp or the post itself.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality options on X</h2>
+      <h2 id="quality-options-on-x" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality options on X</h2>
       <p>
         X serves each video in several variants, and the downloader lists the ones it finds. The
         variants are usually labelled by resolution: 1280x720, 640x360, 480x270, and sometimes
@@ -170,7 +170,7 @@ export default function GuidePage() {
         &ldquo;GIF&rdquo; never had sound in the first place.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Spaces and live broadcasts</h2>
+      <h2 id="spaces-and-live-broadcasts" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Spaces and live broadcasts</h2>
       <p>
         X Spaces — the live audio rooms — cannot be downloaded while they are happening, and
         recordings of Spaces are only available if the host enabled recording and the recording is
@@ -188,7 +188,7 @@ export default function GuidePage() {
         login, the video can be downloaded; if it requires membership, it cannot.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Why does a video download without sound?</strong> Either the post&apos;s video has
         no audio track, or the audio variant failed to resolve. GIFs are always silent. Try the

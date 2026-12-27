@@ -37,7 +37,7 @@ export default function GuidePage() {
         section gives you the best copy.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Start with the built-in options</h2>
+      <h2 id="start-with-the-built-in-options" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Start with the built-in options</h2>
       <p>
         Check for a Download option before reaching for any tool. Open the video
         so it plays on its own page, tap the three-dot menu, and look for
@@ -62,7 +62,7 @@ export default function GuidePage() {
         third-party tool at all.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The downloader method: iPhone</h2>
+      <h2 id="the-downloader-method-iphone" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The downloader method: iPhone</h2>
       <p>
         Open the video in the Facebook app, tap Share, and choose Copy Link. A
         link copied from the feed sometimes points at the feed itself rather
@@ -86,7 +86,7 @@ export default function GuidePage() {
         truncated file looks complete until you reach the missing end.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The downloader method: Android</h2>
+      <h2 id="the-downloader-method-android" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">The downloader method: Android</h2>
       <p>
         The steps are the same until the file lands. Copy the link from the
         Facebook app, open Chrome, paste it into the Facebook video downloader,
@@ -110,7 +110,7 @@ export default function GuidePage() {
         credentials is collecting accounts, not downloading anything.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When the video will not save</h2>
+      <h2 id="when-the-video-will-not-save" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">When the video will not save</h2>
       <p>
         Five causes cover nearly every failure. First, the video is not public:
         friends-only, private-group, and login-walled videos are out of reach.

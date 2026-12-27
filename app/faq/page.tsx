@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { HelpCircle, ChevronRight, ShieldCheck, ArrowRight } from 'lucide-react'
 
@@ -22,11 +24,11 @@ const faqs = [
     items: [
       {
         q: 'What is SocialVideoDownloader?',
-        a: 'SocialVideoDownloader is a modern, permission-first web application designed to help users download publicly accessible social media (videos, reels, shorts, photos, and audio) across 10 major platforms without logging in.'
+        a: 'SocialVideoDownloader is a free, permission-first web tool for saving publicly accessible social media — videos, Reels, Shorts, photos, and audio — from Instagram, TikTok, YouTube, Facebook, X, Pinterest, and more. It runs in your browser, needs no account or app, and only works on posts that are already public.'
       },
       {
         q: 'Is SocialVideoDownloader free?',
-        a: 'Yes, 100% free with no monthly subscription, credit card requirement, or download quotas.'
+        a: 'Yes, it is free, with no subscription, credit card, or account required. Paste a public post link, choose an available format, and save the file to your phone, tablet, or computer. Ads support the service, which is how the core download stays free. Your own storage is the practical limit.'
       },
       {
         q: 'How do I download a video from a link?',
@@ -34,11 +36,11 @@ const faqs = [
       },
       {
         q: 'Which platforms does SocialVideoDownloader support?',
-        a: 'Instagram, TikTok, YouTube, Facebook, Pinterest, X (Twitter), Reddit, LinkedIn, Snapchat and Threads, with dedicated pages for Reels, Shorts, stories, photos, GIFs, thumbnails and audio. Only publicly accessible posts can be downloaded.'
+        a: 'Dedicated pages cover Instagram, TikTok, YouTube, Facebook, Pinterest, and X, plus Reels, Shorts, stories, photos, GIFs, thumbnails, and audio. Reddit, LinkedIn, and Snapchat pages exist with honest limits, because those platforms often block cloud servers. Threads downloads are currently unavailable. Only publicly accessible posts can ever be downloaded.'
       },
       {
         q: 'Do I need to install any app or browser extension?',
-        a: 'No. SocialVideoDownloader is entirely browser-based and works seamlessly on Windows, macOS, Linux, iOS (Safari), and Android (Chrome/Firefox).'
+        a: 'No. SocialVideoDownloader is entirely browser-based, so there is nothing to install and no extension to trust with your accounts. It works in Safari on iPhone, Chrome on Android, and modern browsers on Windows, Mac, and Linux. Open the page, paste a public link, and download the file.'
       }
     ]
   },
@@ -55,7 +57,7 @@ const faqs = [
       },
       {
         q: 'Are TikTok videos downloaded with or without watermarks?',
-        a: 'Whenever permitted by the underlying public video stream, TikTok videos are delivered without the bouncing watermark.'
+        a: 'When TikTok serves a clean public stream, the file arrives without the bouncing watermark its app adds. A watermark the creator burned into the video itself cannot be removed. TikTok also frequently blocks video requests from cloud servers, so downloads can fail; TikTok photo posts work through a proxy route.'
       }
     ]
   },
@@ -64,11 +66,11 @@ const faqs = [
     items: [
       {
         q: 'Can SocialVideoDownloader download from private accounts or private groups?',
-        a: 'No. SocialVideoDownloader strictly operates on public content. We never bypass passwords, paywalls, DRM protections, or private account security controls.'
+        a: 'No. SocialVideoDownloader strictly operates on public content that any logged-out visitor can already see. It never bypasses passwords, paywalls, DRM, or private-account controls, and it never asks for your login. If a site promises private downloads, it is either lying or asking you to hand over your account.'
       },
       {
         q: 'Do you store copies of downloaded videos on your servers?',
-        a: 'No. SocialVideoDownloader operates as a transient streaming router. No user-downloaded media or personally identifiable logs are stored permanently.'
+        a: 'No. Downloads are streamed to your device and are not kept as a library on our servers. Like most websites, the service uses analytics and advertising cookies, which the privacy policy explains in plain language. Never paste private links or passwords into any downloader, including this one.'
       }
     ]
   },
@@ -77,7 +79,7 @@ const faqs = [
     items: [
       {
         q: 'Why did my URL fail to resolve?',
-        a: 'Common causes include: the post is set to private, the creator deleted the video, the platform changed its URL format, or the URL contained broken tracking parameters. Try copying the clean link again.'
+        a: 'Common causes are a private or deleted post, an incomplete link, or a platform block. Open the link in a private browser window: if the platform will not show it logged out, no legitimate tool can fetch it. Otherwise copy the link again from the original post and retry once.'
       },
       {
         q: 'Why do TikTok, Reddit and LinkedIn downloads sometimes fail?',
@@ -85,7 +87,7 @@ const faqs = [
       },
       {
         q: 'How do I download on iPhone or iPad (iOS)?',
-        a: 'Open SocialVideoDownloader in Safari. Once the download link appears, tap it. Safari will prompt you to download the file. You can then access it in the Files app or save it directly to your Camera Roll.'
+        a: 'Open SocialVideoDownloader in Safari, paste the public link, and tap Download. Safari saves the file to the Files app; from there, use the share button and Save Video to move it into Photos and your camera roll. This extra Files step is normal on iPhone and is not an error.'
       }
     ]
   }
@@ -113,9 +115,16 @@ export default function FAQPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'faq', name: 'Frequently Asked Questions', description: 'Clear answers about downloading public social media videos, quality formats, privacy, platform limits, and mobile usage on SocialVideoDownloader.', type: 'FAQPage', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Frequently Asked Questions', path: '/faq' }] })) }} />
       <NeurexNavbar />
 
       <main>
+        <div className="bg-[#030712] px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs dark items={[{ name: 'Home', path: '/' }, { name: 'Frequently Asked Questions', path: '/faq' }]} />
+            <Byline dark />
+          </div>
+        </div>
         {/* Dark Hero Section */}
         <section className="relative bg-[#030712] text-white pt-16 pb-20 overflow-hidden border-b border-white/5">
           <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-[500px] pointer-events-none opacity-40">
@@ -132,7 +141,7 @@ export default function FAQPage() {
               Frequently Asked Questions
             </h1>
 
-            <p className="text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
+            <p className="definition-lead text-lg sm:text-xl text-slate-300 max-w-2xl mx-auto leading-relaxed">
               Find clear answers to common questions about downloading social media videos, quality formats, privacy, and mobile usage.
             </p>
 

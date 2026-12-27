@@ -39,7 +39,7 @@ export default function GuidePage() {
         the clip, so keep it for personal use unless you have permission to share it.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the post link</h2>
+      <h2 id="step-1-copy-the-post-link" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 1: Copy the post link</h2>
       <p>
         Find the post containing the GIF. On the X app, tap the share icon under the post — the
         box with the upward arrow on iPhone, the share icon on Android — and choose &ldquo;Copy
@@ -58,7 +58,7 @@ export default function GuidePage() {
         protected posts are not public, and deleted posts are gone.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and save the MP4</h2>
+      <h2 id="step-2-paste-the-link-and-save-the-mp4" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 2: Paste the link and save the MP4</h2>
       <p>
         Paste the copied link into the downloader on SocialVideoDownloader, or use the dedicated
         X GIF page, and press the download or extract button. After a few seconds the tool lists
@@ -76,7 +76,7 @@ export default function GuidePage() {
         loops by definition. Either way, the downloaded file is complete and correct.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save it where you will use it</h2>
+      <h2 id="step-3-save-it-where-you-will-use-it" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Step 3: Save it where you will use it</h2>
       <p>
         On iPhone, Safari saves the MP4 to the Downloads folder in the Files app; move it to
         Photos with the share button if you want it in your camera roll, or leave it in Files and
@@ -96,7 +96,7 @@ export default function GuidePage() {
         MP4.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Turning the MP4 back into a real GIF</h2>
+      <h2 id="turning-the-mp4-back-into-a-real-gif" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Turning the MP4 back into a real GIF</h2>
       <p>
         Sometimes you genuinely need a .gif file: an old forum, a presentation tool, a website
         builder, or an app that does not accept video. Converting is easy and free. On desktop,
@@ -118,7 +118,7 @@ export default function GuidePage() {
         audio, keep it as an MP4.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality, size, and why GIFs look the way they do</h2>
+      <h2 id="quality-size-and-why-gifs-look-the-way-they-do" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality, size, and why GIFs look the way they do</h2>
       <p>
         GIFs from X are usually 480p or 720p, silent, and a few seconds long. That is the format
         X chose when the GIF was uploaded, and the download matches it exactly. A GIF that looks
@@ -137,7 +137,7 @@ export default function GuidePage() {
         big, lossy one only when you must.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Why did my GIF download as an MP4?</strong> Because X stores all GIFs as MP4
         videos. The file you downloaded is the original — it looks and loops exactly like the

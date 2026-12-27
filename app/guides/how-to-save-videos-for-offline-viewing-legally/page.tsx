@@ -39,7 +39,7 @@ export default function GuidePage() {
         guide.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What you can safely download</h2>
+      <h2 id="what-you-can-safely-download" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What you can safely download</h2>
       <p>
         Your own videos are always safe. If you recorded it, or you paid someone to record it for you
         under an agreement that gives you the rights, you can download it, back it up, edit it, and
@@ -60,7 +60,7 @@ export default function GuidePage() {
         re-uploading the whole video with a one-line comment.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What you must not download</h2>
+      <h2 id="what-you-must-not-download" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What you must not download</h2>
       <p>
         Never download a video from a private account, a private group, or a post shared with a
         limited audience. Privacy settings are the creator&apos;s choice, and bypassing them — or
@@ -80,7 +80,7 @@ export default function GuidePage() {
         serious commercial cases face legal claims.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Fair use, explained without the jargon</h2>
+      <h2 id="fair-use-explained-without-the-jargon" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Fair use, explained without the jargon</h2>
       <p>
         Fair use is the rule that lets you use a small part of someone else&apos;s work without
         permission, for certain purposes — and the key word is small. Courts look at four things:
@@ -101,7 +101,7 @@ export default function GuidePage() {
         complaint creators make most often.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">How to credit a creator properly</h2>
+      <h2 id="how-to-credit-a-creator-properly" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">How to credit a creator properly</h2>
       <p>
         Good credit is specific: the creator&apos;s name, a link to the original post, and a plain
         statement of what you used. &ldquo;Video: @username on Instagram&rdquo; with a link is good;
@@ -119,7 +119,7 @@ export default function GuidePage() {
         because it is easy to forget, six months later, which clips were yours and which were borrowed.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">A simple checklist before you download</h2>
+      <h2 id="a-simple-checklist-before-you-download" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">A simple checklist before you download</h2>
       <p>
         Before you paste a link, run through five questions. Is the video public? If not, stop. Is
         it yours, or do you have the creator&apos;s permission, or is it public domain or Creative
@@ -131,7 +131,7 @@ export default function GuidePage() {
         question is not a legal test, but it is a good one — and if the answer is no, the download
         is not worth it.
       </p>
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Your own content first</h2>
+      <h2 id="your-own-content-first" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Your own content first</h2>
       <p>
         The clearest case for downloading is your own content. If you posted a video and the
         original file on your phone is gone, downloading your own public post is simply getting
@@ -153,7 +153,7 @@ export default function GuidePage() {
         creators lose accounts more often than anyone expects.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Creative Commons and royalty-free sources</h2>
+      <h2 id="creative-commons-and-royalty-free-sources" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Creative Commons and royalty-free sources</h2>
       <p>
         If you need video you are allowed to reuse, you do not have to take it from social media at
         all. Creative Commons libraries — Pexels, Pixabay, the Internet Archive, Wikimedia Commons
@@ -173,7 +173,7 @@ export default function GuidePage() {
         clear licence. Ten minutes of checking is cheaper than a takedown notice.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What the platforms&apos; own rules say</h2>
+      <h2 id="what-the-platforms-own-rules-say" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">What the platforms&apos; own rules say</h2>
       <p>
         Every platform&apos;s terms say, in different words, the same thing: you may not download
         or redistribute other people&apos;s content except through the features the platform
@@ -197,7 +197,7 @@ export default function GuidePage() {
         to a lawyer in your own country, because copyright and fair-use rules differ by place.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>Can I download a video for a school or university project?</strong> Usually yes.
         Educational use is one of the purposes fair use and fair dealing protect, especially when

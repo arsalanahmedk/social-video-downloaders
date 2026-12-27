@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Contact Us',
+  title: 'Contact SocialVideoDownloader | Support & Copyright',
   description:
     'Contact SocialVideoDownloader for help with a failed download, quality questions, privacy concerns or a copyright takedown request. We reply by email.',
   alternates: { canonical: '/contact' },

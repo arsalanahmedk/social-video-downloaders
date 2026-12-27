@@ -37,7 +37,7 @@ export default function GuidePage() {
         platform kept. Keep that in mind and every other choice in this guide falls into place.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Resolution: 1080p, 720p, 480p, and 360p</h2>
+      <h2 id="resolution-1080p-720p-480p-and-360p" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Resolution: 1080p, 720p, 480p, and 360p</h2>
       <p>
         Resolution is the size of the picture, measured in pixels. 1080p means 1920 pixels wide
         and 1080 tall for a landscape video, or 1080 wide and 1920 tall for a vertical one — the
@@ -60,7 +60,7 @@ export default function GuidePage() {
         1080p file, which adds size without adding detail.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Containers: MP4, MP3, M4A, and JPG</h2>
+      <h2 id="containers-mp4-mp3-m4a-and-jpg" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Containers: MP4, MP3, M4A, and JPG</h2>
       <p>
         The file extension names the container — the wrapper that holds the video or audio — not
         the quality. MP4 is the universal video container: it plays on every phone, computer,
@@ -82,7 +82,7 @@ export default function GuidePage() {
         leave the codec alone.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Bitrate and file size</h2>
+      <h2 id="bitrate-and-file-size" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Bitrate and file size</h2>
       <p>
         Bitrate is how much data the file uses per second, and it is the real determinant of
         quality once resolution is fixed. Two 1080p files can look very different if one uses
@@ -104,7 +104,7 @@ export default function GuidePage() {
         judge the result by listening, not by the number.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frame rate: 30fps vs 60fps</h2>
+      <h2 id="frame-rate-30fps-vs-60fps" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frame rate: 30fps vs 60fps</h2>
       <p>
         Frame rate is how many pictures per second the video contains. Most social video runs at
         30 frames per second, which looks natural for talking, vlogging, and everyday footage.
@@ -124,7 +124,7 @@ export default function GuidePage() {
         safer default, and you can always get the other one later.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Choosing for watching, editing, or archiving</h2>
+      <h2 id="choosing-for-watching-editing-or-archiving" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Choosing for watching, editing, or archiving</h2>
       <p>
         For watching on your phone: 720p MP4, or 480p if data is tight. It looks sharp on a small
         screen, downloads quickly, and a hundred videos fit in a few gigabytes. For watching on a
@@ -146,7 +146,7 @@ export default function GuidePage() {
         quality matters.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality traps to avoid</h2>
+      <h2 id="quality-traps-to-avoid" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Quality traps to avoid</h2>
       <p>
         The most common trap is the &ldquo;4K&rdquo; or &ldquo;HD+&rdquo; button. Social
         platforms do not serve these videos above 1080p, so a 4K download is an upscaled 1080p
@@ -167,7 +167,7 @@ export default function GuidePage() {
         screen more than any number on the download page.
       </p>
 
-      <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
+      <h2 id="frequently-asked-questions" className="text-2xl sm:text-3xl font-bold text-slate-900 pt-6">Frequently asked questions</h2>
       <p>
         <strong>What is the best quality I can download?</strong> 1080p, for every platform this
         site supports. That is the highest resolution the platforms serve for social video, and

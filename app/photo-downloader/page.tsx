@@ -2,6 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { ArrowRight } from 'lucide-react'
 import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
+import { Breadcrumbs, Byline } from '@/components/seo/answer-section'
+import { pageJsonLd } from '@/lib/seo'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { UniversalDownloader } from '@/components/downloader/universal-downloader'
 
@@ -28,10 +30,10 @@ const PHOTO_PAGES = [
 const FAQS = [
   { q: 'What quality are the downloaded photos?', a: 'The largest variant the platform serves for that post — the same file viewers see when they open the image. Nothing is upscaled: a photo a platform compressed will not become print-sharp by downloading it, and no tool can honestly offer more than the platform serves.' },
   { q: 'Can I download a whole carousel or album at once?', a: 'Carousel and slideshow posts list each image separately, in the order the creator arranged them, and you save the slides you need one by one. There is no single ZIP of a whole board or album: Pinterest board download and similar bulk grabs are not offered.' },
-  { q: 'Which photo formats do I get?', a: 'Almost always JPG — that is what Instagram, TikTok, Pinterest, Facebook, and X serve for post photos. PNG appears only where the platform itself serves it. The file extension matches the file, so the image opens anywhere without conversion.' },
+  { q: 'Which photo formats do I get?', a: 'Almost always JPG, because that is what Instagram, TikTok, Pinterest, Facebook, and X serve for post photos. PNG appears only where the platform itself serves it. The file extension matches the actual file, so the image opens on your phone, tablet, or computer without any conversion step.' },
   { q: 'Do I need the photo’s direct image address?', a: 'No. Paste the post link — the Instagram /p/ link, the TikTok /photo/ link, the pin link — and the tool finds the images attached to that post. A bare image address (a CDN link ending in .jpg) also works in the box above, since it is already the file itself.' },
-  { q: 'Can I download photos from private accounts?', a: 'No. Only public posts can be downloaded. Private accounts, close-friends posts, and deleted posts are out of reach by design, and no login is ever requested.' },
-  { q: 'Can I reuse a downloaded photo?', a: 'Only with the creator’s permission. Downloading does not transfer any rights — photographers in particular make their living from these images. Keep them for personal reference unless you have permission, and credit the creator if you feature them publicly.' },
+  { q: 'Can I download photos from private accounts?', a: 'No. Only public posts can be downloaded, because the tool reads the same public page any logged-out visitor can see. Private accounts, close-friends posts, and deleted posts are out of reach by design, and no login is ever requested. If a site promises private photos, do not trust it.' },
+  { q: 'Can I reuse a downloaded photo?', a: 'Only with the creator’s permission. Downloading a photo does not transfer any rights, and photographers in particular make their living from these images. Keep saved photos for personal reference unless you have permission to do more, and credit the creator clearly if you feature their work anywhere public.' },
 ]
 
 const faqSchema = {
@@ -52,9 +54,16 @@ export default function PhotoDownloaderPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(pageJsonLd({ slug: 'photo-downloader', name: 'Photo Downloader', description: 'Photo Downloader is a free online tool that saves public Instagram, TikTok, Pinterest, Facebook, and X photos at the resolution the platform serves.', type: 'WebPage', breadcrumb: [{ name: 'Home', path: '/' }, { name: 'Photo Downloader', path: '/photo-downloader' }] })) }} />
       <NeurexNavbar />
 
       <main>
+        <div className="bg-white px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="max-w-5xl mx-auto flex flex-wrap items-center justify-between gap-3">
+            <Breadcrumbs items={[{ name: 'Home', path: '/' }, { name: 'Photo Downloader', path: '/photo-downloader' }]} />
+            <Byline  />
+          </div>
+        </div>
         <section className="bg-white px-4 py-16 sm:py-20 sm:px-6 lg:px-8">
           <div className="mx-auto max-w-5xl space-y-8">
             <div className="space-y-3 text-center">
@@ -64,7 +73,7 @@ export default function PhotoDownloaderPage() {
               <h1 className="text-3xl font-bold tracking-tight text-slate-950 sm:text-5xl">
                 Photo Downloader
               </h1>
-              <p className="mx-auto max-w-2xl text-base leading-relaxed text-slate-600">
+              <p className="definition-lead mx-auto max-w-2xl text-base leading-relaxed text-slate-600">
                 Save the photo from a public social post as the full-size image file the
                 platform serves — not a screenshot, not a thumbnail. Paste the post link:
                 single photos, carousel slides, and slideshow sets all come back as JPGs,
