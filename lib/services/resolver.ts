@@ -74,13 +74,23 @@ async function extractYtDlpMetadata(targetUrl: string, platformId?: string): Pro
     const args = [
       '-m',
       'yt_dlp',
-      '--js-runtimes',
-      'node',
-      '--remote-components',
-      'ejs:github',
+      // The EJS challenge solver (node runtime + remote component fetch) is
+      // only needed by the YouTube extractor. Loading it for every platform
+      // added startup/network work to resolves that never use it.
+      ...(platformId === 'youtube'
+        ? ['--js-runtimes', 'node', '--remote-components', 'ejs:github']
+        : []),
       '--no-playlist',
       '--quiet',
       '--no-warnings',
+      // Fail a stalled socket in 15s instead of hanging until the 90s cap,
+      // and don't burn time re-checking every format URL during resolve —
+      // the download job re-probes the one format it actually fetches.
+      '--socket-timeout',
+      '15',
+      '--extractor-retries',
+      '2',
+      '--no-check-formats',
       '--dump-json'
     ]
     // Account cookies (when configured) let yt-dlp read posts on platforms
@@ -114,8 +124,18 @@ async function extractYtDlpMetadata(targetUrl: string, platformId?: string): Pro
     if (res) return res
     console.warn(`[resolver] yt-dlp returned empty output for ${targetUrl}`)
   } catch (err: unknown) {
-    // If impersonation failed, try once without impersonation as a fallback
-    if (!isExcluded) {
+    // Retry without impersonation ONLY when impersonation itself plausibly
+    // caused the failure (curl_cffi/TLS/connection errors). Retrying on
+    // content errors ("no video in this post", login wall, not found) just
+    // re-ran the whole extraction to reach the same answer — measured
+    // ~10s for an X photo post, roughly half of it this duplicate run —
+    // before the OG/photo fallback even started.
+    const detailForRetry = err instanceof Error ? err.message : String(err)
+    const impersonationSuspect =
+      /impersonat|curl_cffi|curl|tls|ssl|certificate|connection (reset|refused|closed|error)|econnreset|etimedout|timed? ?out/i.test(
+        detailForRetry
+      )
+    if (!isExcluded && impersonationSuspect) {
       try {
         console.log(`[resolver] Retrying without impersonation for ${targetUrl}...`)
         const res = await runWithArgs(false)
@@ -1060,7 +1080,91 @@ async function buildDynamicFormats(
   })
 }
 
-export async function resolvePublicMedia(validation: Extract<PublicUrlResult, { valid: true }>): Promise<ResolvedMedia> {
+// ---------------------------------------------------------------------------
+// Resolve cache + in-flight dedupe
+//
+// A resolve spawns yt-dlp and takes seconds (measured 27 Dec 2026: the same
+// X post resolved in 10.5s, then 9.9s again — no reuse at all). Repeat
+// pastes of the same link (same user retrying, or a link going viral) now
+// hit this in-memory cache instead. TTL is short because format/directUrls
+// can be signed CDN links; 5 minutes is well inside typical expiry while
+// still absorbing repeat traffic. Failures are never cached. In-flight
+// requests for the same URL share one extraction instead of spawning a
+// yt-dlp process each — important on the single small Render instance.
+// ---------------------------------------------------------------------------
+
+const RESOLVE_CACHE_TTL_MS = Number(process.env.RESOLVE_CACHE_TTL_MS ?? 5 * 60 * 1000)
+const RESOLVE_CACHE_MAX = 200
+
+const resolveCacheStore = globalThis as unknown as {
+  __svdResolveCache?: Map<string, { media: ResolvedMedia; expiresAt: number }>
+  __svdResolveInflight?: Map<string, Promise<ResolvedMedia>>
+}
+const resolveCache = (resolveCacheStore.__svdResolveCache ??= new Map())
+const resolveInflight = (resolveCacheStore.__svdResolveInflight ??= new Map())
+
+/** Tracking params that don't change which post a URL points at. */
+const TRACKING_PARAMS = /^(utm_\w+|igsh|igshid|fbclid|gclid|si|feature|ref|ref_src|ref_url|s|t)$/i
+
+function resolveCacheKey(validation: Extract<PublicUrlResult, { valid: true }>): string {
+  const url = new URL(validation.url.toString())
+  url.hash = ''
+  const kept = [...url.searchParams.entries()]
+    .filter(([name]) => !TRACKING_PARAMS.test(name))
+    .sort(([a], [b]) => a.localeCompare(b))
+  url.search = ''
+  for (const [name, value] of kept) url.searchParams.append(name, value)
+  return `${validation.platform.id}:${url.toString()}`
+}
+
+export function clearResolveCacheForTests(): void {
+  resolveCache.clear()
+  resolveInflight.clear()
+}
+
+export async function resolvePublicMedia(
+  validation: Extract<PublicUrlResult, { valid: true }>
+): Promise<ResolvedMedia> {
+  const key = resolveCacheKey(validation)
+  const now = Date.now()
+
+  const hit = resolveCache.get(key)
+  if (hit && hit.expiresAt > now) {
+    console.log(`[resolver] cache HIT for ${validation.url.toString()}`)
+    // Clone so callers can never mutate the cached copy.
+    return JSON.parse(JSON.stringify(hit.media)) as ResolvedMedia
+  }
+  if (hit) resolveCache.delete(key)
+
+  const inflight = resolveInflight.get(key)
+  if (inflight) return JSON.parse(JSON.stringify(await inflight)) as ResolvedMedia
+
+  const promise = resolvePublicMediaUncached(validation)
+  resolveInflight.set(key, promise)
+  try {
+    const media = await promise
+    if (resolveCache.size >= RESOLVE_CACHE_MAX) {
+      // Drop expired first, then oldest (Map keeps insertion order).
+      for (const [k, v] of resolveCache) {
+        if (v.expiresAt <= now) resolveCache.delete(k)
+      }
+      while (resolveCache.size >= RESOLVE_CACHE_MAX) {
+        const oldest = resolveCache.keys().next().value
+        if (oldest === undefined) break
+        resolveCache.delete(oldest)
+      }
+    }
+    resolveCache.set(key, {
+      media: JSON.parse(JSON.stringify(media)) as ResolvedMedia,
+      expiresAt: Date.now() + RESOLVE_CACHE_TTL_MS
+    })
+    return media
+  } finally {
+    resolveInflight.delete(key)
+  }
+}
+
+async function resolvePublicMediaUncached(validation: Extract<PublicUrlResult, { valid: true }>): Promise<ResolvedMedia> {
   const { url, platform, postId } = validation
   const id = postId || Math.random().toString(36).substring(2, 9)
   const targetUrlStr = url.toString()

@@ -132,18 +132,26 @@ export async function startDownloadJob(input: StartJobInput): Promise<DownloadJo
 
   const isExcluded = /youtube\.com|youtu\.be|instagram\.com/i.test(input.targetUrl)
 
+  const isYouTube = /youtube\.com|youtu\.be/i.test(input.targetUrl)
   const args = [
     '-m',
     'yt_dlp',
-    '--js-runtimes',
-    'node',
-    '--remote-components',
-    'ejs:github',
+    // EJS challenge solver is YouTube-only (see resolver.ts).
+    ...(isYouTube ? ['--js-runtimes', 'node', '--remote-components', 'ejs:github'] : []),
     '--windows-filenames',
+    '--socket-timeout',
+    '20',
+    // Parallel HLS/DASH fragment downloads: the single biggest download
+    // speedup for fragmented streams. 4 is modest enough for the small
+    // Render instance and typical CDN rate limits.
+    '--concurrent-fragments',
+    '4',
     '--retries',
-    '5',
+    '3',
     '--fragment-retries',
-    '5',
+    '3',
+    '--extractor-retries',
+    '2',
     '--no-playlist',
     '--newline',
     '--no-warnings',
@@ -252,9 +260,15 @@ async function runDirectImageJob(
           }
           const total = Number(res.headers['content-length']) || 0
           let downloaded = 0
+          let lastProgressAt = 0
           const out = fs.createWriteStream(destPath)
           res.on('data', (chunk: Buffer) => {
             downloaded += chunk.length
+            // The UI polls at most ~2x/s; updating the job on every chunk
+            // is pure overhead on large files.
+            const nowMs = Date.now()
+            if (nowMs - lastProgressAt < 250 && downloaded !== total) return
+            lastProgressAt = nowMs
             if (total > 0) {
               updateJob(jobId, {
                 progress: Math.min(90, Math.round((downloaded / total) * 90)),
@@ -277,8 +291,9 @@ async function runDirectImageJob(
       doFetch(directUrl).catch(reject)
     })
 
-    // Brief pause for Windows filesystem locks to release
-    await new Promise((r) => setTimeout(r, 300))
+    // Brief pause for Windows filesystem locks to release (Render is Linux —
+    // don't pay this on every job there).
+    if (process.platform === 'win32') await new Promise((r) => setTimeout(r, 300))
 
     updateJob(jobId, { progress: 95, stage: `Validating ${mediaLabel}` })
 
@@ -384,8 +399,8 @@ async function runJob(
       })
     })
 
-    // Wait briefly for Windows file system locks to release
-    await new Promise((r) => setTimeout(r, 600))
+    // Wait briefly for Windows file system locks to release (Linux: skip).
+    if (process.platform === 'win32') await new Promise((r) => setTimeout(r, 600))
 
     // Look for completed files matching jobId
     let produced = fs

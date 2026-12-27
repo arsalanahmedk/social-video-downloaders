@@ -75,7 +75,7 @@ function mockTikwm(images: string[]): void {
 }
 
 // eslint-disable-next-line @typescript-eslint/no-var-requires
-const { resolvePublicMedia, MediaExtractionError } = require('@/lib/services/resolver')
+const { resolvePublicMedia, MediaExtractionError, clearResolveCacheForTests } = require('@/lib/services/resolver')
 
 type ExecCallback = (error: Error | null, stdout?: string, stderr?: string) => void
 
@@ -106,6 +106,7 @@ function mustValidate(url: string) {
 describe('resolvePublicMedia - real metadata path', () => {
   beforeEach(() => {
     mockExecFile.mockReset()
+    clearResolveCacheForTests()
   })
 
   it('returns real yt-dlp metadata when extraction succeeds', async () => {
@@ -237,6 +238,7 @@ describe('resolvePublicMedia - photo posts', () => {
   beforeEach(() => {
     mockExecFile.mockReset()
     mockHttpsGet.mockReset()
+    clearResolveCacheForTests()
   })
 
   it('uses the real pbs.twimg.com photos for an X photo post, not the tweet card image', async () => {
@@ -534,5 +536,79 @@ describe('resolvePublicMedia - photo posts', () => {
     ).rejects.toMatchObject({ code: 'UNAVAILABLE', message: expect.stringContaining('does not exist') })
 
     errorSpy.mockRestore()
+  })
+})
+
+describe('resolvePublicMedia - cache and fast paths', () => {
+  beforeEach(() => {
+    mockExecFile.mockReset()
+    mockHttpsGet.mockReset()
+    clearResolveCacheForTests()
+  })
+
+  it('serves a repeat resolve of the same URL from cache (one yt-dlp run)', async () => {
+    mockDumpJson({ title: 'Cached clip', uploader: 'Someone', ext: 'mp4', vcodec: 'avc1', acodec: 'mp4a' })
+    const url = 'https://www.tiktok.com/@user/video/7234567890123456789'
+    const first = await resolvePublicMedia(mustValidate(url))
+    const second = await resolvePublicMedia(mustValidate(url + '?utm_source=share'))
+    expect(second.title).toBe(first.title)
+    expect(mockExecFile).toHaveBeenCalledTimes(1)
+  })
+
+  it('does not cache failures', async () => {
+    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {})
+    mockDumpFailure('ERROR: [generic] This post does not exist')
+    const url = 'https://www.tiktok.com/@user/video/7234567890123456789'
+    await expect(resolvePublicMedia(mustValidate(url))).rejects.toBeInstanceOf(MediaExtractionError)
+    const callsAfterFailure = mockExecFile.mock.calls.length
+    await expect(resolvePublicMedia(mustValidate(url))).rejects.toBeInstanceOf(MediaExtractionError)
+    expect(mockExecFile.mock.calls.length).toBeGreaterThan(callsAfterFailure)
+    errorSpy.mockRestore()
+  })
+
+  it('does not re-run extraction without impersonation on content errors', async () => {
+    const errorSpy = jest.spyOn(console, 'error').mockImplementation(() => {})
+    mockDumpFailure('ERROR: [twitter] 123: No video could be found in this tweet')
+    mockHttpsResponse('<html><head><title>x</title></head><body></body></html>')
+    await expect(
+      resolvePublicMedia(mustValidate('https://x.com/NASA/status/2102761519985332442'))
+    ).rejects.toBeInstanceOf(MediaExtractionError)
+    // One yt-dlp run, not two: the old code retried the whole extraction.
+    expect(mockExecFile).toHaveBeenCalledTimes(1)
+    errorSpy.mockRestore()
+  })
+
+  it('retries without impersonation when impersonation itself fails', async () => {
+    let calls = 0
+    mockExecFile.mockImplementation(
+      (_bin: string, _args: string[], _options: unknown, callback: ExecCallback) => {
+        calls += 1
+        if (calls === 1) callback(new Error('curl_cffi impersonation failed: TLS error'), '', '')
+        else callback(null, JSON.stringify({ title: 'Recovered', uploader: 'u', ext: 'mp4', vcodec: 'avc1', acodec: 'mp4a' }), '')
+      }
+    )
+    const media = await resolvePublicMedia(
+      mustValidate('https://www.tiktok.com/@user/video/7234567890123456789')
+    )
+    expect(media.title).toBe('Recovered')
+    expect(calls).toBe(2)
+    const secondArgs = mockExecFile.mock.calls[1][1] as string[]
+    expect(secondArgs).not.toContain('--impersonate')
+  })
+
+  it('only loads the EJS solver for YouTube and sets a socket timeout', async () => {
+    mockDumpJson({ title: 'ok', uploader: 'u', ext: 'mp4', vcodec: 'avc1', acodec: 'mp4a' })
+    await resolvePublicMedia(mustValidate('https://www.tiktok.com/@user/video/7234567890123456789'))
+    const tiktokArgs = mockExecFile.mock.calls[0][1] as string[]
+    expect(tiktokArgs).not.toContain('--remote-components')
+    expect(tiktokArgs).toContain('--socket-timeout')
+    expect(tiktokArgs).toContain('--no-check-formats')
+
+    clearResolveCacheForTests()
+    mockExecFile.mockReset()
+    mockDumpJson({ title: 'ok', uploader: 'u', ext: 'mp4', vcodec: 'avc1', acodec: 'mp4a' })
+    await resolvePublicMedia(mustValidate('https://www.youtube.com/watch?v=dQw4w9WgXcQ'))
+    const ytArgs = mockExecFile.mock.calls[0][1] as string[]
+    expect(ytArgs).toContain('--remote-components')
   })
 })

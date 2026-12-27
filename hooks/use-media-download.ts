@@ -16,7 +16,10 @@ export type DownloadFormat = {
 
 type JobState = 'idle' | 'starting' | 'running' | 'ready' | 'failed'
 
-const POLL_INTERVAL_MS = 1000
+// Status is an in-memory map lookup on the API, so polling twice as often
+// is cheap and halves the average lag between "file ready" and the browser
+// starting the save (was up to a full second of dead time per download).
+const POLL_INTERVAL_MS = 500
 const MAX_POLL_MS = 15 * 60 * 1000
 
 function formatBytes(bytes: number): string {
