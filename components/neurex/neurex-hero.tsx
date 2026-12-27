@@ -16,13 +16,12 @@ export function NeurexHero() {
         {/* Asymmetric split: headline left, lede + facts right */}
         <div className="mt-6 sm:mt-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
           <h1 id="free-social-media-video-downloader" className="v2-h1 v2-rise v2-d1 lg:col-span-8">
-            Free social media<br />
+            Free social media{' '}<br />
             video <span className="v2-accent">downloader</span>
           </h1>
           <div className="v2-rise v2-d2 lg:col-span-4">
             <p className="v2-lede">
-              Paste a shared link, pick a format, and save the file. Free, with no
-              account and no app install.
+              Paste a public link to save clips, YouTube Shorts, Reels, photos or MP3 audio. Free, with no account and no app install.
             </p>
             <dl className="mt-6 hidden lg:block">
               <div className="v2-fact"><dt>Price</dt><dd>Free</dd></div>

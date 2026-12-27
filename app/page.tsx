@@ -7,10 +7,26 @@ import { platforms } from '@/lib/platforms/registry'
 import { Breadcrumbs } from '@/components/seo/answer-section'
 
 export const metadata: Metadata = {
-  title: 'Free Social Media Video Downloader | MP4, MP3 & HD',
+  title: 'Free Video Downloader Online — Save Social Media Clips',
   description:
-    'Download public Instagram Reels, TikTok videos, YouTube Shorts, Facebook videos, X clips, Reddit videos, photos, and audio in HD. Free, fast, no registration.',
+    'Save social media clips, YouTube Shorts, Reels, photos and MP3 audio from a public link. Free video downloader online, no account, no app, source quality.',
   alternates: { canonical: '/' },
+  openGraph: {
+    title: 'Free Video Downloader Online — Save Social Media Clips',
+    description:
+      'Save social media clips, YouTube Shorts, Reels, photos and MP3 audio from a public link. Free, no account, no app.',
+    url: 'https://www.socialvideodownloader.online',
+    siteName: 'SocialVideoDownloader',
+    locale: 'en_US',
+    type: 'website',
+    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Free video downloader online for social media clips' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Free Video Downloader Online — Save Social Media Clips',
+    description:
+      'Save social media clips, YouTube Shorts, Reels, photos and MP3 audio from a public link. Free, no account, no app.',
+  },
 }
 
 export default function HomePage() {
@@ -20,6 +36,7 @@ export default function HomePage() {
 
       <main>        {/* Tool first: headline + the downloader in the first screen */}
         <NeurexHero />
+        <article>
 
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
           '@context': 'https://schema.org',
@@ -31,7 +48,20 @@ export default function HomePage() {
 {'@type':'Question',name:'What quality will my download be?',acceptedAnswer:{'@type':'Answer',text:'You receive the quality the platform itself serves for that item, up to HD where the source provides it. Files are not upscaled, watermarked by us, or re-encoded, so they stay close to the original. If a clip was uploaded in low resolution, the saved copy cannot become sharper.'}},
 {'@type':'Question',name:'Can I save audio or photos instead of video?',acceptedAnswer:{'@type':'Answer',text:'Yes. Where an item offers them, MP3 audio and photo options appear beside the clip formats after you paste the link. Dedicated photo and YouTube to MP3 tools are linked below. Availability depends on the platform and the source item, not on a paid plan.'}},
 {'@type':'Question',name:'Do I need an account or an app?',acceptedAnswer:{'@type':'Answer',text:'No. The tool runs entirely in your web browser, so there is nothing to install and no account to create. Open the page, paste a shared link, and save. This also means it works on Android, iPhone, Windows, and Mac without separate versions for each device.'}},
-{'@type':'Question',name:'Is it legal to download public videos?',acceptedAnswer:{'@type':'Answer',text:"Saving a shared clip for personal, offline viewing is usually fine, but reposting or selling someone else's work can break copyright rules and platform terms. Always respect the creator's rights, ask permission for reuse, and never save private content. When unsure, check the platform's own terms first."}}] }
+{'@type':'Question',name:'Is it legal to download public videos?',acceptedAnswer:{'@type':'Answer',text:"Saving a shared clip for personal, offline viewing is usually fine, but reposting or selling someone else's work can break copyright rules and platform terms. Always respect the creator's rights, ask permission for reuse, and never save private content. When unsure, check the platform's own terms first."}}] },
+            { '@type': 'HowTo', '@id': 'https://www.socialvideodownloader.online/#howto', name: 'How to save a public social media clip', description: 'Copy a public link, paste it into the free video downloader online, choose MP4, MP3 or photo, and save the file.', inLanguage: 'en', author: { '@id': 'https://www.socialvideodownloader.online/#founder' }, publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }, mainEntityOfPage: 'https://www.socialvideodownloader.online/', totalTime: 'PT1M', step: [
+              { '@type': 'HowToStep', position: 1, name: 'Copy the link', text: 'Open the public post and copy its link from the share menu.', url: 'https://www.socialvideodownloader.online/#copy-the-link' },
+              { '@type': 'HowToStep', position: 2, name: 'Paste it here', text: 'Paste the link into the downloader box and wait for the available formats.', url: 'https://www.socialvideodownloader.online/#paste-it-here' },
+              { '@type': 'HowToStep', position: 3, name: 'Download the file', text: 'Pick MP4, MP3 or photo and save it straight to your device.', url: 'https://www.socialvideodownloader.online/#download-the-file' },
+            ] },
+            { '@type': 'DefinedTermSet', '@id': 'https://www.socialvideodownloader.online/#glossary', name: 'Downloader glossary', description: 'Plain definitions of public post, MP4, MP3, HD, watermark and Reel.', inLanguage: 'en', author: { '@id': 'https://www.socialvideodownloader.online/#founder' }, publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }, mainEntityOfPage: 'https://www.socialvideodownloader.online/', hasDefinedTerm: [
+              { '@type': 'DefinedTerm', name: 'Public post', description: 'A post anyone can open without logging in.' },
+              { '@type': 'DefinedTerm', name: 'MP4', description: 'A video file that plays on phones and computers.' },
+              { '@type': 'DefinedTerm', name: 'MP3', description: 'An audio file with sound only.' },
+              { '@type': 'DefinedTerm', name: 'HD', description: 'High-definition picture, usually 720p or 1080p.' },
+              { '@type': 'DefinedTerm', name: 'Watermark', description: 'A logo or username stamped over a clip by an app export.' },
+              { '@type': 'DefinedTerm', name: 'Reel', description: 'A short vertical clip on Instagram or Facebook.' },
+            ] }
           ]
         }) }} />
         <section className="pt-10 sm:pt-14"><div className="v2-wrap">
@@ -41,12 +71,18 @@ export default function HomePage() {
             from social media links to your own device. It needs no account or app. Only openly
             accessible items work, at the quality the platform serves.
           </p>
-          <dl className="definition-list mt-6 grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl text-[#43586A] leading-relaxed">
-            <div><dt className="font-bold text-[#0E1B26]">Openly shared items</dt><dd>A public post is one anyone can open without logging in. Private items cannot be saved, on <Link className="font-semibold underline" href="/instagram-reels">Instagram</Link>, <Link className="font-semibold underline" href="/facebook-video">Facebook</Link>, or anywhere else.</dd></div>
-            <div><dt className="font-bold text-[#0E1B26]">MP4 and MP3</dt><dd>MP4 is a video file for phones and computers. MP3 is an audio file with sound only, like the files from the <Link className="font-semibold underline" href="/youtube-to-mp3">YouTube to MP3 tool</Link>.</dd></div>
-            <div><dt className="font-bold text-[#0E1B26]">HD quality</dt><dd>HD is high-definition video. You get HD only when the platform serves it, for example on some <Link className="font-semibold underline" href="/pinterest-video">Pinterest pins</Link> and <Link className="font-semibold underline" href="/youtube-shorts">YouTube Shorts</Link>.</dd></div>
-          </dl>
+          <div className="definition-list mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl text-[#43586A] leading-relaxed">
+            <p><strong className="text-[#0E1B26]">A public post is a</strong> post anyone can open without logging in. Private items cannot be saved, on <Link className="font-semibold underline" href="/instagram-reels">Instagram</Link>, <Link className="font-semibold underline" href="/facebook-video">Facebook</Link>, or anywhere else.</p>
+            <p><strong className="text-[#0E1B26]">MP4 is a</strong> video file that plays on phones and computers. It is the format most saved clips arrive in.</p>
+            <p><strong className="text-[#0E1B26]">MP3 is an</strong> audio file with sound only, like the files from the <Link className="font-semibold underline" href="/youtube-to-mp3">YouTube to MP3 tool</Link>.</p>
+            <p><strong className="text-[#0E1B26]">HD is a</strong> high-definition picture, usually 720p or 1080p. You get HD only when the platform serves it, for example on some <Link className="font-semibold underline" href="/pinterest-video">Pinterest pins</Link> and <Link className="font-semibold underline" href="/youtube-shorts">YouTube Shorts</Link>.</p>
+            <p><strong className="text-[#0E1B26]">A watermark is a</strong> logo or username stamped over a clip by an app export. This tool fetches the served file and adds no stamp of its own.</p>
+            <p><strong className="text-[#0E1B26]">A Reel is a</strong> short vertical clip on Instagram or Facebook. A Short is the same idea on YouTube, and both save as ordinary MP4 files.</p>
+          </div>
           <p className="mt-3 text-sm text-[#43586A]">Last updated <time dateTime="2026-12-27">27 December 2026</time> · Built by <a className="font-semibold underline" href="/about">Arsalan Ahmed Khan</a> · <a className="underline" href="/contact">Contact</a></p>
+          <div className="mt-6 max-w-4xl rounded-2xl border border-[#D3DEE6] bg-white px-5 py-4 text-sm text-[#43586A]">
+            <p><strong className="text-[#0E1B26]">Key facts:</strong> 10 platforms indexed · MP4, MP3 and photo formats where the platform offers them · free with no account or app · public links only · source quality, nothing upscaled. Maintained by <a className="font-semibold underline" href="/about">Arsalan Ahmed Khan</a>; corrections via <a className="underline" href="/contact">Contact</a>.</p>
+          </div>
           <nav aria-label="On this page" className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
             <a href="#platform-index" className="underline-offset-2 hover:underline">Platform index</a>
             <a href="#how-it-works" className="underline-offset-2 hover:underline">How it works</a>
@@ -207,6 +243,7 @@ export default function HomePage() {
             </div>
           </div>
         </section>
+        </article>
       </main>
 
       <NeurexFooter />

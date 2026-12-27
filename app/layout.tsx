@@ -16,6 +16,8 @@ const instrumentSerif = Instrument_Serif({
 import { ThemeProvider } from '@/components/theme-provider'
 import { AppToaster, DynamicViewportScript } from '@/components/ui/toaster'
 import { AdsterraSocialBar } from '@/components/ads/adsterra-socialbar'
+import { WebMcpTools } from '@/components/seo/webmcp-tools'
+import Script from 'next/script'
 import './globals.css'
 
 export const viewport: Viewport = {
@@ -101,11 +103,12 @@ export default function RootLayout({
             analytics. The measurement ID is public by design (page source). */}
         {process.env.NODE_ENV === 'production' && (
           <>
-            <script
-              async
+            <Script
+              strategy="afterInteractive"
               src="https://www.googletagmanager.com/gtag/js?id=G-5LVLDHHPKC"
             />
-            <script
+            <Script
+              strategy="afterInteractive"
               id="google-analytics"
               dangerouslySetInnerHTML={{
                 __html: `window.dataLayer = window.dataLayer || [];
@@ -140,6 +143,7 @@ gtag('config', 'G-5LVLDHHPKC');`
                   logo: {
                     '@type': 'ImageObject',
                     url: 'https://www.socialvideodownloader.online/icon.svg',
+                    caption: 'SocialVideoDownloader logo',
                   },
                   email: 'support@socialvideodownloader.online',
                   contactPoint: {
@@ -148,6 +152,7 @@ gtag('config', 'G-5LVLDHHPKC');`
                     email: 'support@socialvideodownloader.online',
                     url: 'https://www.socialvideodownloader.online/contact',
                     availableLanguage: 'en',
+                    areaServed: 'Worldwide',
                   },
                   description: 'A permission-first tool for downloading publicly accessible social media videos, photos and audio.',
                   image: { '@type': 'ImageObject', url: 'https://www.socialvideodownloader.online/opengraph-image', width: 1200, height: 630 },
@@ -165,6 +170,7 @@ gtag('config', 'G-5LVLDHHPKC');`
                   name: 'Arsalan Ahmed Khan',
                   description: 'Founder and maintainer of SocialVideoDownloader.',
                   jobTitle: 'Founder',
+                  knowsAbout: ['Web development', 'SEO', 'AI tools', 'Video downloading tools'],
                   worksFor: { '@id': 'https://www.socialvideodownloader.online/#organization' },
                   url: 'https://www.socialvideodownloader.online/about',
                   mainEntityOfPage: 'https://www.socialvideodownloader.online/about',
@@ -213,7 +219,8 @@ gtag('config', 'G-5LVLDHHPKC');`
                   about: { '@type': 'Thing', name: 'Downloading public social media videos, photos and audio' },
                   image: { '@type': 'ImageObject', url: 'https://www.socialvideodownloader.online/opengraph-image', width: 1200, height: 630 },
                   installUrl: 'https://www.socialvideodownloader.online/',
-                  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
+                  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock', description: 'Free to use, supported by ads.', seller: { '@id': 'https://www.socialvideodownloader.online/#organization' } },
+                  screenshot: { '@type': 'ImageObject', url: 'https://www.socialvideodownloader.online/opengraph-image', width: 1200, height: 630, caption: 'Free video downloader online for social media clips' },
                   author: { '@id': 'https://www.socialvideodownloader.online/#founder' },
                   dateModified: '2026-12-27',
                   publisher: { '@id': 'https://www.socialvideodownloader.online/#organization' }
@@ -233,6 +240,7 @@ gtag('config', 'G-5LVLDHHPKC');`
           <DynamicViewportScript />
           <AppToaster />
           <AdsterraSocialBar />
+          <WebMcpTools />
         </ThemeProvider>
       </body>
     </html>
