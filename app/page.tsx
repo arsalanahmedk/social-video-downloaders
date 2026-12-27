@@ -4,6 +4,7 @@ import { NeurexNavbar } from '@/components/neurex/neurex-navbar'
 import { NeurexHero } from '@/components/neurex/neurex-hero'
 import { NeurexFooter } from '@/components/neurex/neurex-footer'
 import { platforms } from '@/lib/platforms/registry'
+import { Breadcrumbs } from '@/components/seo/answer-section'
 
 export const metadata: Metadata = {
   title: 'Free Social Media Video Downloader | MP4, MP3 & HD',
@@ -34,7 +35,8 @@ export default function HomePage() {
           ]
         }) }} />
         <section className="pt-10 sm:pt-14"><div className="v2-wrap">
-          <p className="definition-lead text-lg leading-relaxed text-[#43586A] max-w-3xl">
+          <Breadcrumbs items={[{ name: 'Home', path: '/' }]} />
+          <p className="definition-lead mt-4 text-lg leading-relaxed text-[#43586A] max-w-3xl">
             SocialVideoDownloader is a free online tool that saves public videos, photos, and audio
             from social media links to your own device. It needs no account or app. Only public
             posts work, at the quality the platform serves.
