@@ -184,6 +184,42 @@ export default function HomePage() {
           <div className="v2-wrap">
             <p className="v2-label"><b>Index 05</b> — Quick answers</p>
             <h2 id="quick-answers-heading" className="v2-h2 mt-4">Downloading, explained simply</h2>
+            <form
+              id="faq-search-form"
+              name="faq-search-form"
+              action="/faq"
+              method="get"
+              role="search"
+              aria-label="Search frequently asked questions"
+              {...{
+                toolname: 'searchFAQ',
+                tooldescription:
+                  'Search the SocialVideoDownloader frequently asked questions about price, platforms, quality, formats, accounts and legality, and show matching answers.',
+              }}
+              className="mt-6 flex max-w-xl items-stretch gap-2"
+            >
+              <label htmlFor="faq-search-query" className="sr-only">
+                Search the frequently asked questions
+              </label>
+              <input
+                id="faq-search-query"
+                name="query"
+                type="search"
+                autoComplete="off"
+                {...{
+                  toolparamdescription:
+                    'Words to search in the FAQ, for example free, quality, watermark or legal',
+                }}
+                placeholder="Search answers — try “free” or “quality”"
+                className="flex-1 rounded-full border border-[#C9D6E2] bg-white px-4 py-2.5 text-sm text-[#0E1B26] focus:outline-none"
+              />
+              <button
+                type="submit"
+                className="rounded-full bg-[#0E1B26] px-5 py-2.5 text-sm font-semibold text-white"
+              >
+                Search FAQ
+              </button>
+            </form>
             <div className="mt-10 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-8">
               {[
                 ['Is this social media video downloader free?', 'Yes. SocialVideoDownloader is free to use in your browser, with no registration, subscription, or app install. Paste a shared link, choose an available format, and save the file to your phone, tablet, or computer. Ads support the service, so the core saving stays free for everyone.'],
@@ -217,6 +253,11 @@ export default function HomePage() {
               <Link href="/guides/how-to-download-video-from-a-link">Guide: save media from a link</Link>
               <Link href="/guides/how-to-download-videos-without-watermark">Guide: media without watermark</Link>
               <Link href="/guides/how-to-download-videos-safely">Guide: download safely</Link>
+              <Link href="/supported-sites">All supported sites</Link>
+              <Link href="/faq">Full FAQ</Link>
+              <Link href="/how-it-works">How it works</Link>
+              <Link href="/about">About the maintainer</Link>
+              <Link href="/contact">Contact support</Link>
             </nav>
           </div>
         </section>

@@ -93,7 +93,23 @@ const faqs = [
   }
 ]
 
-export default function FAQPage() {
+export default async function FAQPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ query?: string }>
+}) {
+  const { query } = await searchParams
+  const q = (query || '').trim().toLowerCase()
+  const visibleFaqs = q
+    ? faqs
+        .map((cat) => ({
+          ...cat,
+          items: cat.items.filter((item) =>
+            q.split(/\s+/).some((w) => (item.q + ' ' + item.a).toLowerCase().includes(w))
+          ),
+        }))
+        .filter((cat) => cat.items.length > 0)
+    : faqs
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -195,7 +211,50 @@ export default function FAQPage() {
               </p>
             </div>
             
-            {faqs.map((cat, idx) => (
+            <form
+              id="faq-search-form"
+              name="faq-search-form"
+              action="/faq"
+              method="get"
+              role="search"
+              aria-label="Search frequently asked questions"
+              {...{
+                toolname: 'searchFAQ',
+                tooldescription:
+                  'Search the SocialVideoDownloader frequently asked questions and show matching answers.',
+              }}
+              className="flex max-w-xl items-stretch gap-2"
+            >
+              <label htmlFor="faq-search-query" className="sr-only">
+                Search the frequently asked questions
+              </label>
+              <input
+                id="faq-search-query"
+                name="query"
+                type="search"
+                defaultValue={query || ''}
+                autoComplete="off"
+                {...{
+                  toolparamdescription:
+                    'Words to search in the FAQ, for example free, quality, watermark or legal',
+                }}
+                placeholder="Search answers"
+                className="flex-1 rounded-full border border-slate-300 bg-white px-4 py-2.5 text-sm text-slate-900 focus:outline-none"
+              />
+              <button type="submit" className="rounded-full bg-slate-900 px-5 py-2.5 text-sm font-semibold text-white">
+                Search FAQ
+              </button>
+            </form>
+            {q && (
+              <p className="text-sm text-slate-600" role="status">
+                {visibleFaqs.length
+                  ? `Showing answers matching “${query}”. `
+                  : `No answers match “${query}” yet. `}
+                <Link href="/faq" className="font-semibold underline">Show all questions</Link>
+              </p>
+            )}
+
+            {visibleFaqs.map((cat, idx) => (
               <div key={idx} className="space-y-6">
                 <div className="flex items-center gap-3">
                   <span className="w-2.5 h-2.5 rounded-full bg-blue-600" />
