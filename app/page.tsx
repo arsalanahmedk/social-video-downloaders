@@ -7,12 +7,12 @@ import { platforms } from '@/lib/platforms/registry'
 import { Breadcrumbs } from '@/components/seo/answer-section'
 
 export const metadata: Metadata = {
-  title: 'Free Video Downloader Online — Save Social Media Clips',
+  title: 'Social Media Video Downloader — Free Online, No Sign-Up',
   description:
-    'Save social media clips, YouTube Shorts, Reels, photos and MP3 audio from a public link. Free video downloader online, no account, no app, source quality.',
+    'Free social media video downloader: save public clips, YouTube Shorts, Reels, photos and MP3 audio from a link. No account, no app, source quality.',
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'Free Video Downloader Online — Save Social Media Clips',
+    title: 'Social Media Video Downloader — Free Online, No Sign-Up',
     description:
       'Save social media clips, YouTube Shorts, Reels, photos and MP3 audio from a public link. Free, no account, no app.',
     url: 'https://www.socialvideodownloader.online',
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Free Video Downloader Online — Save Social Media Clips',
+    title: 'Social Media Video Downloader — Free Online, No Sign-Up',
     description:
       'Save social media clips, YouTube Shorts, Reels, photos and MP3 audio from a public link. Free, no account, no app.',
   },

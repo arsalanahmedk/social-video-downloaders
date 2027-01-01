@@ -2,11 +2,11 @@ import type { Metadata } from 'next'
 import { SpecializedToolPage, ToolPageConfig } from '@/components/downloader/specialized-tool-page'
 
 export const metadata: Metadata = {
-  title: 'Snapchat Spotlight Downloader | Vertical HD Video',
+  title: 'Snapchat Video Downloader — Spotlight Clips Online Free',
   description: 'Save public Snapchat Spotlight clips as vertical HD MP4 where Snapchat serves the file publicly. Paste the Spotlight link — free, no login, no app to install.',
   alternates: { canonical: '/snapchat-spotlight' },
   openGraph: {
-    title: 'Snapchat Spotlight Downloader | Vertical HD Video | SocialVideoDownloader',
+    title: 'Snapchat Video Downloader — Spotlight Clips | SocialVideoDownloader',
     description: 'Save public Snapchat Spotlight clips as vertical HD MP4 where Snapchat serves the file publicly. Paste the Spotlight link — free, no login, no app to install.',
     url: '/snapchat-spotlight',
     images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'SocialVideoDownloader' }],
